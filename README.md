@@ -2,7 +2,9 @@
 
 Natural materials for the web: fabric, stone, wood, metal, glass, wax, liquids, living things, paper, leather, ceramics, gems, plants, paint, weather and made surfaces that look real under moving light, respond to touch, and are light enough to ship on an ordinary website.
 
-**Status: 0.1.0, the first public release; not yet on npm.** 465 materials in twenty families (fabric, stone, wood, metal, glass, wax, liquid, animal, fish, fruit, leaf, paper, leather, ceramic, gem, plant, paint, weather, synthetic, food), with cloth, fur and liquid behaviours, words and logos as relief, growth layers (rust, moss, frost…), a flat background mode, scroll-driven light and studio export. How convincing each one looks is a matter of judgement: see [Known limits](#known-limits). See [PLAN.md](PLAN.md) for the roadmap.
+**[Open the live studio](https://nikolai-paquin.github.io/Natural-WebGPU-Textures/)** (needs a browser with WebGPU: a current Chrome, Edge or Safari).
+
+**Status: version 2, on WebGPU; not yet on npm.** Version 0.1.0, on WebGL, is in [its own repository](https://github.com/nikolai-paquin/Natural-WebGL-Textures). 465 materials in twenty families (fabric, stone, wood, metal, glass, wax, liquid, animal, fish, fruit, leaf, paper, leather, ceramic, gem, plant, paint, weather, synthetic, food), with cloth, fur and liquid behaviours, words and logos as relief, growth layers (rust, moss, frost…), a flat background mode, scroll-driven light and studio export. How convincing each one looks is a matter of judgement: see [Known limits](#known-limits). See [PLAN.md](PLAN.md) for the roadmap.
 
 This project is largely built by AI agents working from a plan, with a human reviewing at each milestone. How that works is in [PLAN.md](PLAN.md#5-loop-engineering) and the `loop/` folder.
 
