@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "sandblasted-steel",
+  "name": "Sandblasted Steel",
+  "family": "metal",
+  "description": "Stainless steel blasted with grit: a fine even matte of tiny pits, no highlight to speak of, edges a touch brighter and finger marks darker.",
+  "technique": "Blasted matte",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#aeb1b4",
+    "roughness": 0.5,
+    "metalness": 1
+  },
+  "structure": {
+    "type": "metal",
+    "grain": 0.9,
+    "grainSize": 900,
+    "smudges": 0.35
+  },
+  "depth": {
+    "amount": 0.35,
+    "macro": 0.1,
+    "micro": 0.7
+  },
+  "wear": {
+    "edgeWear": 0.15,
+    "finishVariation": 0.2,
+    "scratches": 0.08
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "pine",
+  "name": "Knotty Pine",
+  "family": "wood",
+  "description": "Knotty pine, oiled: pale wide rings that bend round dark knots, a dead knot checked round its rim, amber resin pooled at the knots and in streaks.",
+  "technique": "Growth rings and knots",
+  "specimen": "slab",
+  "surface": {
+    "color": "#d9b47c",
+    "roughness": 0.55
+  },
+  "structure": {
+    "type": "timber",
+    "kind": "pine",
+    "scale": 2.5,
+    "resin": 0.45,
+    "variation": 0.3,
+    "ringsPerUnit": 9,
+    "earlyColor": "#e2c08a",
+    "lateColor": "#b07a42",
+    "warp": 0.6,
+    "pores": 0.05,
+    "anisotropy": 0.35,
+    "finish": "oiled"
+  },
+  "depth": {
+    "amount": 0.4,
+    "micro": 0.8
+  },
+  "wear": {
+    "dents": 0.15,
+    "edgeWear": 0.15
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

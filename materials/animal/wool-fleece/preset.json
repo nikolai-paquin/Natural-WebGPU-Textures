@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "wool-fleece",
+  "name": "Wool fleece",
+  "family": "animal",
+  "description": "A sheep's fleece: cream wool crimped into curly, clumped locks, greyer down at the skin. Drag across it to brush it.",
+  "technique": "Shell fur",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#efe4c8",
+    "roughness": 0.8
+  },
+  "structure": {
+    "type": "fur",
+    "length": 0.22,
+    "density": 24,
+    "thickness": 1,
+    "curl": 0.8,
+    "clumping": 0.75,
+    "stiffness": 0.55,
+    "rootColor": "#a89878",
+    "tipColor": "#efe4c8",
+    "guard": 0
+  },
+  "behaviour": {
+    "type": "soft"
+  },
+  "response": {
+    "type": "brush"
+  }
+}

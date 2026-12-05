@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "3d-print-layers",
+  "name": "3D-Print Layers",
+  "family": "synthetic",
+  "description": "A part printed in orange PLA: a rounded bead every layer, a few a little proud or shy, the seam a column of small blobs where every layer starts, thin strings drawn across, the highlight drawn out along the layers.",
+  "technique": "Fused filament layers",
+  "specimen": "slab",
+  "surface": {
+    "color": "#e0641e",
+    "roughness": 0.35
+  },
+  "structure": {
+    "type": "polymer",
+    "kind": "print",
+    "scale": 40,
+    "layers": 0.6,
+    "seam": 0.6,
+    "stringing": 0.35,
+    "wobble": 0.4
+  },
+  "depth": {
+    "amount": 0.4,
+    "macro": 0.3,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

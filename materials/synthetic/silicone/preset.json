@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "silicone",
+  "name": "Silicone",
+  "family": "synthetic",
+  "description": "Cast translucent silicone: a soft satin face taking the mould's fine texture, the parting line a thin raised seam with ragged flash, light glowing through it, lint and dust clinging to it.",
+  "technique": "Cast elastomer",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#58a4c0",
+    "roughness": 0.45
+  },
+  "structure": {
+    "type": "polymer",
+    "kind": "silicone",
+    "scale": 4,
+    "mould": 1,
+    "lint": 0.7,
+    "texture": 0.5,
+    "glow": 0.6,
+    "translucency": 0.65
+  },
+  "depth": {
+    "amount": 0.3,
+    "macro": 0.4,
+    "micro": 0.7
+  },
+  "wear": {
+    "dust": 0.1,
+    "finishVariation": 0.3
+  },
+  "behaviour": {
+    "type": "soft"
+  },
+  "response": {
+    "type": "press"
+  }
+}

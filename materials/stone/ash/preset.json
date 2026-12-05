@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "ash",
+  "name": "Ash",
+  "family": "stone",
+  "description": "Wood ash in a cold hearth: pale grey powder in soft swells and slumps, small caked clumps, flecks of charcoal and of white, fully burnt ash.",
+  "technique": "Powder, clumps and flecks",
+  "specimen": "slab",
+  "surface": {
+    "color": "#a6a29c",
+    "roughness": 1
+  },
+  "structure": {
+    "type": "terrain",
+    "kind": "ash",
+    "scale": 3,
+    "clumps": 0.6,
+    "flecks": 0.45,
+    "colors": [
+      "#1a1816",
+      "#f4f2ec"
+    ]
+  },
+  "depth": {
+    "amount": 0.8,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

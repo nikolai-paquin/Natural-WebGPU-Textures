@@ -1,0 +1,73 @@
+# V9-01 after (2026-11-27). Zoom 1, work list + cloth/relief floors + honey/chocolate, 18:00-18:07, 1-min load 3.9-21 (median ~5):
+GPU: ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version) · zoom 1 · high tier · 1440×900 @2×
+  78 fps  cotton-gauze  (under 240)
+  93 fps  washed-linen  (under 240)
+ 127 fps  raw-canvas  (under 240)  (unsteady: counts disagree)
+ 146 fps  fleece  (under 240)
+ 153 fps  relief-bronze  (under 240)
+ 160 fps  dragon-hide  (under 240)
+ 161 fps  modelled-clay  (under 240)
+ 162 fps  linen  (under 240)  (unsteady: counts disagree)
+ 162 fps  wool  (under 240)  (unsteady: counts disagree)
+ 168 fps  denim  (under 240)
+ 173 fps  carved-limestone  (under 240)
+ 175 fps  cast-plaster  (under 240)
+ 180 fps  antique-brass  (under 240)
+ 183 fps  rib-knit  (under 240)
+ 184 fps  wool-knit  (under 240)
+ 224 fps  quartzite  (under 240)
+ 236 fps  concrete  (under 240)
+ 239 fps  corrugated-iron  (under 240)
+ 239 fps  agate  (under 240)
+ 239 fps  corten-steel  (under 240)
+ 239 fps  granite  (under 240)
+ 241 fps  limestone
+ 242 fps  mossy-stone
+ 242 fps  asphalt
+ 246 fps  burl
+ 253 fps  rusted-iron
+ 254 fps  stucco
+ 266 fps  turquoise
+ 288 fps  red-brick-wall
+ 289 fps  flagstone
+ 291 fps  lapis-lazuli
+ 298 fps  wrought-iron
+ 303 fps  epoxy-floor
+ 312 fps  gravel
+ 312 fps  cobblestone
+ 319 fps  tree-roots
+ 332 fps  tuff
+ 367 fps  lichen
+ 723 fps  honey
+ 760 fps  chocolate
+
+# quartzite re-read after its cleft noise was shared (18:14, load ~21), with the others near the line:
+239 fps quartzite; 235 concrete; 239 corrugated-iron; 239 agate; 240 corten-steel; 267 slate
+
+# Zoom 3, work list (18:08-18:14, load 7-26):
+GPU: ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version) · zoom 3 · high tier · 1440×900 @2×
+  94 fps  fleece  (under 120)
+ 149 fps  quartzite
+ 157 fps  antique-brass
+ 161 fps  agate
+ 161 fps  granite
+ 163 fps  corten-steel
+ 164 fps  concrete
+ 164 fps  limestone
+ 167 fps  burl
+ 169 fps  mossy-stone
+ 169 fps  asphalt
+ 171 fps  rusted-iron
+ 172 fps  stucco
+ 183 fps  turquoise
+ 193 fps  lapis-lazuli
+ 204 fps  red-brick-wall
+ 205 fps  wrought-iron
+ 206 fps  flagstone
+ 207 fps  epoxy-floor
+ 218 fps  corrugated-iron
+ 221 fps  tree-roots
+ 229 fps  tuff
+ 233 fps  cobblestone
+ 248 fps  gravel
+ 269 fps  lichen

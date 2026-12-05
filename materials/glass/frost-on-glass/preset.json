@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "frost-on-glass",
+  "name": "Frost on Glass",
+  "family": "glass",
+  "description": "Fern frost on a window pane: dendrites of ice branching at sixty degrees from where they began, white and fine against the clear glass.",
+  "technique": "Dendritic crystals",
+  "specimen": "slab",
+  "surface": {
+    "color": "#ffffff",
+    "roughness": 0.04,
+    "transmission": 1,
+    "ior": 1.5,
+    "thickness": 0.3,
+    "attenuationColor": "#e6f0f4",
+    "attenuationDistance": 4
+  },
+  "structure": {
+    "type": "glass",
+    "scale": 1.5,
+    "rime": 0.9,
+    "rimeSize": 2.6
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 0.3,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

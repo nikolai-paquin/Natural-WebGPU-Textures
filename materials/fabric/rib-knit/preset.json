@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "rib-knit",
+  "name": "Rib Knit",
+  "family": "fabric",
+  "description": "Charcoal wool in a 1 x 1 rib: knit columns standing out from sunken purl ones, a marled two-ply yarn and a fine fibre halo.",
+  "technique": "Machine knitted",
+  "specimen": "drape",
+  "surface": {
+    "color": "#3c3b3a",
+    "roughness": 0.95,
+    "sheen": 0.5,
+    "sheenColor": "#5a5856",
+    "sheenRoughness": 0.7
+  },
+  "structure": {
+    "type": "weave",
+    "pattern": "rib",
+    "threadsPerUnit": 34,
+    "warpColor": "#454442",
+    "weftColor": "#2c2b2a",
+    "fleckColor": "#6a6866",
+    "relief": 0.85,
+    "irregularity": 0.3,
+    "twist": 0.6,
+    "variation": 0.6,
+    "fuzz": 0.5,
+    "fuzzLength": 0.35,
+    "lustre": 0.04,
+    "sag": 0.75
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

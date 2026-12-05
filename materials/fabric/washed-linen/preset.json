@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "washed-linen",
+  "name": "Washed Linen",
+  "family": "fabric",
+  "description": "Pale stone-washed flax in a fine plain weave: soft irregular creases from drying, slubbed uneven yarns and a dry, chalky face.",
+  "technique": "Woven threads",
+  "specimen": "swatch",
+  "surface": {
+    "color": "#c9c3b6",
+    "roughness": 0.92
+  },
+  "structure": {
+    "type": "weave",
+    "pattern": "plain",
+    "threadsPerUnit": 120,
+    "warpColor": "#cdc7ba",
+    "weftColor": "#c2bcae",
+    "relief": 0.6,
+    "gap": 0.08,
+    "irregularity": 0.8,
+    "twist": 0.25,
+    "variation": 0.35,
+    "fuzz": 0.25,
+    "fuzzLength": 0.25,
+    "lustre": 0.04,
+    "crumple": 1
+  },
+  "wear": {
+    "finishVariation": 0.6
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  },
+  "depth": {
+    "amount": 0.7
+  }
+}

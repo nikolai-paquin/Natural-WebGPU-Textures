@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "pineapple",
+  "name": "Pineapple",
+  "family": "fruit",
+  "description": "A pineapple's skin: hexagonal fruitlets packed in eight and thirteen spirals, each with a pointed bract and a dark scar, gold from the base up and still green toward the top.",
+  "technique": "Fibonacci spiral fruitlets",
+  "specimen": "fruit",
+  "surface": {
+    "color": "#d8982a",
+    "roughness": 0.6
+  },
+  "structure": {
+    "type": "orchard",
+    "kind": "fruitlet",
+    "scale": 5,
+    "bracts": 0.75,
+    "ripeness": 0.6,
+    "colors": [
+      "#5a6a20",
+      "#6a4a24"
+    ]
+  },
+  "depth": {
+    "amount": 0.9,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

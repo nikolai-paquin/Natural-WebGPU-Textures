@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "shibori",
+  "name": "Shibori",
+  "family": "fabric",
+  "description": "Indigo shibori: white cotton bound at points and dipped, each bound spot left a pale ring of radial pleats, the dye uneven and wicked along the yarns, the binding's creases still in it.",
+  "technique": "Resist dyed",
+  "specimen": "drape",
+  "surface": {
+    "color": "#3a4a72",
+    "roughness": 0.85
+  },
+  "structure": {
+    "type": "loom",
+    "pattern": "plain",
+    "threadsPerUnit": 140,
+    "warpColor": "#ece8de",
+    "weftColor": "#e6e1d5",
+    "dye": "shibori",
+    "dyeColor": "#1c2a54",
+    "dyeScale": 3.5,
+    "relief": 0.5,
+    "twist": 0.3,
+    "irregularity": 0.4,
+    "variation": 0.2,
+    "fuzz": 0.12,
+    "lustre": 0.03,
+    "crumple": 0.55,
+    "sag": 0.55
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  },
+  "wear": {}
+}

@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "stucco",
+  "name": "Stucco",
+  "family": "stone",
+  "description": "Hand-thrown stucco render: a lime plaster knocked down with a trowel, lumpy peaks flattened into smooth pads, coarse sand in the hollows, warm off-white with faint dirt in the low places.",
+  "technique": "Trowelled render",
+  "specimen": "slab",
+  "surface": {
+    "color": "#e2d9c6",
+    "roughness": 0.92
+  },
+  "structure": {
+    "type": "stone",
+    "scale": 2.5,
+    "trowel": 0.9,
+    "granular": 0.4,
+    "grainSize": 90,
+    "grainColors": [
+      "#ece4d2",
+      "#b9ae99"
+    ],
+    "voids": 0.25,
+    "voidSize": 50
+  },
+  "depth": {
+    "amount": 0.8,
+    "macro": 0.9,
+    "micro": 0.8
+  },
+  "wear": {
+    "dust": 0.2,
+    "dustColor": "#b8ad98",
+    "stains": 0.25,
+    "stainColor": "#7a6c58",
+    "toolMarks": 0.2,
+    "tool": "claw"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

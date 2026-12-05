@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "rubber",
+  "name": "Rubber",
+  "family": "synthetic",
+  "description": "Black studded rubber matting: raised coin studs over a moulded grain, a whitish wax bloom in patches and round the studs.",
+  "technique": "Moulded elastomer",
+  "specimen": "slab",
+  "surface": {
+    "color": "#1c1c1d",
+    "roughness": 0.6
+  },
+  "structure": {
+    "type": "coating",
+    "kind": "rubber",
+    "scale": 5,
+    "studs": 0.8,
+    "bloom": 0.35,
+    "colors": [
+      "#7a7874",
+      "#1c1c1d"
+    ]
+  },
+  "depth": {
+    "amount": 0.9,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "wear": {
+    "dust": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "waffle",
+  "name": "Waffle",
+  "family": "food",
+  "description": "A Belgian waffle: deep square pockets between ridges browned dark by the iron, syrup pooled in a few, icing sugar dusted over.",
+  "technique": "Batter baked in a gridded iron",
+  "specimen": "slab",
+  "surface": {
+    "color": "#f0d090",
+    "roughness": 0.55
+  },
+  "structure": {
+    "type": "bakery",
+    "kind": "waffle",
+    "scale": 2.2,
+    "browning": 0.75,
+    "pockets": 0.8,
+    "ridges": 0.4,
+    "syrup": 0.3,
+    "dusting": 0.12,
+    "colors": [
+      "#d89a3c",
+      "#7a4a1e",
+      "#f6f2ea"
+    ]
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

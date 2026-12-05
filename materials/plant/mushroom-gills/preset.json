@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "mushroom-gills",
+  "name": "Mushroom Gills",
+  "family": "plant",
+  "description": "The underside of a field mushroom: thin pink-brown gills running out from the stem, shorter ones between, edges catching the light over deep shadowed gaps.",
+  "technique": "Radial lamellae",
+  "specimen": "mushroom-under",
+  "surface": {
+    "color": "#b88a74",
+    "roughness": 0.7
+  },
+  "structure": {
+    "type": "fungus",
+    "kind": "gills",
+    "scale": 5,
+    "variation": 0.5,
+    "thickness": 0.4,
+    "spores": 0.5,
+    "colors": [
+      "#5a3a2a",
+      "#ece2d4",
+      "#22160f"
+    ]
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "walnut",
+  "name": "Walnut",
+  "family": "wood",
+  "description": "Dark chocolate walnut with a wavy figure and streaks of colour across the grain, under a clear lacquer.",
+  "technique": "Solid growth rings",
+  "specimen": "slab",
+  "surface": {
+    "color": "#5a3a26",
+    "roughness": 0.5
+  },
+  "structure": {
+    "type": "wood",
+    "ringsPerUnit": 12,
+    "earlyColor": "#6b4630",
+    "lateColor": "#3a2316",
+    "warp": 0.8,
+    "figure": 0.5,
+    "pores": 0.35,
+    "anisotropy": 0.45,
+    "finish": "lacquered"
+  },
+  "depth": {
+    "amount": 0.3,
+    "macro": 0.15,
+    "micro": 0.5
+  },
+  "wear": {
+    "finishVariation": 0.25,
+    "scratches": 0.1,
+    "edgeWear": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

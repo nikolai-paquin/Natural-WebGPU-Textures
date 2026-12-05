@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "latex",
+  "name": "Latex",
+  "family": "synthetic",
+  "description": "Thin natural latex: glossy and paler where stretched, wrinkled where slack, light coming through it, dusted with a powdery talc bloom that is wiped off where hands have been.",
+  "technique": "Dipped rubber, talc bloom",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#c98a4a",
+    "roughness": 0.25
+  },
+  "structure": {
+    "type": "polymer",
+    "kind": "latex",
+    "scale": 12,
+    "bloom": 0.55,
+    "wrinkles": 0.6,
+    "glow": 0.4,
+    "translucency": 0.4
+  },
+  "depth": {
+    "amount": 0.3,
+    "macro": 0.6,
+    "micro": 0.4
+  },
+  "wear": {
+    "finishVariation": 0.3
+  },
+  "behaviour": {
+    "type": "soft"
+  },
+  "response": {
+    "type": "press"
+  }
+}

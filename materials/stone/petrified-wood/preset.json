@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "petrified-wood",
+  "name": "Petrified Wood",
+  "family": "stone",
+  "description": "A polished section of petrified wood: growth rings kept in chalcedony round an off-centre pith, stained red, yellow and grey in broad zones, radial checks and a hollow heart filled with white quartz, the bark's dark rind round the edge.",
+  "technique": "Silicified growth rings",
+  "specimen": "slab",
+  "surface": {
+    "color": "#a8482a",
+    "roughness": 0.15
+  },
+  "structure": {
+    "type": "rock",
+    "kind": "petrified",
+    "scale": 2,
+    "variation": 0.6,
+    "rings": 0.5,
+    "checks": 0.5,
+    "zones": 0.4,
+    "bark": 0.6
+  },
+  "depth": {
+    "amount": 0.6,
+    "macro": 0.5,
+    "micro": 0.6
+  },
+  "wear": {
+    "scratches": 0.05,
+    "pitting": 0.08
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

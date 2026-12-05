@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "rattan-weave",
+  "name": "Rattan Weave",
+  "family": "plant",
+  "description": "Flat rattan cane woven over and under: glassy honey strips arching across each other, open squares between, darker nodes along the cane.",
+  "technique": "Woven cane",
+  "specimen": "slab",
+  "surface": {
+    "color": "#c89a58",
+    "roughness": 0.35
+  },
+  "structure": {
+    "type": "timber",
+    "kind": "rattan",
+    "scale": 6,
+    "cracks": 0.4,
+    "variation": 0.35,
+    "accentColor": "#8a5a2a",
+    "deepColor": "#140e0a"
+  },
+  "depth": {
+    "amount": 0.7
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

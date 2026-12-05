@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "concrete",
+  "name": "Concrete",
+  "family": "stone",
+  "description": "Cast concrete: grey aggregate just under a skin of cement paste, bugholes of many sizes, form-oil stains, hairline cracks and a soft trowelled sheen in places.",
+  "technique": "Aggregate under paste skin",
+  "specimen": "slab",
+  "surface": {
+    "color": "#9d9a94",
+    "roughness": 0.82
+  },
+  "structure": {
+    "type": "stone",
+    "scale": 1.2,
+    "aggregate": 0.75,
+    "aggregateSize": 9,
+    "aggregateColors": [
+      "#958f87",
+      "#aaa49b",
+      "#7f7b75",
+      "#9d9282"
+    ],
+    "skin": 0.9,
+    "proud": 0.35,
+    "voids": 0.55,
+    "voidSize": 28,
+    "cracks": 0.3,
+    "crackSize": 3,
+    "trowel": 0.5
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 0.25,
+    "micro": 0.8
+  },
+  "wear": {
+    "stains": 0.4,
+    "stainColor": "#55524b"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

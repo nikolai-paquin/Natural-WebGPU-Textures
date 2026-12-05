@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "crepe",
+  "name": "Crepe",
+  "family": "fabric",
+  "description": "Plum wool crepe: hard-twisted yarns in a plain weave, relaxed into a fine, pebbled, matte crinkle that never takes a shine.",
+  "technique": "Woven threads",
+  "specimen": "drape",
+  "surface": {
+    "color": "#4a2236",
+    "roughness": 0.95,
+    "sheen": 0.35,
+    "sheenColor": "#7a5868",
+    "sheenRoughness": 0.7
+  },
+  "structure": {
+    "type": "loom",
+    "pattern": "plain",
+    "threadsPerUnit": 190,
+    "warpColor": "#4e2439",
+    "weftColor": "#45202f",
+    "relief": 0.5,
+    "twist": 0.9,
+    "irregularity": 0.25,
+    "variation": 0.2,
+    "fuzz": 0.2,
+    "lustre": 0.02,
+    "crinkle": 1,
+    "sag": 0.75
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

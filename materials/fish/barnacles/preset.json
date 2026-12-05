@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "barnacles",
+  "name": "Barnacles",
+  "family": "fish",
+  "description": "A rock crowded with acorn barnacles: cones of ribbed wall plates pressed into polygons, each opening closed by its plates in a slit, some dead and empty, young ones in the gaps, green algae over the rock and the walls' feet.",
+  "technique": "Crowded plated cones",
+  "specimen": "slab",
+  "surface": {
+    "color": "#cfc8ba",
+    "roughness": 0.8
+  },
+  "structure": {
+    "type": "marine",
+    "kind": "barnacles",
+    "scale": 5,
+    "variation": 0.6,
+    "crowd": 0.62,
+    "dead": 0.3,
+    "ribs": 0.65,
+    "algae": 0.35
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 1
+  },
+  "wear": {
+    "dust": 0.1,
+    "stains": 0.2
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

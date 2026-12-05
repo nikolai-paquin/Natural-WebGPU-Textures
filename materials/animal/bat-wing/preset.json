@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "bat-wing",
+  "name": "Bat Wing",
+  "family": "animal",
+  "description": "A bat's wing membrane held to the light: thin dark skin stretched between long finger bones, crossed by fine elastin fibres that wrinkle it, blood vessels branching through, a few pale healed punctures; light shows through it.",
+  "technique": "Stretched membrane",
+  "specimen": "slab",
+  "surface": {
+    "color": "#3a2c26",
+    "roughness": 0.6
+  },
+  "structure": {
+    "type": "skin",
+    "kind": "batwing",
+    "scale": 2.5,
+    "variation": 0.5,
+    "bones": 0.6,
+    "fibres": 0.65,
+    "vessels": 0.45,
+    "scars": 0.3,
+    "translucency": 0.55
+  },
+  "depth": {
+    "amount": 0.6,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

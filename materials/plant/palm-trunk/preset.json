@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "palm-trunk",
+  "name": "Palm Trunk",
+  "family": "plant",
+  "description": "A palm's trunk after its leaf bases have fallen: rough grey skin ringed by the leaf scars, each a shallow brown band with a torn lip at its top, the rings unevenly spaced, tilted and wavy, the skin between split by fine cracks along its fibres.",
+  "technique": "Leaf-scar rings",
+  "specimen": "slab",
+  "surface": {
+    "color": "#7e7b72",
+    "roughness": 0.88
+  },
+  "structure": {
+    "type": "grove",
+    "kind": "palm",
+    "scale": 2.2,
+    "variation": 0.5,
+    "fibre": 0.6,
+    "broken": 0.3,
+    "disorder": 0.85,
+    "colors": [
+      "#5a4430",
+      "#b4b0a0",
+      "#1c1812"
+    ]
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 1
+  },
+  "wear": {
+    "dust": 0.15
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

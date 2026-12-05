@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "charcoal",
+  "name": "Charcoal",
+  "family": "wood",
+  "description": "Lump charcoal: burnt wood, deep black, broken into chunks of very uneven size by deep checks along the grain and slanting cross-breaks that never line up, corners knocked off, end-grain rings on a few, a silvery graphite sheen on some faces, grey ash in the checks.",
+  "technique": "Cubic checking, graphite sheen",
+  "specimen": "slab",
+  "surface": {
+    "color": "#2c2c2e",
+    "roughness": 0.5
+  },
+  "structure": {
+    "type": "terrain",
+    "kind": "charcoal",
+    "scale": 4.5,
+    "direction": 0.25,
+    "cracks": 0.8,
+    "rings": 0.25,
+    "lustre": 0.7,
+    "colors": [
+      "#050505",
+      "#8a8882"
+    ]
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.8
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

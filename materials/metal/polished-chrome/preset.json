@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "polished-chrome",
+  "name": "Polished Chrome",
+  "family": "metal",
+  "description": "Chrome plate polished to a mirror: the room sharp in it, a faint swirl of buffing, fine hairline scratches and a few pits where the plating has failed.",
+  "technique": "Mirror plate",
+  "specimen": "knot",
+  "surface": {
+    "color": "#d6d9dc",
+    "roughness": 0.03,
+    "metalness": 1
+  },
+  "structure": {
+    "type": "metal",
+    "brush": 0.06,
+    "brushStyle": "circular",
+    "brushScale": 900
+  },
+  "depth": {
+    "amount": 0.15,
+    "macro": 0.1,
+    "micro": 0.4
+  },
+  "wear": {
+    "scratches": 0.2,
+    "scratchSpread": 1,
+    "pitting": 0.05,
+    "pitSize": 200,
+    "stains": 0.1,
+    "stainColor": "#8a8f94"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

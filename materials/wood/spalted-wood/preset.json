@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "spalted-wood",
+  "name": "Spalted Wood",
+  "family": "wood",
+  "description": "Spalted beech, sanded and oiled: pale wood crossed by black zone lines where fungi met, stained pink-brown and bleached between.",
+  "technique": "Zone lines",
+  "specimen": "slab",
+  "surface": {
+    "color": "#e2d0ac",
+    "roughness": 0.45,
+    "clearcoat": 0.3,
+    "clearcoatRoughness": 0.2
+  },
+  "structure": {
+    "type": "lumber",
+    "kind": "spalt",
+    "scale": 3.5,
+    "rings": 11,
+    "variation": 0.5,
+    "colors": [
+      "#c8b08a",
+      "#b88a6e",
+      "#14100c"
+    ],
+    "pores": 0.1,
+    "rays": 0,
+    "lines": 0.85,
+    "zones": 0.6,
+    "punky": 0.2
+  },
+  "depth": {
+    "amount": 0.3,
+    "macro": 0.4,
+    "micro": 0.7
+  },
+  "wear": {
+    "finishVariation": 0.2,
+    "edgeWear": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

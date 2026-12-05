@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "river-pebbles",
+  "name": "River Pebbles",
+  "family": "stone",
+  "description": "A bed of river pebbles packed in sand: rounded stones of differing size and stone, grey, slate, ochre and white, some speckled, some crossed by a quartz vein, standing proud and casting short shadows.",
+  "technique": "Packed rounded stones",
+  "specimen": "slab",
+  "surface": {
+    "color": "#8a857d",
+    "roughness": 0.55
+  },
+  "structure": {
+    "type": "masonry",
+    "kind": "pebbles",
+    "colors": [
+      "#4f4d4b",
+      "#b49b78",
+      "#d8d2c6"
+    ],
+    "variation": 0.7
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.5
+  },
+  "wear": {
+    "dust": 0.15,
+    "dustColor": "#b3a58c"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

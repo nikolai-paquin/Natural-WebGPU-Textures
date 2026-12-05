@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "salmon-skin",
+  "name": "Salmon skin",
+  "family": "fish",
+  "description": "An Atlantic salmon's flank: small silver scales under a wet film, blue-grey along the back, scattered with black spots and crosses above the lateral line.",
+  "technique": "Overlapping scales, marks over them",
+  "specimen": "fish",
+  "surface": {
+    "color": "#d6dade",
+    "roughness": 0.3
+  },
+  "structure": {
+    "type": "scales",
+    "scale": 1.8,
+    "shape": "cycloid",
+    "irregularity": 0.3,
+    "flow": 0.2,
+    "dome": 0.35,
+    "ridges": 0.2,
+    "rings": 0.25,
+    "margin": 0.3,
+    "edge": 0.5,
+    "film": 0.4,
+    "silver": 0.75,
+    "wetness": 0.5,
+    "backColor": "#2a3442",
+    "spots": 0.9,
+    "markColor": "#12161a"
+  },
+  "depth": {
+    "amount": 0.4
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

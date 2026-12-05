@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "oil-paint-impasto",
+  "name": "Oil Paint Impasto",
+  "family": "paint",
+  "description": "Oil paint laid on thick with brush and palette knife: ridged strokes, paint piled where the brush lifted, flat knife plateaux with squeezed lips, colours streaked unmixed.",
+  "technique": "Brush and knife strokes",
+  "specimen": "slab",
+  "surface": {
+    "color": "#d8b13c",
+    "roughness": 0.32
+  },
+  "structure": {
+    "type": "coating",
+    "kind": "impasto",
+    "scale": 2.2,
+    "direction": 0.15,
+    "knife": 0.3,
+    "variation": 0.55,
+    "colors": [
+      "#e9e1c8",
+      "#2d5a8c"
+    ]
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.8
+  },
+  "wear": {
+    "dust": 0.08
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

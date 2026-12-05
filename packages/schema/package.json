@@ -1,0 +1,19 @@
+{
+  "name": "@natural-textures/schema",
+  "version": "0.1.0",
+  "description": "Every editable field of a Natural Textures material preset, described for inspectors and agents: paths, ranges, defaults, plain-words help, a JSON Schema, and get/set/diff.",
+  "license": "MIT",
+  "keywords": ["natural-textures", "material", "preset", "json-schema", "inspector"],
+  "repository": { "type": "git", "url": "git+https://github.com/nikolai-paquin/Natural-WebGPU-Textures.git", "directory": "packages/schema" },
+  "homepage": "https://github.com/nikolai-paquin/Natural-WebGPU-Textures#readme",
+  "bugs": "https://github.com/nikolai-paquin/Natural-WebGPU-Textures/issues",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" }, "./package.json": "./package.json" },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": { "build": "vite build && tsc -p tsconfig.build.json" },
+  "peerDependencies": { "@natural-textures/core": "*" },
+  "peerDependenciesMeta": { "@natural-textures/core": { "optional": true } }
+}

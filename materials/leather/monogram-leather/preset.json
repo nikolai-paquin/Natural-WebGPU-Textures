@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "id": "monogram-leather",
+  "name": "Monogram Leather",
+  "family": "leather",
+  "description": "Tan full-grain leather with an italic monogram debossed into it by a hot die: the grain pressed flat and darker in the letters, their lips burnished.",
+  "technique": "Debossed monogram",
+  "specimen": "card",
+  "surface": {
+    "color": "#7a4a2a",
+    "roughness": 0.55,
+    "sheen": 0.2,
+    "sheenColor": "#a8744c",
+    "sheenRoughness": 0.5
+  },
+  "structure": {
+    "type": "leather",
+    "grain": 0.7,
+    "grainSize": 70,
+    "creases": 0.4,
+    "pores": 0.5,
+    "polish": 0.4,
+    "mottle": 0.3,
+    "mottleColor": "#5a3018"
+  },
+  "mark": {
+    "text": "R&M",
+    "font": "Georgia, \"Times New Roman\", serif",
+    "weight": 500,
+    "italic": true,
+    "mode": "deboss",
+    "depth": 0.45,
+    "size": 0.85
+  },
+  "depth": {
+    "amount": 0.6,
+    "macro": 0.6,
+    "micro": 0.8
+  },
+  "wear": {
+    "edgeWear": 0.4,
+    "scratches": 0.1,
+    "finishVariation": 0.3
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

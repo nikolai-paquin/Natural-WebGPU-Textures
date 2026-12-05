@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "water",
+  "name": "Water",
+  "family": "liquid",
+  "description": "Clear water in a pale basin: small waves running over it, the floor below bent by them and laced with moving caustics, a faint green-blue with depth.",
+  "technique": "Height-field pool",
+  "specimen": "pool",
+  "surface": {
+    "color": "#d8e4e6",
+    "roughness": 0.02,
+    "ior": 1.33,
+    "attenuationColor": "#9fd3cf",
+    "attenuationDistance": 1.6
+  },
+  "structure": {
+    "type": "fluid",
+    "kind": "water",
+    "scale": 4,
+    "ripples": 0.35,
+    "floorColor": "#d7d0bd"
+  },
+  "behaviour": {
+    "type": "viscous",
+    "viscosity": 0.35,
+    "waveSpeed": 0.5,
+    "surfaceTension": 0.4
+  },
+  "response": {
+    "type": "stir"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "ripstop",
+  "name": "Ripstop",
+  "family": "fabric",
+  "description": "Orange ripstop nylon: a fine, tight, glossy plain weave with a doubled yarn every twelve each way, woven in pairs, standing in a grid that stops a tear.",
+  "technique": "Woven threads",
+  "specimen": "drape",
+  "surface": {
+    "color": "#d4521f",
+    "roughness": 0.42
+  },
+  "structure": {
+    "type": "loom",
+    "pattern": "plain",
+    "threadsPerUnit": 160,
+    "ripstop": 10,
+    "warpColor": "#d9561f",
+    "weftColor": "#c84a1a",
+    "relief": 0.45,
+    "variation": 0.05,
+    "lustre": 0.45,
+    "crumple": 0.5,
+    "sag": 0.6
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

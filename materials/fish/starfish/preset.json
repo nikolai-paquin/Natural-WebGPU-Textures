@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "starfish",
+  "name": "Starfish",
+  "family": "fish",
+  "description": "A starfish's back: orange skin over a net of ossicles bearing blunt white-tipped spines, soft papulae in the meshes between.",
+  "technique": "Ossicle net, spines, papulae",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#d6622a",
+    "roughness": 0.75
+  },
+  "structure": {
+    "type": "hide",
+    "kind": "starfish",
+    "spines": 0.65,
+    "net": 0.5,
+    "papulae": 0.5,
+    "colors": [
+      "#f2e0c0",
+      "#7a2a10"
+    ]
+  },
+  "depth": {
+    "amount": 0.7,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

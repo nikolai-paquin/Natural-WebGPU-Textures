@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "cactus",
+  "name": "Cactus",
+  "family": "leaf",
+  "description": "A barrel cactus: green ribs from top to base, a row of white woolly areoles along each crest, each with a star of yellow spines.",
+  "technique": "Ribs, areoles and spines",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#3a6a2a",
+    "roughness": 0.55
+  },
+  "structure": {
+    "type": "foliage",
+    "kind": "cactus",
+    "scale": 6,
+    "ribs": 0.5,
+    "areoles": 0.8,
+    "spines": 0.8,
+    "colors": [
+      "#f0ece0",
+      "#d8b860"
+    ]
+  },
+  "depth": {
+    "amount": 0.8,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

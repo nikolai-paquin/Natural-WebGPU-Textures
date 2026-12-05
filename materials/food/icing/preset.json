@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "icing",
+  "name": "Icing",
+  "family": "food",
+  "description": "White royal icing piped in rows of shell borders, each shell grooved by the star tip and lying over the last, a satin coat crazed between.",
+  "technique": "Piped royal icing",
+  "specimen": "slab",
+  "surface": {
+    "color": "#f8f4ee",
+    "roughness": 0.4
+  },
+  "structure": {
+    "type": "confection",
+    "kind": "icing",
+    "scale": 3,
+    "piping": 0.85,
+    "cracks": 0.2
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

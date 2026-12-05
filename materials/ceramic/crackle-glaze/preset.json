@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "crackle-glaze",
+  "name": "Crackle Glaze",
+  "family": "ceramic",
+  "description": "A thick grey-green stoneware glaze crazed as it cooled: a network of large dark-stained cracks, finer golden ones between, the coat pooling deeper in the hollows.",
+  "technique": "Two-scale crackle network",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#a7b096",
+    "roughness": 0.12
+  },
+  "structure": {
+    "type": "glaze",
+    "bodyColor": "#5d4a3c",
+    "coat": 0.85,
+    "opacity": 0.75,
+    "pooling": 0.3,
+    "thinEdges": 0.7,
+    "crackle": 0.9,
+    "crackleSize": 7,
+    "crackleColor": "#231b16",
+    "pinholes": 0.3,
+    "throwing": 0.25,
+    "grog": 0,
+    "scale": 1.5
+  },
+  "depth": {
+    "amount": 0.4,
+    "macro": 0.12,
+    "micro": 0.6
+  },
+  "wear": {
+    "finishVariation": 0.3,
+    "chips": 0.05,
+    "dust": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

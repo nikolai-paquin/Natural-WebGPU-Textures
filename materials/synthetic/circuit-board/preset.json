@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "circuit-board",
+  "name": "Circuit Board",
+  "family": "synthetic",
+  "description": "A printed circuit board: copper traces at right angles with 45-degree corners under a glossy green solder mask that shows them in relief, tinned pads and drilled vias, white silkscreen outlines and invented marks.",
+  "technique": "Solder mask over copper",
+  "specimen": "slab",
+  "surface": {
+    "color": "#1f6a3a",
+    "roughness": 0.3
+  },
+  "structure": {
+    "type": "technical",
+    "kind": "circuit",
+    "scale": 10,
+    "traces": 0.55,
+    "parts": 0.3,
+    "silk": 0.8
+  },
+  "depth": {
+    "amount": 0.3,
+    "macro": 0.2,
+    "micro": 1
+  },
+  "wear": {
+    "dust": 0.08,
+    "scratches": 0.05
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

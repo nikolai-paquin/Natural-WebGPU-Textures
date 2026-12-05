@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "permafrost",
+  "name": "Permafrost",
+  "family": "weather",
+  "description": "A cut face of permafrost: dark frozen silt with lenses of clear ice lying across it, thin ice veins joining them, small stones set in it, rime on the silt.",
+  "technique": "Segregated ice in silt",
+  "specimen": "slab",
+  "surface": {
+    "color": "#4a4238",
+    "roughness": 0.9
+  },
+  "structure": {
+    "type": "frozen",
+    "kind": "permafrost",
+    "scale": 2.2,
+    "lenses": 0.65,
+    "stones": 0.3,
+    "rime": 0.35,
+    "colors": [
+      "#8a9ca6",
+      "#4a4640"
+    ]
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.7
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

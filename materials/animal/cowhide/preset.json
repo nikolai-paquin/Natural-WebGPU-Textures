@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "cowhide",
+  "name": "Cowhide",
+  "family": "animal",
+  "description": "Hair-on cowhide: short white hair with large black patches, their edges ragged and wandering. Drag across it to brush it.",
+  "technique": "Shell fur, thresholded noise patches",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#f0ece4",
+    "roughness": 0.6
+  },
+  "structure": {
+    "type": "fur",
+    "length": 0.03,
+    "density": 72,
+    "thickness": 0.85,
+    "clumping": 0.05,
+    "stiffness": 0.85,
+    "rootColor": "#d8d0c2",
+    "tipColor": "#f2eee6",
+    "guard": 0.02,
+    "pattern": "patches",
+    "patternColor": "#1c1612",
+    "patternScale": 3.5
+  },
+  "behaviour": {
+    "type": "soft"
+  },
+  "response": {
+    "type": "brush"
+  }
+}

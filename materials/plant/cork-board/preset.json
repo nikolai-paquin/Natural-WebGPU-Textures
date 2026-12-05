@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "cork-board",
+  "name": "Cork Pinboard",
+  "family": "plant",
+  "description": "A cork pinboard: fine pressed granules in many tans, small voids between, clusters of pin holes where notices hung, and richer rectangles where the paper kept the light off.",
+  "technique": "Agglomerated cork, used",
+  "specimen": "slab",
+  "surface": {
+    "color": "#b88a58",
+    "roughness": 0.9
+  },
+  "structure": {
+    "type": "interior",
+    "kind": "cork",
+    "scale": 11,
+    "pins": 0.6,
+    "sheets": 0.5,
+    "voids": 0.4,
+    "colors": [
+      "#dcb888",
+      "#5a3820",
+      "#ffffff"
+    ]
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 0.3,
+    "micro": 1
+  },
+  "wear": {
+    "dust": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

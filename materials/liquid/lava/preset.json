@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "id": "lava",
+  "name": "Lava",
+  "family": "liquid",
+  "description": "Lava cooling in its pool: a black crust of plates wrinkled into ropes, the cracks between them still molten and glowing orange, their edges a dull red.",
+  "technique": "Cooling crust",
+  "specimen": "pool",
+  "surface": {
+    "color": "#1a1716",
+    "roughness": 0.85,
+    "emissiveIntensity": 1.2
+  },
+  "structure": {
+    "type": "fluid",
+    "kind": "lava",
+    "scale": 3.2,
+    "crust": 0.7,
+    "temperature": 1350
+  },
+  "behaviour": {
+    "type": "viscous",
+    "viscosity": 0.95,
+    "waveSpeed": 0.1,
+    "surfaceTension": 0.2
+  },
+  "response": {
+    "type": "stir"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "moss",
+  "name": "Moss",
+  "family": "plant",
+  "description": "A deep cushion of moss: tiny leafy shoots packed side by side in soft swells, damp and dark down in the hollows, a few tips dried brown.",
+  "technique": "Shoot cushion relief",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#5f7d27",
+    "roughness": 0.85
+  },
+  "structure": {
+    "type": "nature",
+    "kind": "moss",
+    "scale": 10,
+    "damp": 0.6,
+    "dry": 0.18,
+    "colors": [
+      "#8a6a3a",
+      "#2c3a18"
+    ]
+  },
+  "depth": {
+    "amount": 0.9,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "id": "carved-limestone",
+  "name": "Carved Limestone",
+  "family": "stone",
+  "description": "An Art Deco sunburst cut in pale warm limestone: crisp stepped planes with a shadow line at their foot, porous and pitted, the ground dressed with fine upright chisel strokes, a little dust in the hollows.",
+  "technique": "Carved panel, tooled ground",
+  "specimen": "relief",
+  "surface": {
+    "color": "#d9d1c3",
+    "roughness": 0.9
+  },
+  "structure": {
+    "type": "stone",
+    "scale": 1.2,
+    "grain": 0.2,
+    "grainSize": 180,
+    "grainColors": [
+      "#e6e0d5",
+      "#aaa294"
+    ],
+    "warp": 0.4
+  },
+  "relief": {
+    "motif": "geometric",
+    "seed": 2,
+    "depth": 0.6,
+    "edge": "crisp",
+    "ground": "tooled",
+    "border": "raised",
+    "tools": "ground"
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 0.15,
+    "micro": 0.8
+  },
+  "wear": {
+    "pitting": 0.7,
+    "pitSize": 80,
+    "toolMarks": 0.35,
+    "tool": "chisel",
+    "toolScale": 60,
+    "toolAngle": 90,
+    "dust": 0.25,
+    "dustColor": "#e4ddd0"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

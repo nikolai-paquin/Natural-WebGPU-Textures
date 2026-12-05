@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "emerald",
+  "name": "Emerald",
+  "family": "gem",
+  "description": "An emerald in a step cut (beryl, index 1.58): a rectangle with cut corners, its pavilion's steps mirrored in one another down through the table, the green softened by its jardin of wispy veils and a few open fractures inside.",
+  "technique": "Step-cut beryl",
+  "specimen": "gem-step",
+  "surface": {
+    "color": "#127a46",
+    "roughness": 0.03,
+    "transmission": 1,
+    "ior": 1.58,
+    "attenuationColor": "#34d07c",
+    "attenuationDistance": 0.9,
+    "dispersion": 0.48
+  },
+  "structure": {
+    "type": "crystal",
+    "scale": 2,
+    "veils": 0.25,
+    "feathers": 0.5,
+    "inclusions": 0.08
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

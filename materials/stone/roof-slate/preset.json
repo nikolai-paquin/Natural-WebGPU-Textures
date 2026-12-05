@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "roof-slate",
+  "name": "Roof Slate",
+  "family": "stone",
+  "description": "Welsh roof slates double-lapped in courses: each course stepping out over the one below, blue-grey split faces with cleft and bedding streaks, ragged dressed edges, dark gaps between slates and a few rust spots.",
+  "technique": "Slates in courses",
+  "specimen": "slab",
+  "surface": {
+    "color": "#454b55",
+    "roughness": 0.78
+  },
+  "structure": {
+    "type": "masonry",
+    "kind": "slates",
+    "colors": [
+      "#4c525c",
+      "#3d424b",
+      "#474c53"
+    ],
+    "variation": 0.5
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.7
+  },
+  "wear": {
+    "dust": 0.1,
+    "dustColor": "#8a8c88",
+    "stains": 0.2,
+    "stainColor": "#2d2a26"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

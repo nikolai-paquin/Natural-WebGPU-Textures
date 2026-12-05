@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "sandpaper",
+  "name": "Sandpaper",
+  "family": "synthetic",
+  "description": "Coarse aluminium-oxide sandpaper: sharp brown grains stood on end in a resin bond, their facets glinting, loaded with pale swarf in patches and creased where it was folded over a block, the grit shed along the fold.",
+  "technique": "Grit in resin on paper",
+  "specimen": "slab",
+  "surface": {
+    "color": "#8a4a2c",
+    "roughness": 0.55
+  },
+  "structure": {
+    "type": "interior",
+    "kind": "sand",
+    "scale": 24,
+    "loading": 0.35,
+    "crease": 0.5,
+    "sparkle": 0.6,
+    "colors": [
+      "#2a1810",
+      "#e6dccb",
+      "#ffffff"
+    ]
+  },
+  "depth": {
+    "amount": 0.7,
+    "macro": 0.3,
+    "micro": 1
+  },
+  "wear": {
+    "dust": 0.15,
+    "dustColor": "#ddd2bf"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

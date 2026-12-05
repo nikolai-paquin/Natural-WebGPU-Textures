@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "terrazzo-tile",
+  "name": "Terrazzo Tile",
+  "family": "stone",
+  "description": "Honed terrazzo tiles set in grey grout: fine marble chips in a pale matrix, each tile its own cut of the block and a little out of level, arrises softened and spalled here and there, a matte honed face.",
+  "technique": "Cut tiles, honed, grouted",
+  "specimen": "slab",
+  "surface": {
+    "color": "#d8d2c6",
+    "roughness": 0.45
+  },
+  "structure": {
+    "type": "interior",
+    "kind": "tile",
+    "scale": 2.5,
+    "chips": 0.55,
+    "grout": 0.4,
+    "lippage": 0.35,
+    "scuffs": 0,
+    "colors": [
+      "#f2eee6",
+      "#6a6764",
+      "#b07458"
+    ]
+  },
+  "depth": {
+    "amount": 0.4,
+    "macro": 0.6,
+    "micro": 0.5
+  },
+  "wear": {
+    "dust": 0.25,
+    "stains": 0.15,
+    "chips": 0.05,
+    "scratches": 0.1,
+    "finishVariation": 0.3
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

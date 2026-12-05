@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "tooled-leather",
+  "name": "Tooled Leather",
+  "family": "leather",
+  "description": "Carved vegetable-tanned leather: flowing scroll outlines cut with a swivel knife, the background beside each cut bevelled down and matted with a stipple, veins and spiral scrolls cut into the raised design, seeder stamps, antiqued dark in every hollow and burnished on the high places.",
+  "technique": "Swivel-knife carving",
+  "specimen": "card",
+  "surface": {
+    "color": "#b07a44",
+    "roughness": 0.6
+  },
+  "structure": {
+    "type": "tanned",
+    "kind": "tooled",
+    "scale": 4.5,
+    "variation": 0.5,
+    "matting": 0.75,
+    "antique": 0.65,
+    "stamps": 0.45,
+    "scrolls": 0.45
+  },
+  "depth": {
+    "amount": 0.85,
+    "macro": 1,
+    "micro": 1
+  },
+  "wear": {
+    "edgeWear": 0.35,
+    "scratches": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "mother-of-pearl",
+  "name": "Mother of Pearl",
+  "family": "gem",
+  "description": "The nacre lining a shell, cut and polished: a milky body over which pale pink, green and blue roll in bands as the light moves, from layers of aragonite thinner than a wavelength.",
+  "technique": "Layered thin film",
+  "specimen": "slab",
+  "surface": {
+    "color": "#e9e4dc",
+    "roughness": 0.12
+  },
+  "structure": {
+    "type": "gem",
+    "kind": "nacre",
+    "scale": 3,
+    "play": 0.85,
+    "sharpness": 0.35,
+    "film": 0.45,
+    "spread": 0.6,
+    "tilt": 0.55,
+    "bands": 0.35,
+    "bandColor": "#cfc6ba",
+    "warp": 0.7,
+    "translucency": 0.25,
+    "polish": 0.9
+  },
+  "depth": {
+    "amount": 0.35,
+    "macro": 0.4,
+    "micro": 0.6
+  },
+  "wear": {
+    "scratches": 0.15,
+    "scratchSpread": 0.8,
+    "finishVariation": 0.3,
+    "edgeWear": 0.3
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

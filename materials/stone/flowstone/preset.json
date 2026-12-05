@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "flowstone",
+  "name": "Flowstone",
+  "family": "stone",
+  "description": "Cave flowstone: calcite laid down in thin layers by running water, stepped by small festooned rims, shallow pools behind some, banded cream, orange and brown, wet and glistening.",
+  "technique": "Rimstone layers, wet",
+  "specimen": "slab",
+  "surface": {
+    "color": "#dcbf98",
+    "roughness": 0.3
+  },
+  "structure": {
+    "type": "mineral",
+    "kind": "flowstone",
+    "scale": 2.5,
+    "variation": 0.5,
+    "rims": 0.5,
+    "bands": 0.6,
+    "pools": 0.4,
+    "wet": 0.7,
+    "colors": [
+      "#b8622a",
+      "#6a3a1e",
+      "#2a2018"
+    ]
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.8
+  },
+  "wear": {
+    "stains": 0.2
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

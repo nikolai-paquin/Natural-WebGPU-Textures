@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "fibreglass",
+  "name": "Fibreglass",
+  "family": "synthetic",
+  "description": "Chopped strand mat laid up in green-tinted polyester resin: white strands lying every way under a glossy face that shows their print, dry white spots where the resin did not reach, bright-rimmed air voids.",
+  "technique": "Glass mat in resin",
+  "specimen": "slab",
+  "surface": {
+    "color": "#9aa88a",
+    "roughness": 0.2,
+    "clearcoat": 1,
+    "clearcoatRoughness": 0.05
+  },
+  "structure": {
+    "type": "technical",
+    "kind": "fibreglass",
+    "scale": 4,
+    "mat": 1,
+    "bubbles": 0.35,
+    "dry": 0.3,
+    "translucency": 0.3
+  },
+  "depth": {
+    "amount": 0.3,
+    "macro": 0.3,
+    "micro": 0.8
+  },
+  "wear": {
+    "scratches": 0.1,
+    "dust": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

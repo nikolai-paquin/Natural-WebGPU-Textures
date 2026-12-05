@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "id": "honey",
+  "name": "Honey",
+  "family": "liquid",
+  "description": "A shallow pool of clear honey in a dark dish: pale gold at the thin edge, deep amber where it is deep, slow to heal when stirred.",
+  "technique": "Height-field pool",
+  "specimen": "pool",
+  "surface": {
+    "color": "#b8761a",
+    "roughness": 0.04,
+    "ior": 1.49,
+    "attenuationColor": "#f3c459",
+    "attenuationDistance": 0.18
+  },
+  "structure": {
+    "type": "honey",
+    "scale": 7,
+    "bubbles": 0.35
+  },
+  "behaviour": {
+    "type": "viscous",
+    "viscosity": 0.92,
+    "waveSpeed": 0.15,
+    "surfaceTension": 0.15
+  },
+  "response": {
+    "type": "stir"
+  }
+}

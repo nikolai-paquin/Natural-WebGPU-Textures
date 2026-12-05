@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "tweed",
+  "name": "Tweed",
+  "family": "fabric",
+  "description": "Moorland tweed: a hairy woollen twill of brown and moss yarns heathered with flecks of rust, rough to the eye and soft at its outline.",
+  "technique": "Woven threads",
+  "specimen": "drape",
+  "surface": {
+    "color": "#574a38",
+    "roughness": 0.92,
+    "sheen": 0.6,
+    "sheenColor": "#8a8068",
+    "sheenRoughness": 0.65
+  },
+  "structure": {
+    "type": "weave",
+    "pattern": "twill",
+    "over": 2,
+    "under": 2,
+    "threadsPerUnit": 90,
+    "warpColor": "#4e3f30",
+    "weftColor": "#635a3e",
+    "fleckColor": "#b5562a",
+    "relief": 0.6,
+    "twist": 0.45,
+    "variation": 1,
+    "fuzz": 0.7,
+    "fuzzLength": 0.25,
+    "lustre": 0.03,
+    "crumple": 0.15,
+    "sag": 0.3
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

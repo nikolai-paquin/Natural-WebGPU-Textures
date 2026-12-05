@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "serpentine",
+  "name": "Serpentine",
+  "family": "stone",
+  "description": "Polished serpentine: a mottled dark green stone with paler yellow-green clouds and fine black and white veins, glossy where it was polished.",
+  "technique": "Mottled green stone",
+  "specimen": "slab",
+  "surface": {
+    "color": "#3e5a3a",
+    "roughness": 0.15
+  },
+  "structure": {
+    "type": "stone",
+    "scale": 1.6,
+    "veins": 0.7,
+    "veinColor": "#a7b98a",
+    "warp": 1,
+    "polish": 0.75,
+    "translucency": 0.15,
+    "bands": 0.4,
+    "bandColor": "#2c4430"
+  },
+  "depth": {
+    "amount": 0.2,
+    "macro": 0.1,
+    "micro": 0.4
+  },
+  "wear": {
+    "scratches": 0.1,
+    "finishVariation": 0.3
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

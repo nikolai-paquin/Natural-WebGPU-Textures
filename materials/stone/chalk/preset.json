@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "chalk",
+  "name": "Chalk",
+  "family": "stone",
+  "description": "A block of chalk: soft, bright white, slightly warm, so fine-grained it is all matte powder, with a few dark flint nodules, scraped marks and crumbling edges.",
+  "technique": "Fine soft limestone",
+  "specimen": "slab",
+  "surface": {
+    "color": "#ece9e0",
+    "roughness": 0.97
+  },
+  "structure": {
+    "type": "stone",
+    "scale": 1.2,
+    "granular": 0.2,
+    "grainSize": 200,
+    "grainColors": [
+      "#f3f1ea",
+      "#d7d2c4"
+    ],
+    "warp": 0.6
+  },
+  "depth": {
+    "amount": 0.6,
+    "macro": 0.6,
+    "micro": 0.6
+  },
+  "wear": {
+    "toolMarks": 0.35,
+    "tool": "chisel",
+    "chips": 0.35,
+    "edgeWear": 0.4,
+    "dust": 0.3,
+    "dustColor": "#ffffff"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

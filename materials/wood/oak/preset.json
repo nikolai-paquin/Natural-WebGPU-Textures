@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "oak",
+  "name": "Oak",
+  "family": "wood",
+  "description": "Pale oak, flat-sawn and oiled: wide growth rings, open pores in the early wood and pale ray flecks.",
+  "technique": "Solid growth rings",
+  "specimen": "slab",
+  "surface": {
+    "color": "#b8956c",
+    "roughness": 0.6
+  },
+  "structure": {
+    "type": "wood",
+    "ringsPerUnit": 16,
+    "earlyColor": "#c4a57c",
+    "lateColor": "#8f6c47",
+    "warp": 0.6,
+    "pores": 0.8,
+    "rays": 0.5,
+    "anisotropy": 0.4,
+    "finish": "oiled"
+  },
+  "depth": {
+    "amount": 0.45,
+    "macro": 0.2,
+    "micro": 0.8
+  },
+  "wear": {
+    "finishVariation": 0.3,
+    "edgeWear": 0.2,
+    "dents": 0.15,
+    "raisedGrain": 0.15,
+    "scratches": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

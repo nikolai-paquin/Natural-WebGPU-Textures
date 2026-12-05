@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "cocoa-powder",
+  "name": "Cocoa Powder",
+  "family": "food",
+  "description": "Cocoa powder: fine, soft and velvety, reddish brown, caked in small clumps, a scoop's hollow pressed smooth and darker.",
+  "technique": "Fine powder and a scoop",
+  "specimen": "slab",
+  "surface": {
+    "color": "#6a3a22",
+    "roughness": 0.9
+  },
+  "structure": {
+    "type": "pantry",
+    "kind": "powder",
+    "scale": 3,
+    "grain": 0.15,
+    "clumps": 0.5,
+    "scoop": 0.6
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

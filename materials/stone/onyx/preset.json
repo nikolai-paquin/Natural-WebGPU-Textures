@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "onyx",
+  "name": "Onyx",
+  "family": "stone",
+  "description": "Honey onyx, polished: wavy translucent bands from cream to amber, light carried deep into the stone and out again.",
+  "technique": "Translucent banded stone",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#e5c99c",
+    "roughness": 0.18
+  },
+  "structure": {
+    "type": "stone",
+    "scale": 1.6,
+    "warp": 0.9,
+    "bands": 0.7,
+    "bandColor": "#b07038",
+    "polish": 0.9,
+    "subsurface": 0.6,
+    "translucency": 0.8
+  },
+  "depth": {
+    "amount": 0.2,
+    "macro": 0.1,
+    "micro": 0.4
+  },
+  "wear": {
+    "finishVariation": 0.2,
+    "pitting": 0.08,
+    "pitSize": 180
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

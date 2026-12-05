@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "id": "organza",
+  "name": "Organza",
+  "family": "fabric",
+  "description": "Shot silk organza: a crisp, sheer plain weave with pale blue lengthwise yarns and rose crosswise ones, so its colour turns as the folds turn; stiff, lustrous and see-through.",
+  "technique": "Woven threads",
+  "specimen": "drape",
+  "surface": {
+    "color": "#d4cbe0",
+    "roughness": 0.4
+  },
+  "structure": {
+    "type": "weave",
+    "pattern": "plain",
+    "threadsPerUnit": 200,
+    "warpColor": "#b9cce6",
+    "weftColor": "#e6b9cf",
+    "relief": 0.35,
+    "twist": 0.6,
+    "variation": 0.06,
+    "lustre": 0.6,
+    "openness": 0.45,
+    "translucency": 0.55,
+    "crumple": 0.2,
+    "sag": 0.2
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "id": "beeswax",
+  "name": "Beeswax",
+  "family": "wax",
+  "description": "Honey-yellow beeswax, soft and matte, glowing where it is thin.",
+  "technique": "Light through wax",
+  "specimen": "knot",
+  "surface": {
+    "color": "#c98a26",
+    "roughness": 0.55,
+    "attenuationColor": "#c56a10",
+    "attenuationDistance": 1.2
+  },
+  "structure": {
+    "type": "wax",
+    "glow": 0.7,
+    "glowColor": "#ff8a1a",
+    "wrap": 0.85,
+    "bloom": 0.25
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "heat"
+  }
+}

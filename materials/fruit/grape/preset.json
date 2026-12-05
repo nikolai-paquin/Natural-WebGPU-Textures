@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "grape",
+  "name": "Grape",
+  "family": "fruit",
+  "description": "A dark grape: translucent purple skin under a dusty blue-white wax bloom, rubbed off where it was handled, with small corky specks.",
+  "technique": "Wax bloom over a translucent skin",
+  "specimen": "fruit",
+  "surface": {
+    "color": "#3a1838",
+    "roughness": 0.2
+  },
+  "structure": {
+    "type": "orchard",
+    "kind": "bloom",
+    "bloom": 0.85,
+    "specks": 0.3,
+    "translucency": 0.6,
+    "colors": [
+      "#9aa4c0",
+      "#5a4028"
+    ]
+  },
+  "depth": {
+    "amount": 0.3,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

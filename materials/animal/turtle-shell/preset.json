@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "turtle-shell",
+  "name": "Turtle Shell",
+  "family": "animal",
+  "description": "A tortoise's carapace, unpolished: uneven scutes parted by deep seams, each ringed with growth annuli that follow its outline round a smooth first-year areola, horn yellow with a ragged dark blotch, the high middles rubbed smooth and dirt in the rings.",
+  "technique": "Scutes and growth annuli",
+  "specimen": "slab",
+  "surface": {
+    "color": "#b8904a",
+    "roughness": 0.62
+  },
+  "structure": {
+    "type": "reptile",
+    "kind": "carapace",
+    "scale": 1.6,
+    "variation": 0.5,
+    "rings": 0.7,
+    "seams": 0.75,
+    "rays": 0,
+    "rub": 0.5,
+    "colors": [
+      "#1a0e06",
+      "#d8c49a",
+      "#100a06"
+    ]
+  },
+  "depth": {
+    "amount": 0.9,
+    "macro": 1,
+    "micro": 1
+  },
+  "wear": {
+    "dust": 0.15,
+    "scratches": 0.2
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

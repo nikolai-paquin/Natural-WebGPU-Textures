@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "rust-bloom",
+  "name": "Rust Bloom",
+  "family": "metal",
+  "description": "Mild steel left outdoors: rust blooming from pits, raised and flaky scale dark at each heart, an orange stain spreading past it over the bare grey metal.",
+  "technique": "Pitting corrosion",
+  "specimen": "slab",
+  "surface": {
+    "color": "#a4502a",
+    "roughness": 0.4
+  },
+  "structure": {
+    "type": "coating",
+    "kind": "rust",
+    "scale": 4,
+    "bloom": 0.55,
+    "pits": 0.6,
+    "colors": [
+      "#6d7175",
+      "#2e170c"
+    ]
+  },
+  "depth": {
+    "amount": 0.7,
+    "macro": 0.8,
+    "micro": 1
+  },
+  "wear": {
+    "scratches": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

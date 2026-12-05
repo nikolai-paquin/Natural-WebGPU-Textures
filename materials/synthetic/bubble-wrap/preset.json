@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "bubble-wrap",
+  "name": "Bubble Wrap",
+  "family": "synthetic",
+  "description": "Bubble wrap over a pale grey board ruled in a faint grid: clear film with air-filled domes in a hexagonal lattice, each dome a thin clear shell, a weak lens, the grid seen through it magnified and bent and broken at its steep wall, the light it gathers a soft bright patch on the board, a bright highlight on top, a few popped flat and milky, the film between wrinkled.",
+  "technique": "Thermoformed film",
+  "specimen": "slab",
+  "surface": {
+    "color": "#f2f7f8",
+    "roughness": 0.05
+  },
+  "structure": {
+    "type": "polymer",
+    "kind": "bubble",
+    "scale": 6,
+    "popped": 0.15,
+    "domes": 0.5,
+    "colors": [
+      "#8c999f",
+      "#ffffff"
+    ]
+  },
+  "depth": {
+    "amount": 0.7,
+    "macro": 1,
+    "micro": 0.4
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "jade",
+  "name": "Jade",
+  "family": "stone",
+  "description": "Polished nephrite jade: a deep, cloudy green with darker wisps, light sinking into it and glowing back out through its thinner edges.",
+  "technique": "Translucent stone",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#4a6e50",
+    "roughness": 0.35
+  },
+  "structure": {
+    "type": "stone",
+    "scale": 0.35,
+    "veins": 0.3,
+    "veinColor": "#2c5236",
+    "warp": 1,
+    "polish": 0.85,
+    "subsurface": 0.5,
+    "translucency": 0.75,
+    "bands": 0.35,
+    "bandColor": "#7a9c80"
+  },
+  "depth": {
+    "amount": 0.25,
+    "macro": 0.1,
+    "micro": 0.5
+  },
+  "wear": {
+    "finishVariation": 0.25,
+    "pitting": 0.05,
+    "pitSize": 200
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

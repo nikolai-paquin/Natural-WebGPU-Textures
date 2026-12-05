@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "polycarbonate",
+  "name": "Polycarbonate",
+  "family": "glass",
+  "description": "Polycarbonate sheet, faintly blue-grey: denser than acrylic and with far more dispersion, so edges split the light into colour fringes; softer, so it is scratched deeper and hazed where it has been cleaned.",
+  "technique": "Clear moulded sheet",
+  "specimen": "slab",
+  "surface": {
+    "color": "#ffffff",
+    "roughness": 0.03,
+    "transmission": 1,
+    "ior": 1.58,
+    "thickness": 1.5,
+    "attenuationColor": "#e4ecf2",
+    "attenuationDistance": 4,
+    "dispersion": 0.9
+  },
+  "structure": {
+    "type": "glass",
+    "scale": 2,
+    "frost": 0.04
+  },
+  "depth": {
+    "amount": 0.2,
+    "macro": 0.3,
+    "micro": 0.7
+  },
+  "wear": {
+    "scratches": 0.7,
+    "scratchSpread": 0.6,
+    "finishVariation": 0.45,
+    "dust": 0.15
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

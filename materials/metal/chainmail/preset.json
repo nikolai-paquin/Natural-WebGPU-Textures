@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "chainmail",
+  "name": "Chainmail",
+  "family": "metal",
+  "description": "Steel mail in four-in-one: rings in rows leaning alternately, each linked through four others and lying over its neighbour, dark and rusted where they overlap, bright where they rub.",
+  "technique": "Linked rings",
+  "specimen": "card",
+  "surface": {
+    "color": "#9ea2a7",
+    "roughness": 0.3,
+    "metalness": 1
+  },
+  "structure": {
+    "type": "metalwork",
+    "kind": "chainmail",
+    "scale": 6,
+    "size": 0.45,
+    "tarnish": 0.4,
+    "rust": 0.35,
+    "rustColor": "#7a3d14",
+    "damage": 0.7,
+    "grime": 0.8,
+    "worn": 0.6,
+    "variation": 0.7,
+    "grimeColor": "#2a1c10"
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 0.4,
+    "micro": 1
+  },
+  "wear": {
+    "edgeWear": 0.5,
+    "scratches": 0.15,
+    "scratchSpread": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

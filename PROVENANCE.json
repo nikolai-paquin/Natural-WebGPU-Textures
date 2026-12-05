@@ -1,0 +1,1872 @@
+{
+  "assets": {
+    "materials/animal/alligator-back/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/antler/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/armadillo-shell/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/bat-wing/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/bear-fur/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/beetle-shell/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/bone/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/butterfly-wing/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/chameleon-skin/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/cocoon-silk/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/cowhide/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/crab-shell/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/deer-hide/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/down-feathers/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/dragon-hide/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/dragonfly-wing/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/eggshell/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/elephant-skin/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/feathers/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/fox-fur/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/frog-skin/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/giraffe-hide/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/hedgehog-spines/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/horn/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/horse-coat/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/ivory-substitute/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/leopard-fur/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/lizard-skin/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/moth-wing/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/octopus-skin/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/owl-feather/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/pangolin-scales/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/parrot-feather/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/peacock-feather/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/pheasant-feather/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/porcupine-quill/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/python-skin/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/rabbit-fur/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/rhino-hide/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/seal-skin/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/shark-skin/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/snail-shell/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/snake-skin/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/spider-web/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/tiger-fur/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/toad-skin/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/tortoiseshell/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/turtle-shell/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/wasp-nest/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/whale-skin/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/wolf-fur/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/wool-fleece/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/animal/zebra-hide/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/ceramic/brick/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/ceramic/celadon/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/ceramic/ceramic-tile/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/ceramic/crackle-glaze/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/ceramic/glazed-porcelain/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/ceramic/mosaic/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/ceramic/raku/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/ceramic/red-brick-wall/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/ceramic/terracotta/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/ceramic/zellige/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/boucle/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/brocade/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/burlap/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/cable-knit/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/chenille/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/chiffon/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/corduroy/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/cotton-gauze/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/crepe/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/damask/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/denim/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/embroidery/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/felt/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/flannel/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/fleece/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/gingham/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/herringbone/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/houndstooth/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/ikat/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/jacquard/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/jersey/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/lace/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/linen/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/mesh/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/organza/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/pinstripe/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/quilted/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/raw-canvas/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/rib-knit/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/ripstop/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/sashiko/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/satin/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/seersucker/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/sequins/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/shibori/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/silk/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/tartan/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/terry/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/tulle/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/tweed/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/velvet/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/washed-linen/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/wool-knit/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fabric/wool/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fish/barnacles/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fish/carp-scales/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fish/coral/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fish/jellyfish/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fish/koi-scales/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fish/mackerel-skin/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fish/nautilus/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fish/oyster-shell/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fish/reef-scales/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fish/salmon-skin/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fish/sand-dollar/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fish/sea-urchin/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fish/seashell/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fish/silver-scales/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fish/sponge/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fish/starfish/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/biscuit/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/blue-cheese/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/bread-crust/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/butter/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/caramel/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/cheese-rind/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/cinnamon-bark/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/cocoa-powder/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/coffee-beans/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/croissant/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/dark-chocolate-bar/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/ground-coffee/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/honeycomb/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/icing/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/jelly/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/marzipan/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/matcha/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/parmesan/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/pasta/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/peppercorns/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/rice/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/sea-salt/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/sesame/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/sourdough-crumb/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/sugar-crystals/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/tea-leaves/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/toffee/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/vanilla-pod/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/food/waffle/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fruit/avocado/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fruit/banana-peel/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fruit/citrus-flesh/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fruit/coconut/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fruit/grape/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fruit/kiwi/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fruit/lemon/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fruit/orange-peel/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fruit/peach/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fruit/pineapple/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fruit/plum/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fruit/pomegranate/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fruit/red-apple/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fruit/strawberry/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/fruit/watermelon-rind/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/gem/abalone/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/gem/agate/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/gem/diamond/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/gem/emerald/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/gem/fluorite/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/gem/garnet-schist/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/gem/garnet/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/gem/geode/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/gem/jasper/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/gem/labradorite/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/gem/lapis-lazuli/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/gem/malachite/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/gem/moonstone/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/gem/mother-of-pearl/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/gem/opal/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/gem/pearl/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/gem/rose-quartz/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/gem/rough-diamond/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/gem/ruby/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/gem/sapphire/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/gem/tigers-eye/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/gem/turquoise/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/glass/acrylic/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/glass/amethyst/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/glass/clear-glass/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/glass/clear-ice/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/glass/cobalt-glass/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/glass/condensation/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/glass/cracked-glass/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/glass/dichroic-glass/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/glass/fluted-glass/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/glass/frost-on-glass/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/glass/frosted-acrylic/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/glass/frosted-glass/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/glass/frosted-ice/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/glass/frosted-pane/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/glass/polycarbonate/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/glass/quartz/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/glass/sea-glass/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/glass/soap-film/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/glass/stained-glass/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/leaf/autumn-leaf/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/leaf/cactus/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/leaf/eucalyptus/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/leaf/fern/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/leaf/green-leaf/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/leaf/lily-pad/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/leaf/lotus-leaf/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/leaf/maple-leaf/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/leaf/orchid-petal/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/leaf/palm-leaf/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/leaf/pine-needles/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/leaf/rose-petal/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/leaf/succulent/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/leaf/sunflower/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/leaf/tulip-petal/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/leather/crocodile-leather/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/leather/full-grain-leather/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/leather/monogram-leather/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/leather/nubuck/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/leather/ostrich-leather/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/leather/patent-leather/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/leather/saddle-leather/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/leather/shagreen/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/leather/shearling/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/leather/suede/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/leather/tooled-leather/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/leather/vellum/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/liquid/chocolate/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/liquid/honey/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/liquid/ink-in-water/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/liquid/lava/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/liquid/mercury/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/liquid/milk/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/liquid/molten-metal/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/liquid/oil/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/liquid/river-rapids/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/liquid/sea-foam/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/liquid/sea-surface/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/liquid/tar/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/liquid/tree-sap/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/liquid/water/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/aged-bronze/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/anodised-aluminium/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/antique-brass/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/bismuth/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/blued-steel/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/brass/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/brushed-aluminium/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/brushed-gold/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/brushed-steel/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/cast-iron/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/chainmail/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/corrugated-iron/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/corten-steel/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/damascus-steel/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/diamond-plate/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/engraved-silver/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/galvanised-steel/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/gold-leaf/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/hammered-copper/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/knurled-steel/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/lead/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/meteorite/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/mokume-gane/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/nickel/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/perforated-steel/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/pewter/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/polished-chrome/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/polished-gold/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/pyrite/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/relief-bronze/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/rose-gold/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/rust-bloom/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/rusted-iron/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/rusting-steel/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/sandblasted-steel/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/tarnished-silver/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/titanium/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/verdigris-bronze/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/wire-mesh/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/wrought-iron/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/metal/zinc/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/paint/chalkboard/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/paint/enamel/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/paint/lacquer/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/paint/limewash/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/paint/oil-paint-impasto/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/paint/peeling-paint/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/paint/whiteboard/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/paper/cardboard/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/paper/cotton-paper/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/paper/foil-stamped-card/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/paper/gold-foil-card/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/paper/handmade-paper/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/paper/kraft-paper/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/paper/parchment/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/paper/wallpaper/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/paper/washi/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/bamboo/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/bark/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/birch-bark/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/bracket-fungus/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/cork-board/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/cork/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/fishing-net/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/forest-floor/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/grass-mat/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/grass/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/hay/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/hemp-rope/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/kelp/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/leaf-skeleton/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/lichen/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/lotus-pod/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/moss/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/mushroom-cap/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/mushroom-gills/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/palm-trunk/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/peat/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/pine-bark/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/pinecone/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/rattan-weave/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/straw/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/thatch/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/tree-roots/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/tundra/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/twine/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/plant/wicker-basket/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/adobe/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/alabaster/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/ammonite-fossil/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/ash/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/asphalt/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/basalt/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/beach-shingle/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/board-marked-concrete/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/bush-hammered-granite/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/carrara-marble/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/carved-limestone/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/carved-relief/color.webp": {
+      "source": "Generated by scripts/make-relief.mjs in this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/carved-relief/normal.webp": {
+      "source": "Generated by scripts/make-relief.mjs in this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/carved-relief/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/cast-plaster/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/chalk/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/clay-soil/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/coal/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/cobblestone/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/concrete/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/conglomerate/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/cracked-earth/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/flagstone/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/flint/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/flowstone/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/gneiss/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/granite/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/gravel/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/inscribed-marble/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/jade/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/lava-rock/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/limestone/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/modelled-clay/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/mossy-stone/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/obsidian/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/onyx/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/petrified-wood/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/polished-concrete/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/porphyry/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/pumice/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/quartzite/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/river-bed/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/river-pebbles/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/roof-slate/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/rough-hewn-marble/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/salt-flat/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/sand-dunes/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/sand/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/sandstone/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/schist/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/serpentine/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/shale/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/slate/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/soapstone/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/soil/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/stucco/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/studio-clay/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/terrazzo-tile/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/terrazzo/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/travertine/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/tuff/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/stone/wet-sand/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/synthetic/3d-print-layers/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/synthetic/astroturf/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/synthetic/bubble-wrap/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/synthetic/carbon-fibre/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/synthetic/circuit-board/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/synthetic/corrugated-plastic/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/synthetic/epoxy-floor/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/synthetic/felt-board/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/synthetic/fibreglass/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/synthetic/foam/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/synthetic/holographic-foil/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/synthetic/kevlar/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/synthetic/latex/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/synthetic/linoleum/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/synthetic/mylar/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/synthetic/neoprene/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/synthetic/nylon-webbing/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/synthetic/rubber/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/synthetic/sandpaper/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/synthetic/silicone/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/synthetic/soft-touch-plastic/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/synthetic/sponge-foam/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/synthetic/styrofoam/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/synthetic/tarpaulin/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/synthetic/tyre-tread/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/synthetic/velcro/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/synthetic/vinyl/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wax/amber-resin/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wax/beeswax/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wax/candle-wax/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/weather/fresh-snow/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/weather/glacier-ice/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/weather/hail/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/weather/hoarfrost/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/weather/icicles/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/weather/lake-ice/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/weather/mud/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/weather/packed-snow/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/weather/permafrost/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/weather/puddle/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/weather/rain-on-stone/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/weather/snow/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/weather/tide-pool/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wood/barn-board/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wood/birch/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wood/burl/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wood/cedar/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wood/charcoal/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wood/charred-wood/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wood/cherry/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wood/chipboard/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wood/driftwood/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wood/ebony/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wood/end-grain/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wood/flaking-gilt/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wood/mahogany/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wood/maple/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wood/oak/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wood/olive-wood/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wood/parquet/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wood/pine/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wood/plywood-edge/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wood/rosewood/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wood/spalted-wood/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wood/teak/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wood/walnut/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wood/weathered-oak/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wood/wood-shingles/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    },
+    "materials/wood/zebrawood/poster.webp": {
+      "source": "Rendered by scripts/gate.mjs from this repository",
+      "licence": "CC0"
+    }
+  }
+}

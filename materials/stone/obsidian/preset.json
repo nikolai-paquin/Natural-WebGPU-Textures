@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "obsidian",
+  "name": "Obsidian",
+  "family": "stone",
+  "description": "Black volcanic glass knapped into conchoidal facets: shell-shaped hollows with ripple rings and sharp arrises, each facet holding its own mirror-sharp reflection.",
+  "technique": "Conchoidal facets",
+  "specimen": "rough",
+  "surface": {
+    "color": "#0c0b0d",
+    "roughness": 0.04
+  },
+  "structure": {
+    "type": "stone",
+    "scale": 1,
+    "facets": 0.9,
+    "facetSize": 2.5,
+    "bands": 0.15,
+    "bandColor": "#26262c",
+    "polish": 1
+  },
+  "depth": {
+    "amount": 0.6,
+    "macro": 0.6,
+    "micro": 0.5
+  },
+  "wear": {
+    "scratches": 0.05
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

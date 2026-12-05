@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "hemp-rope",
+  "name": "Hemp Rope",
+  "family": "plant",
+  "description": "Three-strand hemp rope, right-hand laid: plump strands spiralling round, each of twisted yarns leaning the other way, hairy with stray fibres.",
+  "technique": "Laid strands",
+  "specimen": "knot",
+  "surface": {
+    "color": "#b49a6a",
+    "roughness": 0.85
+  },
+  "structure": {
+    "type": "cordage",
+    "kind": "rope",
+    "scale": 2,
+    "variation": 0.5,
+    "fibres": 0.5
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.8
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

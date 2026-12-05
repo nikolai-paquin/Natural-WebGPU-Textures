@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "moonstone",
+  "name": "Moonstone",
+  "family": "gem",
+  "description": "A tumbled moonstone: milky feldspar with a blue-white sheen that floats across it as it turns, cleavage cracks and centipede inclusions inside, a few tumbling pits.",
+  "technique": "Adularescent feldspar",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#9a948c",
+    "roughness": 0.15
+  },
+  "structure": {
+    "type": "jewel",
+    "kind": "moonstone",
+    "scale": 1.5,
+    "variation": 0.5,
+    "schiller": 0.8,
+    "cleavage": 0.5,
+    "centipedes": 0.3,
+    "pits": 0.3,
+    "colors": [
+      "#5a8cff",
+      "#fff4ea",
+      "#000000"
+    ]
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 0.6,
+    "micro": 0.6
+  },
+  "wear": {
+    "scratches": 0.05
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

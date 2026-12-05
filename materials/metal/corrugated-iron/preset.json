@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "corrugated-iron",
+  "name": "Corrugated Iron",
+  "family": "metal",
+  "description": "Galvanised corrugated sheet gone old: true waves rolled across it, the zinc spangle dulled, rust in the troughs and streaming down from them.",
+  "technique": "Rolled waves",
+  "specimen": "slab",
+  "surface": {
+    "color": "#a8aeb3",
+    "roughness": 0.35,
+    "metalness": 1
+  },
+  "structure": {
+    "type": "metalwork",
+    "kind": "corrugated",
+    "scale": 4,
+    "size": 0.5,
+    "spangle": 0.6,
+    "spangleSize": 6,
+    "rust": 0.45,
+    "rustColor": "#7d3b16"
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 1,
+    "micro": 1
+  },
+  "wear": {
+    "stains": 0.5,
+    "stainColor": "#5c2c12",
+    "dust": 0.15,
+    "scratches": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

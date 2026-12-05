@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "quilted",
+  "name": "Quilted Satin",
+  "family": "fabric",
+  "description": "Navy quilted satin: cloth and wadding stitched in a diamond grid, each diamond puffed into a pillow, fine puckers along the seams.",
+  "technique": "Stitched layers",
+  "specimen": "drape",
+  "surface": {
+    "color": "#24385a",
+    "roughness": 0.4,
+    "sheen": 0.5,
+    "sheenColor": "#5a78a8",
+    "sheenRoughness": 0.5
+  },
+  "structure": {
+    "type": "textile",
+    "kind": "quilted",
+    "scale": 4.5,
+    "threadColor": "#b8b2a4",
+    "relief": 0.8,
+    "lustre": 0.5,
+    "variation": 0.1,
+    "fuzz": 0.05,
+    "sag": 0.3
+  },
+  "depth": {
+    "amount": 0.6
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

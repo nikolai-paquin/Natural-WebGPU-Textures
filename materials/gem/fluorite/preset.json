@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "fluorite",
+  "name": "Fluorite",
+  "family": "gem",
+  "description": "A polished fluorite sphere: zones of purple, green and clear seen through one another at different depths, flat cleavage cracks inside flashing white and rainbow as the sphere turns, a few cleavage traces and chips on the surface.",
+  "technique": "Zoned translucent crystal",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#5a2a8e",
+    "roughness": 0.08
+  },
+  "structure": {
+    "type": "mineral",
+    "kind": "fluorite",
+    "scale": 2.4,
+    "variation": 0.6,
+    "bands": 0.5,
+    "cleavage": 0.6,
+    "haze": 0.3,
+    "chips": 0.2,
+    "colors": [
+      "#1e7a5a",
+      "#6a6488",
+      "#000000"
+    ]
+  },
+  "depth": {
+    "amount": 0.4,
+    "macro": 0.2,
+    "micro": 0.7
+  },
+  "wear": {
+    "scratches": 0.08,
+    "pitting": 0.05
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

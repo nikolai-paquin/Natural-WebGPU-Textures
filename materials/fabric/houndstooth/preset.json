@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "houndstooth",
+  "name": "Houndstooth",
+  "family": "fabric",
+  "description": "Black and ecru wool in a 2/2 twill, four dark yarns and four light both ways: the twill breaks the checks into the jagged four-pointed teeth of houndstooth.",
+  "technique": "Woven threads",
+  "specimen": "drape",
+  "surface": {
+    "color": "#6b6760",
+    "roughness": 0.9,
+    "sheen": 0.5,
+    "sheenColor": "#77726a",
+    "sheenRoughness": 0.65
+  },
+  "structure": {
+    "type": "loom",
+    "pattern": "twill",
+    "over": 2,
+    "under": 2,
+    "threadsPerUnit": 90,
+    "warpSett": "#1b1a19 4 #e4dccb 4",
+    "weftSett": "#1b1a19 4 #e4dccb 4",
+    "relief": 0.6,
+    "twist": 0.4,
+    "irregularity": 0.35,
+    "variation": 0.45,
+    "fuzz": 0.4,
+    "fuzzLength": 0.12,
+    "lustre": 0.04,
+    "crumple": 0.15,
+    "sag": 0.45,
+    "drift": 0.5
+  },
+  "wear": {
+    "pilling": 0.06
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

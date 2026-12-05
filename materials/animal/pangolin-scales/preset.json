@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "pangolin-scales",
+  "name": "Pangolin Scales",
+  "family": "animal",
+  "description": "A pangolin's armour: big overlapping keratin scales in rows like roof tiles, each a rounded shield finely striated along its length, paler toward its free edge, some tips worn or chipped, dirt where one meets the next.",
+  "technique": "Imbricate keratin scales",
+  "specimen": "slab",
+  "surface": {
+    "color": "#6a5232",
+    "roughness": 0.5
+  },
+  "structure": {
+    "type": "reptile",
+    "kind": "pangolin",
+    "scale": 3,
+    "variation": 0.6,
+    "striae": 0.7,
+    "chips": 0.35,
+    "lift": 0.6,
+    "dirt": 0.35,
+    "disorder": 0.8
+  },
+  "depth": {
+    "amount": 0.9,
+    "macro": 1,
+    "micro": 1
+  },
+  "wear": {
+    "scratches": 0.15
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "salt-flat",
+  "name": "Salt Flat",
+  "family": "stone",
+  "description": "A salt pan: a white crust parted into polygons by raised ridges of salt, the crust between knobbly and glinting, grey mud showing faintly through.",
+  "technique": "Salt polygons with raised ridges",
+  "specimen": "slab",
+  "surface": {
+    "color": "#ebe7df",
+    "roughness": 0.8
+  },
+  "structure": {
+    "type": "terrain",
+    "kind": "cracks",
+    "scale": 2.2,
+    "cracks": 0.35,
+    "curl": 0.15,
+    "ridges": 0.85,
+    "crust": 0.6,
+    "colors": [
+      "#9a9488",
+      "#fbfaf6"
+    ],
+    "sparkle": 0.6
+  },
+  "depth": {
+    "amount": 0.9,
+    "macro": 1,
+    "micro": 0.8
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

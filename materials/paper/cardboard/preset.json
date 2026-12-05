@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "cardboard",
+  "name": "Cardboard",
+  "family": "paper",
+  "description": "Corrugated board: a brown kraft liner with the flutes showing faintly through it, fibrous and flecked, its edges knocked soft.",
+  "technique": "Fluted liner",
+  "specimen": "card",
+  "surface": {
+    "color": "#b08458",
+    "roughness": 0.84,
+    "sheen": 0.15,
+    "sheenColor": "#c9a275",
+    "sheenRoughness": 0.5
+  },
+  "structure": {
+    "type": "paper",
+    "fibres": 0.4,
+    "fibreScale": 60,
+    "formation": 0.3,
+    "tooth": 0.4,
+    "cockle": 0.1,
+    "flecks": 0.35,
+    "fleckColor": "#4a3220",
+    "corrugation": 0.3,
+    "flutes": 12
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 0.5,
+    "micro": 0.6
+  },
+  "wear": {
+    "edgeWear": 0.2,
+    "dents": 0.2,
+    "stains": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

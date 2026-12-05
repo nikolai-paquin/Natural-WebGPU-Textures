@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "frosted-pane",
+  "name": "Frosted Pane",
+  "family": "glass",
+  "description": "A window pane on a winter morning: frost grown in from its edges, white and rough where it is thick, the glass still clear in the middle.",
+  "technique": "Blended frost layer",
+  "specimen": "slab",
+  "surface": {
+    "color": "#ffffff",
+    "roughness": 0.03,
+    "transmission": 1,
+    "ior": 1.52,
+    "thickness": 0.6,
+    "attenuationColor": "#e6f2ec",
+    "attenuationDistance": 6
+  },
+  "structure": {
+    "type": "glass",
+    "scale": 2,
+    "frost": 0.04
+  },
+  "depth": {
+    "amount": 0.4,
+    "macro": 0.3,
+    "micro": 0.5
+  },
+  "blend": {
+    "layer": "frost",
+    "amount": 0.5,
+    "mode": "edges"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

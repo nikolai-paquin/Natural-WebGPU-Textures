@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "tea-leaves",
+  "name": "Tea Leaves",
+  "family": "food",
+  "description": "Loose black tea: dried leaves twisted into wiry strands with spiral grooves, near black, a share of golden downy tips.",
+  "technique": "Twisted dried leaves",
+  "specimen": "slab",
+  "surface": {
+    "color": "#2a1a10",
+    "roughness": 0.55
+  },
+  "structure": {
+    "type": "pantry",
+    "kind": "tea",
+    "scale": 7,
+    "twist": 0.7,
+    "tips": 0.15
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

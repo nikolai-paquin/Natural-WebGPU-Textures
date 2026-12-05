@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "bread-crust",
+  "name": "Bread Crust",
+  "family": "food",
+  "description": "The crust of a hearth loaf: scores opened into grooves with a raised ear and pale torn crumb inside, browned deepest on the lumps and blisters, crackled, floured in patches.",
+  "technique": "Maillard browning over the relief",
+  "specimen": "slab",
+  "surface": {
+    "color": "#e8d4a8",
+    "roughness": 0.7
+  },
+  "structure": {
+    "type": "bakery",
+    "kind": "crust",
+    "scale": 1.2,
+    "variation": 0.6,
+    "direction": 0.12,
+    "browning": 0.72,
+    "dusting": 0.1,
+    "scoring": 0.65,
+    "blisters": 0.4,
+    "crackle": 0.4
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

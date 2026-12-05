@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "sponge",
+  "name": "Sponge",
+  "family": "fish",
+  "description": "A natural bath sponge: a springy tan skeleton of fibres round pores of every size, a few large openings, sun-bleached on top.",
+  "technique": "Open cells, oscula, fibres",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#c49656",
+    "roughness": 0.95
+  },
+  "structure": {
+    "type": "hide",
+    "kind": "sponge",
+    "scale": 9,
+    "pores": 0.85,
+    "oscula": 0.55,
+    "fibres": 0.6,
+    "colors": [
+      "#3a2a18",
+      "#e6d6ae"
+    ]
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

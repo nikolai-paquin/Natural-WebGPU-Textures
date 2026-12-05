@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "gold-foil-card",
+  "name": "Gold Foil Card",
+  "family": "paper",
+  "description": "Navy card stock with a gold foil seal stamped into it: the foil debossed, mirror-bright and taking a little of the card's tooth.",
+  "technique": "Foil-stamped card",
+  "specimen": "card",
+  "surface": {
+    "color": "#23283a",
+    "roughness": 0.75,
+    "sheen": 0.2,
+    "sheenColor": "#4a5068",
+    "sheenRoughness": 0.5
+  },
+  "structure": {
+    "type": "paper",
+    "fibres": 0.2,
+    "fibreScale": 60,
+    "formation": 0.15,
+    "tooth": 0.35,
+    "cockle": 0.05,
+    "foil": 1,
+    "foilColor": "#d8ab4a"
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 0.7,
+    "micro": 0.5
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "tar",
+  "name": "Tar",
+  "family": "liquid",
+  "description": "Tar at a natural seep: a black glossy skin wrinkled into folds bowed down the slope, gas bubbles risen to domes and burst to craters, gravel and sand sunk into it, dust dulling the older parts, an oily sheen in the hollows.",
+  "technique": "Wrinkled glossy skin",
+  "specimen": "slab",
+  "surface": {
+    "color": "#0b0a09",
+    "roughness": 0.2
+  },
+  "structure": {
+    "type": "flow",
+    "kind": "tar",
+    "scale": 2,
+    "variation": 0.5,
+    "direction": 0.25,
+    "folds": 0.6,
+    "blisters": 0.5,
+    "grit": 0.4,
+    "dust": 0.3
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "id": "oil",
+  "name": "Oil on Water",
+  "family": "liquid",
+  "description": "A film of oil spread on dark water: rainbow swirls where it thins, washed-out bronze where it is thick, bare black water at its ragged edge.",
+  "technique": "Thin-film slick",
+  "specimen": "pool",
+  "surface": {
+    "color": "#202628",
+    "roughness": 0.03,
+    "ior": 1.33,
+    "attenuationColor": "#1d2a26",
+    "attenuationDistance": 0.12
+  },
+  "structure": {
+    "type": "fluid",
+    "kind": "oil",
+    "scale": 2.5,
+    "ripples": 0.35,
+    "film": 0.45,
+    "slick": 0.75,
+    "floorColor": "#101214"
+  },
+  "behaviour": {
+    "type": "viscous",
+    "viscosity": 0.35,
+    "waveSpeed": 0.5,
+    "surfaceTension": 0.4
+  },
+  "response": {
+    "type": "stir"
+  }
+}

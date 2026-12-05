@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "vanilla-pod",
+  "name": "Vanilla Pod",
+  "family": "food",
+  "description": "Cured vanilla pods side by side: flattened, near black, wrinkled lengthwise and crinkled across, oily, with a frost of vanillin crystals in places.",
+  "technique": "Wrinkled oily pods",
+  "specimen": "slab",
+  "surface": {
+    "color": "#2a160c",
+    "roughness": 0.35
+  },
+  "structure": {
+    "type": "pantry",
+    "kind": "pods",
+    "scale": 4,
+    "wrinkles": 0.75,
+    "frost": 0.3,
+    "sparkle": 0.5,
+    "direction": 0.03
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

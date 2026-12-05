@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "id": "cast-plaster",
+  "name": "Cast Plaster",
+  "family": "stone",
+  "description": "Unrolling ferns cast in ivory plaster: matte and a little chalky, soft shadows in every hollow, tiny air-bubble pits, faint yellowed dirt settled in the deepest places.",
+  "technique": "Cast panel, dirt in hollows",
+  "specimen": "relief",
+  "surface": {
+    "color": "#ece4d1",
+    "roughness": 0.95
+  },
+  "structure": {
+    "type": "stone",
+    "scale": 1.0,
+    "warp": 0.3,
+    "subsurface": 0.25
+  },
+  "relief": {
+    "motif": "fern",
+    "seed": 1,
+    "depth": 0.55,
+    "edge": "bevel",
+    "ground": "flat",
+    "border": "raised",
+    "tools": "ground"
+  },
+  "depth": {
+    "amount": 0.4,
+    "macro": 0.1,
+    "micro": 0.3
+  },
+  "wear": {
+    "pitting": 0.4,
+    "pitSize": 170,
+    "dust": 0.45,
+    "dustColor": "#bba77e",
+    "stains": 0.08,
+    "stainColor": "#8a7a5a",
+    "finishVariation": 0.2
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

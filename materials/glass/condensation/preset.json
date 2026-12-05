@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "condensation",
+  "name": "Condensation",
+  "family": "glass",
+  "description": "A cold pane misted with breath-fine droplets, larger drops standing on it as little lenses, a few run down leaving clear trails.",
+  "technique": "Droplet lenses",
+  "specimen": "slab",
+  "surface": {
+    "color": "#ffffff",
+    "roughness": 0.04,
+    "transmission": 1,
+    "ior": 1.5,
+    "thickness": 0.3,
+    "attenuationColor": "#e6f0f0",
+    "attenuationDistance": 4
+  },
+  "structure": {
+    "type": "glass",
+    "scale": 1.5,
+    "droplets": 0.55,
+    "dropletSize": 7,
+    "runs": 0.8
+  },
+  "depth": {
+    "amount": 0.7,
+    "macro": 1,
+    "micro": 0.7
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

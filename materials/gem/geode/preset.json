@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "geode",
+  "name": "Geode",
+  "family": "gem",
+  "description": "A cut and polished geode: a knobbly grey-brown rind, a band of blue-grey agate following the cavity, then a wall of quartz points white at their feet and amethyst at their tips, glinting round a dark hollow.",
+  "technique": "Banded cavity, crystal druse",
+  "specimen": "slab",
+  "surface": {
+    "color": "#7a4a9e",
+    "roughness": 0.3
+  },
+  "structure": {
+    "type": "mineral",
+    "kind": "geode",
+    "scale": 1,
+    "variation": 0.6,
+    "bands": 0.5,
+    "points": 0.5,
+    "hollow": 0.5,
+    "rind": 0.6,
+    "colors": [
+      "#efeaf2",
+      "#8a94a8",
+      "#5a4a3e"
+    ]
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 1
+  },
+  "wear": {
+    "dust": 0.1,
+    "chips": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

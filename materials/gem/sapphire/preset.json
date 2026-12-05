@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "sapphire",
+  "name": "Sapphire",
+  "family": "gem",
+  "description": "A faceted sapphire: a round brilliant cut from corundum (index 1.77), its blue zoned in bands with paler between, seen through the crown at depth, dense silk and a few feathers inside.",
+  "technique": "Cut corundum",
+  "specimen": "gem",
+  "surface": {
+    "color": "#16307a",
+    "roughness": 0.02,
+    "transmission": 1,
+    "ior": 1.77,
+    "attenuationColor": "#2c50e8",
+    "attenuationDistance": 0.8,
+    "dispersion": 0.47
+  },
+  "structure": {
+    "type": "crystal",
+    "scale": 2,
+    "silk": 0.7,
+    "feathers": 0.3,
+    "inclusions": 0.03,
+    "zoning": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

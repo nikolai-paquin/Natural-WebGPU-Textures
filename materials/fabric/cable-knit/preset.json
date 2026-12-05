@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "cable-knit",
+  "name": "Cable Knit",
+  "family": "fabric",
+  "description": "Cream Aran wool: cables of stockinette crossing over each other in panels on a purl ground, the yarn plump, heathered and a little hairy.",
+  "technique": "Hand knitted",
+  "specimen": "drape",
+  "surface": {
+    "color": "#dcd2bf",
+    "roughness": 0.95,
+    "sheen": 0.5,
+    "sheenColor": "#9e978a",
+    "sheenRoughness": 0.7
+  },
+  "structure": {
+    "type": "loom",
+    "pattern": "stockinette",
+    "threadsPerUnit": 28,
+    "cable": 4,
+    "warpColor": "#e2d9c6",
+    "weftColor": "#cfc4ae",
+    "fleckColor": "#a99c86",
+    "relief": 0.9,
+    "irregularity": 0.4,
+    "twist": 0.7,
+    "variation": 0.45,
+    "fuzz": 0.6,
+    "fuzzLength": 0.4,
+    "lustre": 0.04,
+    "sag": 0.7
+  },
+  "wear": {
+    "pilling": 0.1
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "flint",
+  "name": "Flint",
+  "family": "stone",
+  "description": "A knapped flint nodule: patches of the white chalky cortex left, the rest struck off in shallow flake scars rippled round their points of impact and meeting in sharp ridges, the flint dark and waxy, clouded grey, a blue-grey band under the cortex.",
+  "technique": "Conchoidal flake scars",
+  "specimen": "rough",
+  "surface": {
+    "color": "#36302a",
+    "roughness": 0.3
+  },
+  "structure": {
+    "type": "rock",
+    "kind": "flint",
+    "scale": 2.2,
+    "variation": 0.5,
+    "cortex": 0.4,
+    "scars": 0.6,
+    "ripples": 0.6,
+    "specks": 0.3
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.8
+  },
+  "wear": {
+    "dust": 0.1,
+    "chips": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

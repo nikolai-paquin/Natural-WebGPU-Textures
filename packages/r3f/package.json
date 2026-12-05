@@ -1,0 +1,50 @@
+{
+  "name": "@natural-textures/r3f",
+  "version": "0.1.0",
+  "description": "React Three Fiber bindings for Natural Textures: a hook and a component that wear a material preset.",
+  "license": "MIT",
+  "keywords": [
+    "react",
+    "react-three-fiber",
+    "three.js",
+    "material",
+    "texture"
+  ],
+  "repository": { "type": "git", "url": "git+https://github.com/nikolai-paquin/Natural-WebGPU-Textures.git", "directory": "packages/r3f" },
+  "homepage": "https://github.com/nikolai-paquin/Natural-WebGPU-Textures#readme",
+  "bugs": "https://github.com/nikolai-paquin/Natural-WebGPU-Textures/issues",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "vite build && tsc -p tsconfig.build.json"
+  },
+  "dependencies": {
+    "@natural-textures/core": "*"
+  },
+  "peerDependencies": {
+    "@react-three/fiber": ">=8",
+    "react": ">=18",
+    "three": ">=0.170.0 <0.200.0"
+  },
+  "devDependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@react-three/test-renderer": "^9.1.1",
+    "@types/react": "^19.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "pinstripe",
+  "name": "Pinstripe",
+  "family": "fabric",
+  "description": "Navy worsted suiting in a fine 2/2 twill, a pair of chalk-white yarns every forty: thin, slightly broken lines over a smooth, dense cloth.",
+  "technique": "Woven threads",
+  "specimen": "drape",
+  "surface": {
+    "color": "#1c2233",
+    "roughness": 0.75,
+    "sheen": 0.35,
+    "sheenColor": "#4a5068",
+    "sheenRoughness": 0.55
+  },
+  "structure": {
+    "type": "loom",
+    "pattern": "twill",
+    "over": 2,
+    "under": 2,
+    "threadsPerUnit": 200,
+    "warpSett": "#1b2133 33 #c4c0b6 1",
+    "weftColor": "#191e2e",
+    "relief": 0.45,
+    "twist": 0.5,
+    "variation": 0.25,
+    "fuzz": 0.15,
+    "lustre": 0.12,
+    "crumple": 0.1,
+    "pressed": 0.25,
+    "sag": 0.4
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

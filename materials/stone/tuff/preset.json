@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "tuff",
+  "name": "Tuff",
+  "family": "stone",
+  "description": "A welded tuff: fine pink-buff ash full of small vesicles, dark glassy fiamme flattened into flame-ended lenses, dark angular lithic fragments and pale pumice, glinting feldspar crystals, honeycomb weathering pits.",
+  "technique": "Welded ash, fiamme",
+  "specimen": "slab",
+  "surface": {
+    "color": "#c8a490",
+    "roughness": 0.85
+  },
+  "structure": {
+    "type": "rock",
+    "kind": "tuff",
+    "scale": 2.5,
+    "variation": 0.6,
+    "pores": 0.5,
+    "fiamme": 0.5,
+    "lithics": 0.4,
+    "tafoni": 0.3
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.9
+  },
+  "wear": {
+    "dust": 0.15,
+    "stains": 0.15
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "wet-sand",
+  "name": "Wet Sand",
+  "family": "stone",
+  "description": "Sand at low tide: wave ripples with sharp forking crests, sea water left standing in the troughs, the rest dark and damp, shell fragments and dark mineral grains.",
+  "technique": "Wave ripples under a wet film",
+  "specimen": "slab",
+  "surface": {
+    "color": "#b49a74",
+    "roughness": 0.85
+  },
+  "structure": {
+    "type": "terrain",
+    "kind": "ripples",
+    "scale": 5,
+    "direction": 0.23,
+    "ripples": 0.75,
+    "shells": 0.35,
+    "colors": [
+      "#5a4a3a",
+      "#ece4d6"
+    ],
+    "damp": 0.75,
+    "water": 0.34,
+    "waterColor": "#a8b8b0",
+    "caustics": 0,
+    "sparkle": 0.12
+  },
+  "depth": {
+    "amount": 0.9,
+    "macro": 1,
+    "micro": 0.5
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

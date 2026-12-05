@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "jacquard",
+  "name": "Jacquard",
+  "family": "fabric",
+  "description": "Navy and mustard jacquard: a 3/1 twill turned over inside each motif, so lozenges and diamonds stand out in the mustard weft against the navy warp, edges stepped at the yarns.",
+  "technique": "Woven threads",
+  "specimen": "drape",
+  "surface": {
+    "color": "#3a3a40",
+    "roughness": 0.75,
+    "sheen": 0.3,
+    "sheenColor": "#6a6450",
+    "sheenRoughness": 0.6
+  },
+  "structure": {
+    "type": "loom",
+    "pattern": "twill",
+    "over": 3,
+    "under": 1,
+    "threadsPerUnit": 180,
+    "warpColor": "#1f2a48",
+    "weftColor": "#bf9638",
+    "figure": "diamond",
+    "figureScale": 3.5,
+    "relief": 0.5,
+    "twist": 0.4,
+    "variation": 0.2,
+    "fuzz": 0.15,
+    "lustre": 0.15,
+    "crumple": 0.15,
+    "sag": 0.4
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

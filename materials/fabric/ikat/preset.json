@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "ikat",
+  "name": "Ikat",
+  "family": "fabric",
+  "description": "Warp ikat: cream cotton warp yarns tied in bundles and dyed indigo before weaving, then woven warp-faced, so every diamond and arrow has a feathered edge where the yarns slipped.",
+  "technique": "Resist dyed and woven",
+  "specimen": "drape",
+  "surface": {
+    "color": "#a8a8b0",
+    "roughness": 0.85
+  },
+  "structure": {
+    "type": "loom",
+    "pattern": "twill",
+    "over": 3,
+    "under": 1,
+    "threadsPerUnit": 130,
+    "warpColor": "#e8dec7",
+    "weftColor": "#d6c9ad",
+    "dye": "ikat",
+    "dyeColor": "#26315a",
+    "dyeScale": 2.2,
+    "relief": 0.5,
+    "twist": 0.3,
+    "irregularity": 0.4,
+    "variation": 0.25,
+    "fuzz": 0.15,
+    "lustre": 0.03,
+    "crumple": 0.2,
+    "sag": 0.5
+  },
+  "wear": {
+    "fading": 0.1
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "corduroy",
+  "name": "Corduroy",
+  "family": "fabric",
+  "description": "Caramel wide-wale corduroy: rounded wales of cut pile with deep grooves between, the pile crushed pale along the crests where it has been worn.",
+  "technique": "Cut pile in wales",
+  "specimen": "drape",
+  "surface": {
+    "color": "#8a5a2e",
+    "roughness": 0.85,
+    "sheen": 1,
+    "sheenColor": "#9a6a40",
+    "sheenRoughness": 0.45
+  },
+  "structure": {
+    "type": "textile",
+    "kind": "corduroy",
+    "scale": 30,
+    "groundColor": "#4a2e16",
+    "pile": 0.7,
+    "fuzz": 0.25,
+    "relief": 0.4,
+    "variation": 0.2,
+    "lustre": 0.15,
+    "wear": 0.35,
+    "sag": 0.4
+  },
+  "depth": {
+    "amount": 0.6
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

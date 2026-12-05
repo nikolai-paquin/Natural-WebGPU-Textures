@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "soap-film",
+  "name": "Soap Film",
+  "family": "glass",
+  "description": "A soap bubble: a film a few hundred nanometres thick, its colours banded by interference, thinning to black at the top as it drains, swirling.",
+  "technique": "Thin-film interference",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#ffffff",
+    "roughness": 0.0,
+    "transmission": 1,
+    "ior": 1.0,
+    "thickness": 0.05,
+    "attenuationColor": "#ffffff",
+    "attenuationDistance": 100
+  },
+  "structure": {
+    "type": "glass",
+    "scale": 1.5,
+    "soap": 1,
+    "soapThickness": 0.6
+  },
+  "depth": {
+    "amount": 0.1,
+    "macro": 0.1,
+    "micro": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

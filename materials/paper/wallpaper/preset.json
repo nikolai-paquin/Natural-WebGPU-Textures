@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "wallpaper",
+  "name": "Wallpaper",
+  "family": "paper",
+  "description": "Printed wallpaper hung in strips: a sage ogee trellis with a gold-ringed medallion in each, in a half-drop, the medallion's ink a little out of register, embossed where printed; the seams out of match and lifting.",
+  "technique": "Printed and embossed paper",
+  "specimen": "slab",
+  "surface": {
+    "color": "#e6dfcc",
+    "roughness": 0.8
+  },
+  "structure": {
+    "type": "interior",
+    "kind": "paper",
+    "scale": 2.5,
+    "print": 0.9,
+    "emboss": 0.6,
+    "seams": 0.6,
+    "register": 0.4,
+    "colors": [
+      "#7d8f7c",
+      "#4e5f52",
+      "#c2a45e"
+    ]
+  },
+  "depth": {
+    "amount": 0.25,
+    "macro": 0.4,
+    "micro": 0.6
+  },
+  "wear": {
+    "dust": 0.1,
+    "stains": 0.15,
+    "stainColor": "#a08a60"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

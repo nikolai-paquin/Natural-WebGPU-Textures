@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "schist",
+  "name": "Schist",
+  "family": "stone",
+  "description": "Garnet mica schist: silvery mica crinkled into small chevron folds, sheeny along their axes and glittering, flaking in thin sheets, red-brown garnets standing proud with the mica wrapped round them, quartz lenses, rust stains.",
+  "technique": "Crenulated mica foliation",
+  "specimen": "slab",
+  "surface": {
+    "color": "#9a968e",
+    "roughness": 0.35
+  },
+  "structure": {
+    "type": "rock",
+    "kind": "schist",
+    "scale": 3,
+    "variation": 0.6,
+    "crenulation": 0.6,
+    "garnets": 0.6,
+    "mica": 0.7,
+    "stain": 0.3,
+    "folds": 0.4
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 0.8,
+    "micro": 0.8
+  },
+  "wear": {
+    "dust": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

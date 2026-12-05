@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "peppercorns",
+  "name": "Peppercorns",
+  "family": "food",
+  "description": "Black peppercorns: round, each shrunk into its own net of wrinkles, near black with grey ridges, a few reddish among them.",
+  "technique": "Packed wrinkled corns",
+  "specimen": "slab",
+  "surface": {
+    "color": "#2a221c",
+    "roughness": 0.65
+  },
+  "structure": {
+    "type": "pantry",
+    "kind": "peppercorns",
+    "scale": 6,
+    "wrinkles": 0.75,
+    "others": 0.08,
+    "colors": [
+      "#8a8070",
+      "#6a4430"
+    ]
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

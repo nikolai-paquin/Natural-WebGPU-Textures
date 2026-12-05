@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "zellige",
+  "name": "Zellige",
+  "family": "ceramic",
+  "description": "Moroccan zellige: hand-cut squares of glazed terracotta in deep green, each warped as it dried, its glaze pooled dark in the hollows and thin over the chipped edges, every tile a different shade, laid nearly tight.",
+  "technique": "Hand-cut glazed tiles",
+  "specimen": "slab",
+  "surface": {
+    "color": "#1f6b55",
+    "roughness": 0.08
+  },
+  "structure": {
+    "type": "masonry",
+    "kind": "zellige",
+    "colors": [
+      "#2a7d63",
+      "#175443",
+      "#3a8a6e"
+    ],
+    "variation": 0.8
+  },
+  "depth": {
+    "amount": 0.8,
+    "macro": 0.7,
+    "micro": 0.3
+  },
+  "wear": {
+    "stains": 0.05
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "glazed-porcelain",
+  "name": "Glazed Porcelain",
+  "family": "ceramic",
+  "description": "White porcelain under a clear, faintly blue glaze: the throwing rings show where it pools blue in their grooves, thinning white over the ridges, a few pinholes.",
+  "technique": "Beer-Lambert glaze over clay",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#c6dde3",
+    "roughness": 0.05
+  },
+  "structure": {
+    "type": "glaze",
+    "bodyColor": "#f1eee8",
+    "coat": 0.8,
+    "opacity": 0.05,
+    "pooling": 0.7,
+    "thinEdges": 0.6,
+    "throwing": 0.6,
+    "pinholes": 0.35,
+    "grog": 0,
+    "grit": 0.1,
+    "firing": 0.05,
+    "scale": 1.5
+  },
+  "depth": {
+    "amount": 0.4,
+    "macro": 0.12,
+    "micro": 0.6
+  },
+  "wear": {
+    "finishVariation": 0.2,
+    "chips": 0.05
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

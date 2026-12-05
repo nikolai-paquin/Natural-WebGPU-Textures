@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "leopard-fur",
+  "name": "Leopard fur",
+  "family": "animal",
+  "description": "Short golden leopard fur, creamy at the roots, marked with broken black rosettes round darker centres and small solid spots between. Drag across it to brush it.",
+  "technique": "Shell fur, cell-grown rosettes",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#d29a4c",
+    "roughness": 0.55
+  },
+  "structure": {
+    "type": "fur",
+    "length": 0.07,
+    "density": 56,
+    "thickness": 0.8,
+    "clumping": 0.12,
+    "stiffness": 0.7,
+    "rootColor": "#efe2c4",
+    "tipColor": "#d29a4c",
+    "guard": 0.05,
+    "pattern": "rosettes",
+    "patternColor": "#1a120a",
+    "patternScale": 3.5
+  },
+  "behaviour": {
+    "type": "soft"
+  },
+  "response": {
+    "type": "brush"
+  }
+}

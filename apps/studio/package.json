@@ -1,0 +1,8 @@
+{
+  "name": "@natural-textures/studio",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "vite", "build": "vite build", "preview": "vite preview" },
+  "dependencies": { "@natural-textures/core": "*", "three": "^0.187.0" }
+}

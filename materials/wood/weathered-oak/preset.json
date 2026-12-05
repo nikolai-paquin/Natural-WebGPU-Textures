@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "weathered-oak",
+  "name": "Weathered Oak",
+  "family": "wood",
+  "description": "Oak left out for years: silver-grey, the soft wood worn away so the grain stands proud, checked along the grain, edges worn soft.",
+  "technique": "Weathered growth rings",
+  "specimen": "slab",
+  "surface": {
+    "color": "#8d877d",
+    "roughness": 0.85
+  },
+  "structure": {
+    "type": "wood",
+    "ringsPerUnit": 14,
+    "earlyColor": "#9d978c",
+    "lateColor": "#6a655d",
+    "warp": 0.6,
+    "pores": 0.9,
+    "rays": 0.3,
+    "anisotropy": 0.2,
+    "finish": "raw"
+  },
+  "depth": {
+    "amount": 0.8,
+    "macro": 0.4,
+    "micro": 1
+  },
+  "wear": {
+    "raisedGrain": 0.9,
+    "checks": 0.6,
+    "edgeWear": 0.4,
+    "dents": 0.4,
+    "dust": 0.15,
+    "stains": 0.3,
+    "stainColor": "#4a4640"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

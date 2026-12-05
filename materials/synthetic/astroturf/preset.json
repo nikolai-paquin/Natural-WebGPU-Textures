@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "astroturf",
+  "name": "Artificial Turf",
+  "family": "synthetic",
+  "description": "Artificial turf: glossy polyethylene blades with a rib down each, in two greens, leaning one way give or take, a curled straw-green thatch below and black rubber crumb between.",
+  "technique": "Tufted blades over infill",
+  "specimen": "slab",
+  "surface": {
+    "color": "#3e8a34",
+    "roughness": 0.35
+  },
+  "structure": {
+    "type": "technical",
+    "kind": "turf",
+    "scale": 10,
+    "infill": 0.6,
+    "splay": 0.35,
+    "thatch": 0.45,
+    "direction": 0.2
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 0.2,
+    "micro": 1
+  },
+  "wear": {
+    "dust": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "quartz",
+  "name": "Quartz",
+  "family": "glass",
+  "description": "A cluster of clear quartz points: flat faces, rainbow fire at their edges, faint veils inside.",
+  "technique": "Faceted crystal",
+  "specimen": "crystal",
+  "surface": {
+    "color": "#f4f6f8",
+    "roughness": 0.03,
+    "transmission": 1,
+    "ior": 1.55,
+    "thickness": 0.6,
+    "attenuationColor": "#f2f4f6",
+    "attenuationDistance": 8,
+    "dispersion": 0.9
+  },
+  "structure": {
+    "type": "crystal",
+    "scale": 2,
+    "veils": 0.55,
+    "inclusions": 0.1,
+    "facets": 0.5,
+    "facetSize": 6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

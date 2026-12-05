@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "basalt",
+  "name": "Basalt",
+  "family": "stone",
+  "description": "Dark basalt, a fine-grained volcanic rock: near-black, a few glinting crystals, and round vesicles where gas bubbles were frozen in the lava.",
+  "technique": "Vesicular volcanic rock",
+  "specimen": "slab",
+  "surface": {
+    "color": "#2f2e2d",
+    "roughness": 0.75
+  },
+  "structure": {
+    "type": "stone",
+    "scale": 1.4,
+    "granular": 0.35,
+    "grainSize": 170,
+    "grainColors": [
+      "#4a4846",
+      "#1c1b1a"
+    ],
+    "sparkle": 0.2,
+    "voids": 0.6,
+    "voidSize": 22,
+    "voidStretch": 0.1,
+    "polish": 0.1
+  },
+  "depth": {
+    "amount": 0.6,
+    "macro": 0.35,
+    "micro": 1
+  },
+  "wear": {
+    "chips": 0.25,
+    "edgeWear": 0.2,
+    "dust": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

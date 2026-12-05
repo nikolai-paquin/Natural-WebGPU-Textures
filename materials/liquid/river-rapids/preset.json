@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "river-rapids",
+  "name": "River Rapids",
+  "family": "liquid",
+  "description": "A river running fast over a rough bed: trains of standing waves breaking white, boulders breaking the surface with white water piled above them and dark smooth eddies below, glassy tongues between, streaks along the flow.",
+  "technique": "Standing waves and white water",
+  "specimen": "slab",
+  "surface": {
+    "color": "#2c4238",
+    "roughness": 0.1
+  },
+  "structure": {
+    "type": "flow",
+    "kind": "rapids",
+    "scale": 1.5,
+    "variation": 0.5,
+    "white": 0.6,
+    "rocks": 0.5,
+    "standing": 0.7,
+    "bubbles": 0.5,
+    "translucency": 0.3,
+    "direction": 0.25
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.8
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

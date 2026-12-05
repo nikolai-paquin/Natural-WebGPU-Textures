@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "hedgehog-spines",
+  "name": "Hedgehog Spines",
+  "family": "animal",
+  "description": "A hedgehog's back: short dense spines lying back over each other, each cream at the root with a dark band and a pale sharp tip, glossy along their length, the darker skin showing between.",
+  "technique": "Banded spines",
+  "specimen": "slab",
+  "surface": {
+    "color": "#d6c6a4",
+    "roughness": 0.4
+  },
+  "structure": {
+    "type": "shell",
+    "kind": "quill",
+    "scale": 30,
+    "direction": 0.21,
+    "variation": 0.8,
+    "bands": 0.9,
+    "colors": [
+      "#2a1c12",
+      "#3a2a1e"
+    ]
+  },
+  "depth": {
+    "amount": 0.85,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

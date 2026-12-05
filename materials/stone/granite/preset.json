@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "granite",
+  "name": "Granite",
+  "family": "stone",
+  "description": "Polished granite: interlocking crystals of pink feldspar, grey quartz and black mica, a few flecks catching the light.",
+  "technique": "Cellular crystals",
+  "specimen": "slab",
+  "surface": {
+    "color": "#8f8c8a",
+    "roughness": 0.45
+  },
+  "structure": {
+    "type": "stone",
+    "scale": 1.5,
+    "grain": 1,
+    "grainSize": 46,
+    "grainColors": [
+      "#b98f80",
+      "#2a2827"
+    ],
+    "mica": 0.5,
+    "polish": 0.8
+  },
+  "depth": {
+    "amount": 0.35,
+    "macro": 0.15,
+    "micro": 0.6
+  },
+  "wear": {
+    "finishVariation": 0.35,
+    "pitting": 0.15,
+    "pitSize": 140,
+    "scratches": 0.12,
+    "edgeWear": 0.2,
+    "chips": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "autumn-leaf",
+  "name": "Autumn Leaf",
+  "family": "leaf",
+  "description": "A leaf turning: red, orange and brown spreading in from its margins, green holding on along the midrib.",
+  "technique": "Veins and thin-sheet light",
+  "specimen": "leaf",
+  "surface": {
+    "color": "#36581a",
+    "roughness": 0.55,
+    "clearcoat": 0.15,
+    "clearcoatRoughness": 0.35
+  },
+  "structure": {
+    "type": "leaf",
+    "veins": 0.6,
+    "translucency": 0.7,
+    "edgeColor": "#6a6a1a",
+    "veinColor": "#c8b050",
+    "glowColor": "#e0a030",
+    "autumn": 0.85,
+    "autumnColor": "#c0301a"
+  },
+  "behaviour": {
+    "type": "soft"
+  },
+  "response": {
+    "type": "light"
+  }
+}

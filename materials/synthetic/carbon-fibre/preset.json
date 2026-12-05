@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "carbon-fibre",
+  "name": "Carbon Fibre",
+  "family": "synthetic",
+  "description": "Carbon fibre in a 2/2 twill under a deep clear coat: each tow a bundle of filaments that shines along its length, warp and weft lighting in turn.",
+  "technique": "Twill under clear coat",
+  "specimen": "slab",
+  "surface": {
+    "color": "#151617",
+    "roughness": 0.3,
+    "clearcoat": 1,
+    "clearcoatRoughness": 0.03
+  },
+  "structure": {
+    "type": "coating",
+    "kind": "carbon",
+    "scale": 14,
+    "lustre": 0.85,
+    "variation": 0.3,
+    "colors": [
+      "#26282a",
+      "#151617"
+    ]
+  },
+  "depth": {
+    "amount": 0.3,
+    "macro": 0.6,
+    "micro": 0.5,
+    "mode": "parallax"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

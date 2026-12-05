@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "sandstone",
+  "name": "Sandstone",
+  "family": "stone",
+  "description": "Red-brown sandstone: thin cross-bedded laminae leaning in sets, sand grains with a glint of quartz, crumbling at the edges.",
+  "technique": "Cross-bedded grains",
+  "specimen": "slab",
+  "surface": {
+    "color": "#c79a6a",
+    "roughness": 0.92
+  },
+  "structure": {
+    "type": "stone",
+    "scale": 1.1,
+    "warp": 0.3,
+    "bands": 0.75,
+    "bandColor": "#a8683f",
+    "crossBed": 0.85,
+    "granular": 0.4,
+    "grainSize": 130,
+    "grainColors": [
+      "#dcc09a",
+      "#7a5236"
+    ],
+    "sparkle": 0.08
+  },
+  "depth": {
+    "amount": 0.6,
+    "macro": 0.3,
+    "micro": 1
+  },
+  "wear": {
+    "chips": 0.4,
+    "edgeWear": 0.25,
+    "dust": 0.3,
+    "dustColor": "#d6b68e",
+    "pitting": 0.2,
+    "pitSize": 80
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

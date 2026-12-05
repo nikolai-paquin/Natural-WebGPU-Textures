@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "handmade-paper",
+  "name": "Handmade Paper",
+  "family": "paper",
+  "description": "Hand-formed paper: coarse tooth and cockle, visible fibres, pressed petals and specks, and a ragged deckle edge.",
+  "technique": "Felted fibre mat",
+  "specimen": "card",
+  "surface": {
+    "color": "#e6dccb",
+    "roughness": 0.92,
+    "sheen": 0.2,
+    "sheenColor": "#f2ebdf",
+    "sheenRoughness": 0.5
+  },
+  "structure": {
+    "type": "paper",
+    "fibres": 0.6,
+    "fibreScale": 18,
+    "formation": 0.6,
+    "tooth": 0.85,
+    "cockle": 0.5,
+    "inclusions": 0.6,
+    "inclusionColor": "#9a4a52",
+    "flecks": 0.25,
+    "fleckColor": "#5a4a30",
+    "deckle": 0.8
+  },
+  "depth": {
+    "amount": 0.6,
+    "macro": 0.4,
+    "micro": 0.9
+  },
+  "wear": {
+    "finishVariation": 0.3
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

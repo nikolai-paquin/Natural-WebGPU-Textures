@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "butter",
+  "name": "Butter",
+  "family": "food",
+  "description": "A block of butter smeared by a knife: shallow scooped strokes side by side with sharp crests and a lip where each stopped, satin, pale yellow.",
+  "technique": "Knife strokes in a plastic fat",
+  "specimen": "slab",
+  "surface": {
+    "color": "#f4dc88",
+    "roughness": 0.45
+  },
+  "structure": {
+    "type": "confection",
+    "kind": "butter",
+    "scale": 2.5,
+    "strokes": 0.75,
+    "chatter": 0.4,
+    "glow": 0.2
+  },
+  "depth": {
+    "amount": 0.8,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

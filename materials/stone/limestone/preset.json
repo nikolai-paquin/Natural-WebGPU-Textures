@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "limestone",
+  "name": "Limestone",
+  "family": "stone",
+  "description": "Pale warm limestone, honed and porous: pitted all over, its face dressed with fine upright chisel lines.",
+  "technique": "Pitted, tooled stone",
+  "specimen": "slab",
+  "surface": {
+    "color": "#cfc8bc",
+    "roughness": 0.86
+  },
+  "structure": {
+    "type": "stone",
+    "scale": 1.2,
+    "grain": 0.25,
+    "grainSize": 160,
+    "grainColors": [
+      "#e0dbd1",
+      "#a69e91"
+    ],
+    "warp": 0.4
+  },
+  "depth": {
+    "amount": 0.55,
+    "macro": 0.25,
+    "micro": 0.8
+  },
+  "wear": {
+    "pitting": 0.75,
+    "pitSize": 70,
+    "toolMarks": 0.3,
+    "tool": "chisel",
+    "toolScale": 34,
+    "toolAngle": 90,
+    "dust": 0.2,
+    "chips": 0.2,
+    "stains": 0.15
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

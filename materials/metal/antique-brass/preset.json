@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "id": "antique-brass",
+  "name": "Antique Brass",
+  "family": "metal",
+  "description": "Old cast brass: tarnished to a deep brown in the hollows and in patches, a faint green in the deepest, the raised parts rubbed back to warm bright metal by hands.",
+  "technique": "Darkened alloy",
+  "specimen": "relief",
+  "surface": {
+    "color": "#c09a55",
+    "roughness": 0.28,
+    "metalness": 1
+  },
+  "structure": {
+    "type": "metal",
+    "tarnish": 0.9,
+    "patina": 0.25,
+    "patinaColor": "#46523a",
+    "grain": 0.2,
+    "grainSize": 300
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 0.3,
+    "micro": 0.5
+  },
+  "wear": {
+    "edgeWear": 0.85,
+    "scratches": 0.2,
+    "scratchSpread": 1,
+    "dust": 0.15,
+    "finishVariation": 0.3
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  },
+  "relief": {
+    "motif": "fern",
+    "seed": 3,
+    "depth": 0.4,
+    "edge": "soft",
+    "ground": "tooled",
+    "border": "raised",
+    "tools": "ground"
+  }
+}

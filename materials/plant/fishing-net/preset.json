@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "fishing-net",
+  "name": "Fishing Net",
+  "family": "plant",
+  "description": "An old knotted fishing net: green-brown twine in diamond meshes with a knot at every crossing, open to the light, some bars broken and frayed.",
+  "technique": "Knotted mesh",
+  "specimen": "drape",
+  "surface": {
+    "color": "#6a6a48",
+    "roughness": 0.85
+  },
+  "structure": {
+    "type": "cordage",
+    "kind": "net",
+    "scale": 6,
+    "variation": 0.5,
+    "fibres": 0.5,
+    "breaks": 0.4
+  },
+  "depth": {
+    "amount": 0.6,
+    "macro": 0.5,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

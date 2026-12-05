@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "lily-pad",
+  "name": "Lily pad",
+  "family": "leaf",
+  "description": "A water lily pad: glossy green, notched to its middle, veins radiating from there, its rim turned up and red, eaten through in places.",
+  "technique": "Radial veins, notch and holes",
+  "specimen": "card",
+  "surface": {
+    "color": "#2a6a22",
+    "roughness": 0.25
+  },
+  "structure": {
+    "type": "foliage",
+    "kind": "radial",
+    "scale": 14,
+    "notch": 1,
+    "rim": 0.6,
+    "holes": 0.5,
+    "colors": [
+      "#5a9a3a",
+      "#8a2a2a"
+    ]
+  },
+  "depth": {
+    "amount": 0.4,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "tigers-eye",
+  "name": "Tiger's Eye",
+  "family": "gem",
+  "description": "Polished tiger's eye: golden and brown stripes of fibrous quartz, each holding a band of silky light that slides across it and swaps with its neighbours as the stone turns.",
+  "technique": "Chatoyancy",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#a8701e",
+    "roughness": 0.1
+  },
+  "structure": {
+    "type": "gem",
+    "kind": "chatoyant",
+    "scale": 4.5,
+    "play": 0.9,
+    "sharpness": 0.6,
+    "tilt": 0.7,
+    "bands": 0.7,
+    "bandColor": "#3e2410",
+    "warp": 0.6,
+    "translucency": 0.1,
+    "polish": 0.95
+  },
+  "depth": {
+    "amount": 0.2,
+    "macro": 0.2,
+    "micro": 0.5
+  },
+  "wear": {
+    "scratches": 0.06,
+    "finishVariation": 0.2
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

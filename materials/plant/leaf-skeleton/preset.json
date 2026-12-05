@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "leaf-skeleton",
+  "name": "Leaf Skeleton",
+  "family": "plant",
+  "description": "The skeleton of a decayed leaf: a lacy net of pale veins, midrib and side veins down to the finest mesh, light showing through every gap.",
+  "technique": "Vein network",
+  "specimen": "leaf",
+  "surface": {
+    "color": "#d8c49a",
+    "roughness": 0.8
+  },
+  "structure": {
+    "type": "fungus",
+    "kind": "skeleton",
+    "scale": 9,
+    "variation": 0.5,
+    "fine": 0.7,
+    "tears": 0.2
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 0.5,
+    "micro": 0.8
+  },
+  "behaviour": {
+    "type": "soft"
+  },
+  "response": {
+    "type": "light"
+  }
+}

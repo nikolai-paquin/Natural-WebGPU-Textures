@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "garnet-schist",
+  "name": "Garnet in Schist",
+  "family": "gem",
+  "description": "Almandine garnets in mica schist: dark red rhombic dodecahedra, three rhombs round an apex and six steep sides, standing out of a silvery glittering schist wrapped round them, cracked, rusty where they have weathered.",
+  "technique": "Dodecahedra in schist",
+  "specimen": "slab",
+  "surface": {
+    "color": "#6a1418",
+    "roughness": 0.35
+  },
+  "structure": {
+    "type": "jewel",
+    "kind": "garnet",
+    "scale": 2.2,
+    "variation": 0.5,
+    "crystals": 0.6,
+    "fractures": 0.5,
+    "mica": 0.7,
+    "rust": 0.3,
+    "colors": [
+      "#8a8a8e",
+      "#3a3a3c",
+      "#7a4a22"
+    ]
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.8
+  },
+  "wear": {
+    "dust": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

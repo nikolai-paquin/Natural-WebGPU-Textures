@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "gingham",
+  "name": "Gingham",
+  "family": "fabric",
+  "description": "Red and white cotton gingham: a plain weave of equal yarn-dyed stripes both ways, white where white crosses white, pink where the colours cross, red where red does.",
+  "technique": "Woven threads",
+  "specimen": "drape",
+  "surface": {
+    "color": "#d79a9a",
+    "roughness": 0.85
+  },
+  "structure": {
+    "type": "loom",
+    "pattern": "plain",
+    "threadsPerUnit": 100,
+    "warpSett": "#f3efe6 12 #b8262f 12",
+    "weftSett": "#f3efe6 12 #b8262f 12",
+    "relief": 0.55,
+    "twist": 0.35,
+    "irregularity": 0.45,
+    "variation": 0.3,
+    "fuzz": 0.25,
+    "lustre": 0.03,
+    "crumple": 0.35,
+    "sag": 0.55,
+    "drift": 0.6
+  },
+  "wear": {
+    "fading": 0.1,
+    "threadPulls": 0.35
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

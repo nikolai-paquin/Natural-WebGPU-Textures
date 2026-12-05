@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "mokume-gane",
+  "name": "Mokume-Gane",
+  "family": "metal",
+  "description": "Layered silver, copper, shakudo and shibuichi, carved and forged flat so the layers show as wood-grain bands and rings, patinated each its own colour, the dark alloys etched a little lower.",
+  "technique": "Layered alloys",
+  "specimen": "card",
+  "surface": {
+    "color": "#cfccc5",
+    "roughness": 0.24,
+    "metalness": 1
+  },
+  "structure": {
+    "type": "metalwork",
+    "kind": "mokume",
+    "scale": 2,
+    "size": 0.5,
+    "colors": [
+      "#3b3c3f",
+      "#904b2f",
+      "#86867b"
+    ]
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 0.5,
+    "micro": 1
+  },
+  "wear": {
+    "edgeWear": 0.2,
+    "scratches": 0.1,
+    "scratchSpread": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

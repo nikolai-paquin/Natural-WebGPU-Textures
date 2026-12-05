@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "brushed-steel",
+  "name": "Brushed Steel",
+  "family": "metal",
+  "description": "Stainless steel brushed in one direction: fine grooves, and a highlight drawn out across them.",
+  "technique": "Brushed solid noise",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#c4c8cc",
+    "roughness": 0.4,
+    "metalness": 1
+  },
+  "structure": {
+    "type": "metal",
+    "brush": 0.85,
+    "brushScale": 200
+  },
+  "depth": {
+    "amount": 0.3,
+    "macro": 0.05,
+    "micro": 0.6
+  },
+  "wear": {
+    "scratches": 0.3,
+    "scratchAngle": 0,
+    "scratchSpread": 0.3,
+    "finishVariation": 0.3,
+    "edgeWear": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

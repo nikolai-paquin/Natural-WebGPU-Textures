@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "linen",
+  "name": "Linen",
+  "family": "fabric",
+  "description": "Undyed flax in a plain weave: uneven, slubbed yarns that stand up and shadow each other, a few soft creases, a dry matte face.",
+  "technique": "Woven threads",
+  "specimen": "drape",
+  "surface": {
+    "color": "#b8a888",
+    "roughness": 0.85
+  },
+  "structure": {
+    "type": "weave",
+    "pattern": "plain",
+    "threadsPerUnit": 100,
+    "warpColor": "#bcac8c",
+    "weftColor": "#ae9f80",
+    "relief": 0.65,
+    "gap": 0.1,
+    "irregularity": 0.9,
+    "twist": 0.25,
+    "variation": 0.45,
+    "lustre": 0.05,
+    "fuzz": 0.2,
+    "fuzzLength": 0.2,
+    "crumple": 0.35,
+    "sag": 0.45
+  },
+  "wear": {
+    "finishVariation": 0.4
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "cheese-rind",
+  "name": "Cheese Rind",
+  "family": "food",
+  "description": "The natural rind of a clothbound cheese: the cheesecloth's weave pressed into it, lumpy and cracked, with a grey-white mould bloom and blue-green colonies.",
+  "technique": "Clothbound rind and mould",
+  "specimen": "slab",
+  "surface": {
+    "color": "#b8925a",
+    "roughness": 0.8
+  },
+  "structure": {
+    "type": "bakery",
+    "kind": "rind",
+    "scale": 2,
+    "cloth": 0.45,
+    "mould": 0.4,
+    "cracks": 0.3,
+    "spots": 0.25,
+    "colors": [
+      "#e6e2d8",
+      "#4a7a70",
+      "#ffffff"
+    ]
+  },
+  "depth": {
+    "amount": 0.8,
+    "macro": 1,
+    "micro": 0.7
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

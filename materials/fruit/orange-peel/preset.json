@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "id": "orange-peel",
+  "name": "Orange Peel",
+  "family": "fruit",
+  "description": "Orange peel: dimpled over its oil glands, waxy, with a little warmth under the skin.",
+  "technique": "Pitted peel",
+  "specimen": "fruit",
+  "surface": {
+    "color": "#f08a10",
+    "roughness": 0.38,
+    "clearcoat": 0.4,
+    "clearcoatRoughness": 0.2
+  },
+  "structure": {
+    "type": "fruit",
+    "kind": "citrus",
+    "pores": 0.9,
+    "translucency": 0.4,
+    "glowColor": "#ff7a10"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

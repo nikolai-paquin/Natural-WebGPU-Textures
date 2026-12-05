@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "strawberry",
+  "name": "Strawberry",
+  "family": "fruit",
+  "description": "A ripe strawberry: a cone with rounded shoulders, yellow achenes each in its own dimple on spirals running both ways round it, glossy red flesh swelling between them, a calyx of narrow green sepals lying out over the shoulders, a short stalk.",
+  "technique": "Achenes in dimples, spirals",
+  "specimen": "berry",
+  "surface": {
+    "color": "#c0141a",
+    "roughness": 0.35
+  },
+  "structure": {
+    "type": "orchard",
+    "kind": "achene",
+    "scale": 9,
+    "pits": 0.5,
+    "calyx": 1,
+    "colors": [
+      "#e2bc3c",
+      "#3a6a1e"
+    ]
+  },
+  "depth": {
+    "amount": 0.4,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

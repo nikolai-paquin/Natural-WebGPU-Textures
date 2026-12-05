@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "flagstone",
+  "name": "Flagstone",
+  "family": "stone",
+  "description": "Crazy paving of split sandstone flags: straight-sided stones of many sizes, each set at its own tilt with low cleft steps on its face, buff, grey and rust-stained, in a narrow sunken joint.",
+  "technique": "Split stone in a bed",
+  "specimen": "slab",
+  "surface": {
+    "color": "#a39276",
+    "roughness": 0.88
+  },
+  "structure": {
+    "type": "masonry",
+    "kind": "flagstone",
+    "colors": [
+      "#8f8778",
+      "#b39e7c",
+      "#968470"
+    ],
+    "variation": 0.6
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 0.8,
+    "micro": 0.8
+  },
+  "wear": {
+    "dust": 0.15,
+    "dustColor": "#b2a58e",
+    "stains": 0.25,
+    "stainColor": "#4a4034"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

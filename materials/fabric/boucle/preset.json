@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "boucle",
+  "name": "Bouclé",
+  "family": "fabric",
+  "description": "Oatmeal bouclé: a loose plain weave of plied yarns covered in little loops of cream, oat and charcoal, knobbly and soft.",
+  "technique": "Woven threads",
+  "specimen": "drape",
+  "surface": {
+    "color": "#cbbfa9",
+    "roughness": 0.95,
+    "sheen": 0.4,
+    "sheenColor": "#8a8274",
+    "sheenRoughness": 0.7
+  },
+  "structure": {
+    "type": "loom",
+    "pattern": "plain",
+    "threadsPerUnit": 40,
+    "warpColor": "#e6ddcb",
+    "weftColor": "#c8bba2",
+    "fleckColor": "#8d857a",
+    "relief": 0.75,
+    "twist": 0.6,
+    "irregularity": 0.6,
+    "variation": 0.5,
+    "fuzz": 0.5,
+    "fuzzLength": 0.15,
+    "lustre": 0.03,
+    "loops": 0.85,
+    "sag": 0.4
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

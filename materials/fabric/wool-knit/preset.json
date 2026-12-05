@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "wool-knit",
+  "name": "Wool Knit",
+  "family": "fabric",
+  "description": "Heathered oatmeal wool in stockinette: plump two-ply yarn in columns of V stitches, flecked grey and rose, under a halo of loose fibres.",
+  "technique": "Hand knitted",
+  "specimen": "drape",
+  "surface": {
+    "color": "#cfc4b2",
+    "roughness": 0.95,
+    "sheen": 0.5,
+    "sheenColor": "#9a9286",
+    "sheenRoughness": 0.7
+  },
+  "structure": {
+    "type": "weave",
+    "pattern": "stockinette",
+    "threadsPerUnit": 22,
+    "warpColor": "#d8cfbf",
+    "weftColor": "#9c948a",
+    "fleckColor": "#b98f8c",
+    "relief": 0.9,
+    "irregularity": 0.5,
+    "twist": 0.7,
+    "variation": 0.8,
+    "fuzz": 0.8,
+    "fuzzLength": 0.6,
+    "lustre": 0.04,
+    "sag": 0.8
+  },
+  "wear": {
+    "pilling": 0.15
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

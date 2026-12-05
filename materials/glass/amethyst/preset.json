@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "amethyst",
+  "name": "Amethyst",
+  "family": "glass",
+  "description": "Purple quartz points, pale at the base and deepest at the tips, with a little film of colour on the faces.",
+  "technique": "Faceted crystal",
+  "specimen": "crystal",
+  "surface": {
+    "color": "#9b6fd0",
+    "roughness": 0.04,
+    "transmission": 1,
+    "ior": 1.55,
+    "thickness": 0.6,
+    "attenuationColor": "#c49ae8",
+    "attenuationDistance": 0.8,
+    "dispersion": 0.7
+  },
+  "structure": {
+    "type": "crystal",
+    "scale": 2,
+    "veils": 0.25,
+    "facets": 0.45,
+    "facetSize": 6,
+    "film": 0.25,
+    "tip": 0.9,
+    "tipColor": "#5a1e9c"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

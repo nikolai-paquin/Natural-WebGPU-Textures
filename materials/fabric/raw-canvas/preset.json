@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "raw-canvas",
+  "name": "Raw Canvas",
+  "family": "fabric",
+  "description": "Heavy unbleached cotton duck in a tight plain weave: thick round yarns, stiff broad folds and cut edges beginning to fray.",
+  "technique": "Woven threads",
+  "specimen": "drape",
+  "surface": {
+    "color": "#c4b597",
+    "roughness": 0.9
+  },
+  "structure": {
+    "type": "weave",
+    "pattern": "plain",
+    "threadsPerUnit": 64,
+    "warpColor": "#c8b99b",
+    "weftColor": "#bcad8f",
+    "relief": 0.85,
+    "gap": 0.04,
+    "irregularity": 0.35,
+    "twist": 0.4,
+    "variation": 0.3,
+    "fuzz": 0.15,
+    "fuzzLength": 0.15,
+    "lustre": 0.03,
+    "crumple": 0.2,
+    "fray": 0.45,
+    "sag": 0
+  },
+  "wear": {
+    "dust": 0.2,
+    "stains": 0.15,
+    "finishVariation": 0.3
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

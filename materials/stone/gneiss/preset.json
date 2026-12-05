@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "gneiss",
+  "name": "Gneiss",
+  "family": "stone",
+  "description": "Banded gneiss: folded bands of pale quartz and pink feldspar and dark biotite, grains drawn out along them, pink feldspar eyes with the bands bent round them, the dark bands weathered back.",
+  "technique": "Folded banding, augen",
+  "specimen": "slab",
+  "surface": {
+    "color": "#d8ccc0",
+    "roughness": 0.6
+  },
+  "structure": {
+    "type": "rock",
+    "kind": "gneiss",
+    "scale": 3,
+    "variation": 0.6,
+    "bands": 0.5,
+    "folds": 0.6,
+    "augen": 0.4,
+    "grain": 0.5
+  },
+  "depth": {
+    "amount": 0.8,
+    "macro": 0.6,
+    "micro": 0.8
+  },
+  "wear": {
+    "dust": 0.1,
+    "chips": 0.1,
+    "pitting": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

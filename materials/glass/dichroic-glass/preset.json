@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "dichroic-glass",
+  "name": "Dichroic Glass",
+  "family": "glass",
+  "description": "Glass with a dichroic coat: it reflects gold and magenta and lets cyan and blue through, the colours sliding toward blue as you look across it.",
+  "technique": "Thin-film coating",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#ffffff",
+    "roughness": 0.04,
+    "transmission": 1,
+    "ior": 1.52,
+    "thickness": 2,
+    "attenuationColor": "#d8e6ee",
+    "attenuationDistance": 5,
+    "dispersion": 0.2
+  },
+  "structure": {
+    "type": "glass",
+    "scale": 1.5,
+    "dichroic": 1,
+    "dichroicThickness": 0.55
+  },
+  "depth": {
+    "amount": 0.2,
+    "macro": 0.2,
+    "micro": 0.4
+  },
+  "wear": {
+    "scratches": 0.08,
+    "finishVariation": 0.2
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

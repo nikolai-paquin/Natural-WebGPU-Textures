@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "sesame",
+  "name": "Sesame",
+  "family": "food",
+  "description": "Hulled sesame seeds: flat cream teardrops with a raised rim, lying every way in layers, a few darker among them.",
+  "technique": "Packed flat seeds",
+  "specimen": "slab",
+  "surface": {
+    "color": "#e6d4a8",
+    "roughness": 0.55
+  },
+  "structure": {
+    "type": "pantry",
+    "kind": "grains",
+    "scale": 8,
+    "elongation": 0.35,
+    "taper": 0.8,
+    "germ": 0,
+    "colors": [
+      "#d8c088",
+      "#5a4030"
+    ]
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

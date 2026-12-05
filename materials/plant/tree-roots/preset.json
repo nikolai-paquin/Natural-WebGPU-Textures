@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "tree-roots",
+  "name": "Tree Roots",
+  "family": "plant",
+  "description": "Woody roots tangled over dark soil: thick and thin, bending and tapering, their bark finely fissured, pale rootlets on top.",
+  "technique": "Layered roots",
+  "specimen": "slab",
+  "surface": {
+    "color": "#5e4a38",
+    "roughness": 0.85
+  },
+  "structure": {
+    "type": "grove",
+    "kind": "roots",
+    "scale": 2.5,
+    "variation": 0.5,
+    "tangle": 0.5,
+    "colors": [
+      "#4a3a2c",
+      "#a89070",
+      "#1e1610"
+    ]
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.8
+  },
+  "wear": {
+    "dust": 0.1,
+    "stains": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

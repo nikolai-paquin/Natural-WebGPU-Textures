@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "bamboo",
+  "name": "Bamboo",
+  "family": "plant",
+  "description": "Golden bamboo culms laid side by side: round and waxy, raised node rings with their sheath scars, fine fibres along them and dark spots here and there.",
+  "technique": "Culms and nodes",
+  "specimen": "slab",
+  "surface": {
+    "color": "#c2a65a",
+    "roughness": 0.3
+  },
+  "structure": {
+    "type": "timber",
+    "kind": "bamboo",
+    "scale": 7,
+    "ash": 0.25,
+    "variation": 0.6,
+    "accentColor": "#5a3a1e",
+    "deepColor": "#7a7436"
+  },
+  "depth": {
+    "amount": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

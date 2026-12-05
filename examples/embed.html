@@ -1,0 +1,90 @@
+<!doctype html>
+<!-- A plain page with no build step: what "Copy embed" in the studio gives you, three ways.
+     Run `npm run build -w packages/element`, then `npm run examples` and open http://localhost:5191/examples/embed.html -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Natural Textures: embed examples</title>
+<style>
+  body { margin: 0; background: #0b0b0c; color: #e8e6e1; font: 16px/1.5 system-ui, sans-serif; }
+  main { max-width: 960px; margin: 0 auto; padding: 48px 16px; }
+  h1 { font-weight: 500; } h2 { font-weight: 500; margin-top: 56px; }
+  .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .card { background: #131315; border: 1px solid #232326; border-radius: 12px; overflow: hidden; }
+  .card p { margin: 0; padding: 12px 16px 16px; color: #a3a09a; }
+  .hero { position: relative; height: 420px; border-radius: 12px; overflow: hidden; }
+  .hero natural-texture { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; }
+  .hero h3 { position: absolute; left: 24px; bottom: 16px; margin: 0; font-size: 40px; font-weight: 500; pointer-events: none; }
+  /* A flat background: the section is the box; the tag fills it, behind the content (docs/DESIGNERS.md, "As a background"). */
+  .banner { position: relative; isolation: isolate; min-height: 280px; border-radius: 12px; overflow: hidden; display: grid; place-items: center; padding: 32px; text-align: center; }
+  .banner h3 { margin: 0; font-size: 44px; font-weight: 600; color: #2a1f14; }
+  /* A scroll-lit hero: a flat background whose light sweeps across as the page scrolls past it. */
+  .scrolled { position: relative; isolation: isolate; min-height: 70vh; border-radius: 12px; overflow: hidden; display: grid; place-items: center; padding: 32px; text-align: center; }
+  .scrolled h3 { margin: 0; font-size: 52px; font-weight: 600; color: #f3ece2; text-shadow: 0 2px 18px #000; }
+</style>
+
+<!-- 1. The script, once per page. -->
+<script type="module" src="../packages/element/dist/standalone/natural-texture.js"></script>
+
+<main>
+  <h1>Natural Textures on a plain page</h1>
+  <p>Move the pointer over a material to move the light; drag to turn it. The first section is lit by the scroll instead.</p>
+
+  <!-- A scroll-lit hero: light="scroll" sweeps the light (and the key light's direction) across the material as the
+       section passes through the window, so the relief's shadows swing round; reveal brings the light up the first
+       time it is seen. With "reduce motion" the light still follows the scroll and the reveal is skipped. -->
+  <section class="scrolled">
+    <natural-texture id="scrolled" src="../materials/wood/charred-wood/preset.json" shape="flat" light="scroll" reveal style="position:absolute;inset:0;z-index:-1"></natural-texture>
+    <h3>Charred wood, lit by the scroll</h3>
+  </section>
+
+  <h2>Pasted from "Copy embed": the settings travel inside the tag</h2>
+  <!-- 2. The element, with the preset written inside it. Nothing else to host. -->
+  <natural-texture id="inline" shape="slab" lighting="raking" style="display:block;width:100%;max-width:640px;aspect-ratio:1">
+    <script type="application/json">{"version":1,"id":"granite","name":"Granite","family":"stone","description":"Polished granite: interlocking crystals of pink feldspar, grey quartz and black mica, a few flecks catching the light.","technique":"Cellular crystals","specimen":"slab","surface":{"color":"#8f8c8a","roughness":0.45},"structure":{"type":"stone","scale":1.5,"grain":1,"grainSize":46,"grainColors":["#b98f80","#2a2827"],"mica":0.5,"polish":0.8},"depth":{"amount":0.35,"macro":0.15,"micro":0.6},"wear":{"finishVariation":0.35,"pitting":0.15,"pitSize":140,"scratches":0.12,"edgeWear":0.2,"chips":0.1},"behaviour":{"type":"rigid"},"response":{"type":"light"}}</script>
+  </natural-texture>
+
+  <h2>A word in the material: a mark</h2>
+  <!-- A preset's own "mark" block draws itself; the mark attribute sets the word (here on the inscribed marble's carving). -->
+  <div class="row">
+    <div class="card"><natural-texture id="marble" src="../materials/stone/inscribed-marble/preset.json" shape="slab" lighting="raking" mark="HELLO"></natural-texture><p>Carved in marble (mark="HELLO")</p></div>
+    <div class="card"><natural-texture id="leather" src="../materials/leather/monogram-leather/preset.json" shape="slab"></natural-texture><p>Debossed in leather</p></div>
+    <div class="card"><natural-texture id="foil" src="../materials/paper/foil-stamped-card/preset.json" shape="slab" lighting="raking"></natural-texture><p>A logo foil-stamped (an SVG in the preset)</p></div>
+  </div>
+
+  <h2>Cards: a preset file by address</h2>
+  <div class="row">
+    <div class="card"><natural-texture id="oak" src="../materials/wood/oak/preset.json" shape="sphere"></natural-texture><p>Oak</p></div>
+    <div class="card"><natural-texture id="linen" src="../materials/fabric/linen/preset.json"></natural-texture><p>Linen (a cloth hangs on its drape)</p></div>
+    <div class="card"><natural-texture id="honey" src="../materials/liquid/honey/preset.json"></natural-texture><p>Honey (liquids pool)</p></div>
+  </div>
+
+  <h2>The studio's shapes</h2>
+  <!-- Shapes beyond sphere, slab and knot are fetched only when a page shows one. turn="scroll" turns the fish as the
+       page scrolls; reveal turns the relief panel into place and brings its light up as it comes into view. -->
+  <div class="row">
+    <div class="card"><natural-texture id="fish" src="../materials/fish/koi-scales/preset.json" shape="fish" turn="scroll"></natural-texture><p>Koi scales on the fish (turn="scroll")</p></div>
+    <div class="card"><natural-texture id="relief" src="../materials/stone/carved-limestone/preset.json" shape="relief" lighting="raking" reveal></natural-texture><p>A carved relief panel (reveal)</p></div>
+    <div class="card"><natural-texture id="card" src="../materials/paper/foil-stamped-card/preset.json" shape="card" light="pointer scroll"></natural-texture><p>A card, lit by the scroll and the pointer</p></div>
+  </div>
+
+  <h2>As a background: shape="flat"</h2>
+  <!-- The material edge to edge, at a fixed scale: resize the window and the banner shows more of it, never a stretched one. -->
+  <section class="banner">
+    <natural-texture id="flat" src="../materials/paper/kraft-paper/preset.json" shape="flat" lighting="studio" style="position:absolute;inset:0;z-index:-1"></natural-texture>
+    <h3>Kraft paper, behind a heading</h3>
+  </section>
+
+  <h2>Behind a heading, on its stage</h2>
+  <div class="hero">
+    <natural-texture id="hero" src="../materials/metal/hammered-copper/preset.json" shape="slab" lighting="candle"></natural-texture>
+    <h3>Hammered copper</h3>
+  </div>
+</main>
+<script>
+  // (for checking the page: which elements drew, and any that failed)
+  window.__drawn = []; window.__failed = [];
+  for (const t of document.querySelectorAll('natural-texture')) {
+    t.addEventListener('ready', () => window.__drawn.push(t.id));
+    t.addEventListener('error', (e) => window.__failed.push(t.id + ': ' + e.detail.message));
+  }
+</script>

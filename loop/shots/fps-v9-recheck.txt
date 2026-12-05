@@ -1,0 +1,84 @@
+GPU: ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version) · zoom 1 · high tier · 1440×900 @2×
+  76 fps  cotton-gauze  (under 240)
+  92 fps  washed-linen  (under 240)
+ 113 fps  raw-canvas  (under 240)  (unsteady: counts disagree)
+ 115 fps  burlap  (under 240)
+ 123 fps  flannel  (under 240)
+ 132 fps  wool  (under 240)
+ 132 fps  tartan  (under 240)  (unsteady: counts disagree)
+ 134 fps  relief-bronze  (under 240)
+ 137 fps  tweed  (under 240)
+ 139 fps  stucco  (under 240)
+ 142 fps  houndstooth  (under 240)
+ 157 fps  wool-knit  (under 240)  (unsteady: counts disagree)
+ 158 fps  antique-brass  (under 240)
+ 159 fps  dragon-hide  (under 240)
+ 159 fps  modelled-clay  (under 240)
+ 166 fps  corrugated-iron  (under 240)
+ 167 fps  denim  (under 240)
+ 168 fps  linen  (under 240)
+ 168 fps  carved-limestone  (under 240)
+ 169 fps  herringbone  (under 240)  (unsteady: counts disagree)
+ 169 fps  fleece  (under 240)
+ 169 fps  cast-plaster  (under 240)
+ 173 fps  granite  (under 240)
+ 176 fps  tuff  (under 240)
+ 177 fps  epoxy-floor  (under 240)
+ 183 fps  cable-knit  (under 240)  (unsteady: counts disagree)
+ 187 fps  boucle  (under 240)
+ 191 fps  rib-knit  (under 240)
+ 194 fps  run  (under 240)
+ 197 fps  turquoise  (under 240)
+ 208 fps  wrought-iron  (under 240)
+ 213 fps  flagstone  (under 240)
+ 218 fps  agate  (under 240)
+ 218 fps  corten-steel  (under 240)
+ 220 fps  red-brick-wall  (under 240)
+ 221 fps  lapis-lazuli  (under 240)
+ 222 fps  gravel  (under 240)
+ 222 fps  lichen  (under 240)
+ 223 fps  quartzite  (under 240)
+ 224 fps  rusted-iron  (under 240)
+ 227 fps  burl  (under 240)
+ 230 fps  tree-roots  (under 240)
+ 232 fps  limestone  (under 240)
+ 234 fps  cobblestone  (under 240)
+ 235 fps  mossy-stone  (under 240)
+ 236 fps  asphalt  (under 240)
+ 238 fps  concrete  (under 240)
+ 240 fps  peppercorns
+ 240 fps  slate
+ 243 fps  sandstone
+ 246 fps  forest-floor
+ 246 fps  sesame
+ 247 fps  lizard-skin
+ 250 fps  sea-salt
+ 251 fps  oil-paint-impasto
+ 253 fps  gneiss
+ 253 fps  rice
+ 258 fps  sugar-crystals
+ 259 fps  whale-skin
+ 261 fps  cork-board
+ 261 fps  terrazzo
+ 262 fps  cork
+ 265 fps  tea-leaves
+ 272 fps  sourdough-crumb
+ 272 fps  raku
+ 273 fps  turtle-shell
+ 274 fps  whiteboard
+ 276 fps  mosaic
+ 282 fps  wasp-nest
+ 282 fps  toad-skin
+ 285 fps  marzipan
+ 291 fps  pangolin-scales
+ 292 fps  brocade
+ 301 fps  bark
+ 311 fps  peeling-paint
+ 321 fps  matcha
+ 322 fps  limewash
+ 325 fps  lacquer
+ 326 fps  toffee
+ 356 fps  owl-feather
+ 370 fps  bat-wing
+ 403 fps  bracket-fungus
+ 414 fps  python-skin

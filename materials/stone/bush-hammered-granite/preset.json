@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "bush-hammered-granite",
+  "name": "Bush-Hammered Granite",
+  "family": "stone",
+  "description": "Grey granite dressed with a bush hammer: a pale, crushed face of dense pits, the crystals broken open.",
+  "technique": "Pitted crystals",
+  "specimen": "slab",
+  "surface": {
+    "color": "#9c9a96",
+    "roughness": 0.85
+  },
+  "structure": {
+    "type": "stone",
+    "scale": 1.5,
+    "grain": 1,
+    "grainSize": 52,
+    "grainColors": [
+      "#d9d4cc",
+      "#2f2e2d"
+    ],
+    "mica": 0.2
+  },
+  "depth": {
+    "amount": 0.8,
+    "macro": 0.35,
+    "micro": 1
+  },
+  "wear": {
+    "toolMarks": 0.9,
+    "tool": "bush-hammer",
+    "toolScale": 30,
+    "chips": 0.4,
+    "dust": 0.25,
+    "edgeWear": 0.15
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

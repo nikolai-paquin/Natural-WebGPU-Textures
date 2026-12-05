@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "zebrawood",
+  "name": "Zebrawood",
+  "family": "wood",
+  "description": "Quartersawn zebrawood: straight dark brown stripes on a cream ground, wavering and of uneven width, with coarse open pores.",
+  "technique": "Quartersawn stripes",
+  "specimen": "slab",
+  "surface": {
+    "color": "#dcc490",
+    "roughness": 0.45,
+    "clearcoat": 0.3,
+    "clearcoatRoughness": 0.2
+  },
+  "structure": {
+    "type": "lumber",
+    "kind": "plank",
+    "scale": 5,
+    "rings": 8,
+    "variation": 0.5,
+    "colors": ["#3a2412", "#b89660", "#1a0e06"],
+    "pores": 0.4,
+    "rays": 0.05,
+    "stripe": 1
+  },
+  "depth": {
+    "amount": 0.35,
+    "macro": 0.25,
+    "micro": 0.8
+  },
+  "wear": {
+    "finishVariation": 0.25,
+    "scratches": 0.06,
+    "edgeWear": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

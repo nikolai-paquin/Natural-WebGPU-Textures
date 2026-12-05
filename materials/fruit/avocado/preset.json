@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "avocado",
+  "name": "Avocado",
+  "family": "fruit",
+  "description": "A ripe Hass avocado: dark, matt skin covered in coarse knobbly warts of every size, greener in patches.",
+  "technique": "Coarse warty rind",
+  "specimen": "fruit",
+  "surface": {
+    "color": "#22281a",
+    "roughness": 0.72
+  },
+  "structure": {
+    "type": "orchard",
+    "kind": "pebble",
+    "scale": 9,
+    "pebbles": 0.9,
+    "glands": 0,
+    "patches": 0.5,
+    "colors": [
+      "#3e4c1e",
+      "#141008"
+    ]
+  },
+  "depth": {
+    "amount": 0.8,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

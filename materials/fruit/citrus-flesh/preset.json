@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "citrus-flesh",
+  "name": "Citrus Flesh",
+  "family": "fruit",
+  "description": "A halved orange's cut face: segments of uneven width parted by thin membranes, each packed with glistening translucent juice sacs, the white pith and the zest at the rim.",
+  "technique": "Juice sac relief",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#f08a1c",
+    "roughness": 0.3
+  },
+  "structure": {
+    "type": "nature",
+    "kind": "citrus",
+    "scale": 6,
+    "damp": 0.7,
+    "segments": 11,
+    "colors": [
+      "#f4ead2",
+      "#e8780a"
+    ]
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 0.6,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

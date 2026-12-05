@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "id": "tartan",
+  "name": "Tartan",
+  "family": "fabric",
+  "description": "A worsted wool tartan in a 2/2 twill: navy, black and bottle green with a fine gold overcheck, the same thread count both ways, so the checks mix where the stripes cross.",
+  "technique": "Woven threads",
+  "specimen": "drape",
+  "surface": {
+    "color": "#1d2a2c",
+    "roughness": 0.85,
+    "sheen": 0.45,
+    "sheenColor": "#6a6e66",
+    "sheenRoughness": 0.6
+  },
+  "structure": {
+    "type": "loom",
+    "pattern": "twill",
+    "over": 2,
+    "under": 2,
+    "threadsPerUnit": 150,
+    "warpSett": "#1c2a4a 20 #0d0f12 4 #1c2a4a 4 #0d0f12 18 #1f4a32 22 #c9a43a 2 #1f4a32 22 #0d0f12 18",
+    "weftSett": "#1c2a4a 20 #0d0f12 4 #1c2a4a 4 #0d0f12 18 #1f4a32 22 #c9a43a 2 #1f4a32 22 #0d0f12 18",
+    "relief": 0.6,
+    "twist": 0.45,
+    "variation": 0.45,
+    "irregularity": 0.35,
+    "fuzz": 0.35,
+    "fuzzLength": 0.15,
+    "lustre": 0.05,
+    "crumple": 0.2,
+    "sag": 0.4,
+    "drift": 0.5
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 1,
+    "micro": 1
+  },
+  "wear": {
+    "fading": 0.1,
+    "pilling": 0.08
+  }
+}

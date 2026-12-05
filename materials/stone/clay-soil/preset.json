@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "clay-soil",
+  "name": "Clay Soil",
+  "family": "stone",
+  "description": "Wet clay worked by hand: one continuous kneaded mass in soft folds, lumps rising out of it, the drags of fingers and a tool with the clay pushed up beside them, glossy with water drawn to the surface, brown-grey mottled with rust-orange.",
+  "technique": "Smeared lumps, clods, shrinkage cracks",
+  "specimen": "slab",
+  "surface": {
+    "color": "#6e5e4c",
+    "roughness": 0.45
+  },
+  "structure": {
+    "type": "terrain",
+    "kind": "clods",
+    "scale": 3,
+    "cracks": 0.8,
+    "cut": 0.7,
+    "mottle": 0.25,
+    "colors": [
+      "#9a5a2c",
+      "#5e666a"
+    ],
+    "damp": 0.25
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.7
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

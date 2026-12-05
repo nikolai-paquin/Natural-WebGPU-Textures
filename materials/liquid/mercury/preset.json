@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "id": "mercury",
+  "name": "Mercury",
+  "family": "liquid",
+  "description": "Liquid metal in a dark dish, a mirror of the room that bulges at its rim and ripples long and fast when stirred.",
+  "technique": "Height-field pool",
+  "specimen": "pool",
+  "surface": {
+    "color": "#d6d8dc",
+    "roughness": 0.02,
+    "metalness": 1
+  },
+  "structure": {
+    "type": "mercury",
+    "scale": 2,
+    "skin": 0.15
+  },
+  "behaviour": {
+    "type": "viscous",
+    "viscosity": 0.04,
+    "waveSpeed": 0.85,
+    "surfaceTension": 0.9
+  },
+  "response": {
+    "type": "stir"
+  }
+}

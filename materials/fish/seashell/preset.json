@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "seashell",
+  "name": "Seashell",
+  "family": "fish",
+  "description": "A cockle shell: ribs radiating from the hinge, growth lines and checks round it, brown bands laid down along them, the pearly nacre showing where the ribs are worn.",
+  "technique": "Ribs, growth bands and nacre",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#e9dcc5",
+    "roughness": 0.5
+  },
+  "structure": {
+    "type": "nature",
+    "kind": "seashell",
+    "scale": 4,
+    "bands": 0.7,
+    "ribs": 0.6,
+    "iridescence": 0.6,
+    "colors": [
+      "#8a4e2c",
+      "#e6dcff"
+    ]
+  },
+  "depth": {
+    "amount": 0.7,
+    "macro": 0.8,
+    "micro": 1
+  },
+  "wear": {
+    "edgeWear": 0.3
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

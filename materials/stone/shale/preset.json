@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "shale",
+  "name": "Shale",
+  "family": "stone",
+  "description": "Grey shale split along its bedding: thin laminae in bands of grey, buff and dark, stepped and flaking at the edges, soft, dull and crumbly.",
+  "technique": "Laminated mudstone",
+  "specimen": "slab",
+  "surface": {
+    "color": "#5f5d58",
+    "roughness": 0.9
+  },
+  "structure": {
+    "type": "stone",
+    "scale": 1.8,
+    "layers": 1,
+    "cleft": 0.6,
+    "warp": 0.2,
+    "bands": 0.6,
+    "bandColor": "#7a7264",
+    "cracks": 0,
+    "crackSize": 4
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 0.8,
+    "micro": 0.8
+  },
+  "wear": {
+    "chips": 0.4,
+    "edgeWear": 0.3,
+    "dust": 0.2,
+    "dustColor": "#8a857a"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "sourdough-crumb",
+  "name": "Sourdough Crumb",
+  "family": "food",
+  "description": "The cut face of a sourdough loaf: an open crumb of holes of every size drawn out the way it rose, their thin walls glossy where the starch gelatinised.",
+  "technique": "Open crumb, cut",
+  "specimen": "slab",
+  "surface": {
+    "color": "#efe4cc",
+    "roughness": 0.8
+  },
+  "structure": {
+    "type": "bakery",
+    "kind": "crumb",
+    "scale": 2.6,
+    "direction": 0.25,
+    "holes": 0.65,
+    "gloss": 0.6,
+    "stretch": 0.4
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

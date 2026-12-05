@@ -1,0 +1,5 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": { "types": ["vite/client"], "paths": { "@natural-textures/core": ["../../packages/core/src/index.ts"], "@natural-textures/core/*": ["../../packages/core/src/*/index.ts"], "@natural-textures/fluid": ["../../packages/fluid/src/index.ts"] } },
+  "include": ["src"]
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>natural-texture flat demo</title>
+<!-- The flat shape as a background, the way docs/DESIGNERS.md says to place it: the element first inside a section
+     with position:relative and isolation:isolate, filling it behind its content. The gate checks that it covers the
+     whole box (the page is magenta, which no material is, so any of it showing is a gap). ?m=<family>/<id> (default stone/granite), ?w= and ?h= (px, default 960 × 360), ?live (not still),
+     ?light= (pointer, scroll, "pointer scroll", fixed), ?reveal, ?pad (a tall page below, to scroll; the gate scrolls it with light=scroll and checks the picture changes). -->
+<style>
+  body{margin:0;background:#f0f}
+  section{position:relative;isolation:isolate;display:grid;place-items:center;font:600 40px/1.2 system-ui,sans-serif;color:#fff}
+</style>
+<section id="s">
+  <natural-texture id="t" shape="flat" lighting="studio" style="position:absolute;inset:0;z-index:-1"></natural-texture>
+  <h1 id="h">A heading</h1>
+</section>
+<script type="module">
+  import '/packages/element/src/index.ts';
+  const q = new URLSearchParams(location.search), s = document.getElementById('s'), t = document.getElementById('t');
+  s.style.width = `${q.get('w') ?? 960}px`; s.style.height = `${q.get('h') ?? 360}px`;
+  if (!q.has('live')) t.setAttribute('still', '');
+  if (q.has('notext')) document.getElementById('h').remove();
+  if (q.get('lighting')) t.setAttribute('lighting', q.get('lighting'));
+  if (q.get('light')) t.setAttribute('light', q.get('light'));
+  if (q.has('reveal')) t.setAttribute('reveal', '');
+  if (q.has('pad')) document.body.style.paddingBottom = '2400px';
+  t.addEventListener('ready', () => { window.__ready = true; });
+  t.addEventListener('error', (e) => { window.__error = e.detail.message; });
+  t.setAttribute('src', `/materials/${q.get('m') ?? 'stone/granite'}/preset.json`);
+</script>

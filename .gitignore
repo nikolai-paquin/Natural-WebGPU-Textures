@@ -1,0 +1,14 @@
+node_modules
+dist
+.DS_Store
+*.log
+loop/shots/*.png
+!loop/shots/.gitkeep
+# source pictures for baking stay on your machine, as in the portfolio
+**/pack/
+.env
+# the usage status line's last reading
+loop/usage.json
+
+# reference scans are fetched, not committed (see references/manifest.json)
+references/*/

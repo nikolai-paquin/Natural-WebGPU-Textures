@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "alligator-back",
+  "name": "Alligator Back",
+  "family": "animal",
+  "description": "An alligator's back, not tanned: rough transverse rows of bony scutes, each pitted and keeled along the body, the keels worn grey, deep folds between the rows with dried mud in them and algae in patches.",
+  "technique": "Keeled osteoderms",
+  "specimen": "slab",
+  "surface": {
+    "color": "#2a2c22",
+    "roughness": 0.82
+  },
+  "structure": {
+    "type": "reptile",
+    "kind": "gator",
+    "scale": 3.2,
+    "variation": 0.6,
+    "keels": 0.75,
+    "mud": 0.4,
+    "algae": 0.3,
+    "wear": 0.45
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 1
+  },
+  "wear": {
+    "dust": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

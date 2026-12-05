@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "id": "chiffon",
+  "name": "Chiffon",
+  "family": "fabric",
+  "description": "Dusty rose silk chiffon: a sheer plain weave of fine hard-twisted yarns, crinkled a little, that lets the light through and glows where a fold is lit from behind.",
+  "technique": "Woven threads",
+  "specimen": "drape",
+  "surface": {
+    "color": "#d9a3a8",
+    "roughness": 0.55
+  },
+  "structure": {
+    "type": "loom",
+    "pattern": "plain",
+    "threadsPerUnit": 240,
+    "warpColor": "#dca7ac",
+    "weftColor": "#d39aa0",
+    "relief": 0.4,
+    "twist": 0.85,
+    "variation": 0.08,
+    "lustre": 0.25,
+    "openness": 0.3,
+    "translucency": 0.65,
+    "crinkle": 0.55,
+    "sag": 1
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

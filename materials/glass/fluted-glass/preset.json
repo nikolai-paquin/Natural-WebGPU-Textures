@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "fluted-glass",
+  "name": "Fluted Glass",
+  "family": "glass",
+  "description": "A pane of reeded glass: half-round flutes running up it, each a little lens that squeezes and repeats the room behind and carries its own highlight.",
+  "technique": "Reeded refraction",
+  "specimen": "slab",
+  "surface": {
+    "color": "#ffffff",
+    "roughness": 0.02,
+    "transmission": 1,
+    "ior": 1.52,
+    "thickness": 1,
+    "attenuationColor": "#e2f0ea",
+    "attenuationDistance": 5,
+    "dispersion": 0.3
+  },
+  "structure": {
+    "type": "glass",
+    "scale": 2,
+    "flutes": 1,
+    "fluteSize": 14,
+    "bubbles": 0.04
+  },
+  "depth": {
+    "amount": 0.9,
+    "macro": 1,
+    "micro": 0.2
+  },
+  "wear": {
+    "scratches": 0.1,
+    "dust": 0.15
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

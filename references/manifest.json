@@ -1,0 +1,23 @@
+{
+  "note": "Scanned materials used only as references to judge and tune the procedural materials against. All are CC0 from Poly Haven (https://polyhaven.com/license). The files are fetched by scripts/references.mjs into references/<id>/ and are not committed.",
+  "source": "Poly Haven",
+  "licence": "CC0",
+  "resolution": "1k",
+  "maps": ["Diffuse", "nor_gl", "Rough", "Displacement"],
+  "assets": [
+    { "id": "rough_linen", "for": ["linen", "washed-linen", "raw-canvas"] },
+    { "id": "knitted_fleece", "for": ["wool-knit", "rib-knit"] },
+    { "id": "wool_boucle", "for": ["wool"] },
+    { "id": "denim_fabric", "for": ["denim"] },
+    { "id": "velour_velvet", "for": ["velvet"] },
+    { "id": "cotton_jersey", "for": ["cotton-gauze"] },
+    { "id": "marble_01", "for": ["carrara-marble", "rough-hewn-marble"] },
+    { "id": "granite_tile", "for": ["granite", "bush-hammered-granite"] },
+    { "id": "slate_floor", "for": ["slate"] },
+    { "id": "grey_plaster", "for": ["cast-plaster", "limestone", "carved-limestone"] },
+    { "id": "clay_plaster", "for": ["modelled-clay"] },
+    { "id": "rusty_metal", "for": ["rusted-iron"] },
+    { "id": "oak_veneer_01", "for": ["oak", "walnut"] },
+    { "id": "bark_willow", "for": ["weathered-oak"] }
+  ]
+}

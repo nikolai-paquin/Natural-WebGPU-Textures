@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "lake-ice",
+  "name": "Lake Ice",
+  "family": "weather",
+  "description": "Black ice on a frozen lake: clear and dark with the deep water beneath, stacked bubbles caught at differing depths, a net of long cracks going white down into the sheet, snow dust in drifts and in the cracks, skate scratches.",
+  "technique": "Black ice, bubbles and cracks",
+  "specimen": "slab",
+  "surface": {
+    "color": "#1c2a33",
+    "roughness": 0.1
+  },
+  "structure": {
+    "type": "frozen",
+    "kind": "lake",
+    "scale": 1.5,
+    "variation": 0.5,
+    "bubbles": 0.6,
+    "cracks": 0.5,
+    "snow": 0.12,
+    "scratches": 0.3,
+    "sparkle": 0.35,
+    "translucency": 0.3
+  },
+  "depth": {
+    "amount": 0.6,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

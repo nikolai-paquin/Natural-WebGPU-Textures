@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "driftwood",
+  "name": "Driftwood",
+  "family": "wood",
+  "description": "Sea-worn driftwood: silver-grey, sand-blasted round, the soft grain eroded into deep channels, bored with worm holes and galleries.",
+  "technique": "Eroded grain",
+  "specimen": "slab",
+  "surface": {
+    "color": "#b4aea2",
+    "roughness": 0.9
+  },
+  "structure": {
+    "type": "lumber",
+    "kind": "drift",
+    "scale": 5,
+    "rings": 13,
+    "variation": 0.6,
+    "pores": 0.2,
+    "erosion": 0.85,
+    "holes": 0.45,
+    "bleach": 0.5
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 1
+  },
+  "wear": {
+    "dust": 0.1,
+    "stains": 0.1,
+    "checks": 0.4
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

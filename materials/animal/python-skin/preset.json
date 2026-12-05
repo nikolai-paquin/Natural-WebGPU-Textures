@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "id": "python-skin",
+  "name": "Python Skin",
+  "family": "animal",
+  "description": "A python's back: small smooth scales overlapping along the body, flat and glossy with a faint rainbow sheen, tan with large dark blotches edged black whole scales at a time, a few scars.",
+  "technique": "Smooth imbricate scales, blotched",
+  "specimen": "knot",
+  "surface": {
+    "color": "#a8885a",
+    "roughness": 0.3
+  },
+  "structure": {
+    "type": "scales",
+    "scale": 2.2,
+    "shape": "cycloid",
+    "irregularity": 0.5,
+    "flow": 0.15,
+    "dome": 0.35,
+    "keel": 0,
+    "ridges": 0,
+    "rings": 0,
+    "crenulation": 0,
+    "margin": 0.2,
+    "edge": 0.5,
+    "film": 0.35,
+    "silver": 0,
+    "backColor": "#7a6040",
+    "patches": 0.75,
+    "patchColor": "#2a1c10",
+    "patchScale": 1.6,
+    "bands": 0,
+    "belly": 0.6,
+    "stretch": 0.7,
+    "scars": 0.35,
+    "tilt": 0.4
+  },
+  "depth": {
+    "amount": 0.4
+  },
+  "wear": {
+    "finishVariation": 0.3
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

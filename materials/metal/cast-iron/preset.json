@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "cast-iron",
+  "name": "Cast Iron",
+  "family": "metal",
+  "description": "Sand-cast iron plate: a dark grainy skin from the mould, casting pits, rust blooming in the hollows and the edges rubbed to a dull grey shine.",
+  "technique": "Sand-cast skin",
+  "specimen": "slab",
+  "surface": {
+    "color": "#434345",
+    "roughness": 0.55,
+    "metalness": 1
+  },
+  "structure": {
+    "type": "metal",
+    "grain": 0.9,
+    "grainSize": 160,
+    "patina": 0.35,
+    "patinaColor": "#6b3a1f",
+    "tarnish": 0.5
+  },
+  "depth": {
+    "amount": 0.6,
+    "macro": 0.7,
+    "micro": 0.9
+  },
+  "wear": {
+    "pitting": 0.45,
+    "pitSize": 50,
+    "edgeWear": 0.5
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "id": "olive-wood",
+  "name": "Olive Wood",
+  "family": "wood",
+  "description": "Olive wood, oiled: creamy tan with fine, dense, wild grain, dark smoky streaks of uneven width wandering through it, small knots and pin eyes.",
+  "technique": "Swirled figure",
+  "specimen": "slab",
+  "surface": {
+    "color": "#d2b486",
+    "roughness": 0.4,
+    "clearcoat": 0.4,
+    "clearcoatRoughness": 0.18
+  },
+  "structure": {
+    "type": "lumber",
+    "kind": "plank",
+    "scale": 4,
+    "rings": 30,
+    "variation": 0.8,
+    "colors": [
+      "#9a7446",
+      "#4a2c16",
+      "#1c120a"
+    ],
+    "pores": 0.22,
+    "rays": 0.05,
+    "swirl": 0.7,
+    "knots": 0.35
+  },
+  "depth": {
+    "amount": 0.3,
+    "macro": 0.25,
+    "micro": 0.7
+  },
+  "wear": {
+    "finishVariation": 0.35,
+    "scratches": 0.05,
+    "edgeWear": 0.1,
+    "dust": 0.04
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

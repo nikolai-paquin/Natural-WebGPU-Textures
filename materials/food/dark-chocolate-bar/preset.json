@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "dark-chocolate-bar",
+  "name": "Dark Chocolate Bar",
+  "family": "food",
+  "description": "A dark chocolate bar: moulded segments with sharp chamfers and a glossy face, a faint grey fat bloom in places, one end snapped to a matte broken face.",
+  "technique": "Tempered and moulded",
+  "specimen": "slab",
+  "surface": {
+    "color": "#3a2016",
+    "roughness": 0.2
+  },
+  "structure": {
+    "type": "confection",
+    "kind": "chocolate",
+    "scale": 2.6,
+    "segments": 0.85,
+    "bloom": 0.25,
+    "snap": 0.6
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

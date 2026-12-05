@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "saddle-leather",
+  "name": "Saddle Leather",
+  "family": "leather",
+  "description": "Old saddle leather: thick vegetable-tanned hide darkened with oil and years of use, smooth and burnished where it was rubbed, creased across where it bent, mottled, scratched and dark at the worn edges.",
+  "technique": "Oiled and burnished",
+  "specimen": "card",
+  "surface": {
+    "color": "#7a4422",
+    "roughness": 0.45,
+    "sheen": 0.2,
+    "sheenColor": "#a06838",
+    "sheenRoughness": 0.45
+  },
+  "structure": {
+    "type": "leather",
+    "grain": 0.45,
+    "grainSize": 60,
+    "creases": 0.75,
+    "pores": 0.35,
+    "polish": 0.75,
+    "mottle": 0.6,
+    "mottleColor": "#3a1c0a"
+  },
+  "depth": {
+    "amount": 0.75,
+    "macro": 0.7,
+    "micro": 0.8
+  },
+  "wear": {
+    "edgeWear": 0.6,
+    "scratches": 0.35,
+    "finishVariation": 0.5,
+    "stains": 0.3
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

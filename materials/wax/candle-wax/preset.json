@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "id": "candle-wax",
+  "name": "Candle Wax",
+  "family": "wax",
+  "description": "Ivory paraffin, smooth and a little translucent: light glows through its edges.",
+  "technique": "Light through wax",
+  "specimen": "knot",
+  "surface": {
+    "color": "#efe6d2",
+    "roughness": 0.35,
+    "clearcoat": 0.2,
+    "clearcoatRoughness": 0.4
+  },
+  "structure": {
+    "type": "wax",
+    "glow": 0.6,
+    "glowColor": "#ffcf8a",
+    "wrap": 0.85,
+    "bloom": 0.35,
+    "clarity": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "heat"
+  }
+}

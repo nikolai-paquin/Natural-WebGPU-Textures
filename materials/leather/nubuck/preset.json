@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "nubuck",
+  "name": "Nubuck",
+  "family": "leather",
+  "description": "Sand nubuck: the grain side buffed to a fine velvety nap, the pebble still showing faintly through it, matte.",
+  "technique": "Buffed grain",
+  "specimen": "card",
+  "surface": {
+    "color": "#b89a76",
+    "roughness": 0.95,
+    "sheen": 0.6,
+    "sheenColor": "#d6bf9f",
+    "sheenRoughness": 0.55
+  },
+  "structure": {
+    "type": "leather",
+    "grain": 0.45,
+    "grainSize": 50,
+    "creases": 0.3,
+    "pores": 0.3,
+    "polish": 0,
+    "nap": 0.45,
+    "napAngle": 60
+  },
+  "depth": {
+    "amount": 0.4,
+    "macro": 0.5,
+    "micro": 0.7
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

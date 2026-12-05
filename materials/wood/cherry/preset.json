@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "cherry",
+  "name": "Cherry",
+  "family": "wood",
+  "description": "American cherry, oiled: a fine, close grain in warm red-brown, a soft ripple of figure and small dark pores, glowing under the oil.",
+  "technique": "Solid growth rings",
+  "specimen": "slab",
+  "surface": {
+    "color": "#9a4e2e",
+    "roughness": 0.5
+  },
+  "structure": {
+    "type": "wood",
+    "ringsPerUnit": 22,
+    "earlyColor": "#a95c38",
+    "lateColor": "#7a3a20",
+    "warp": 0.5,
+    "figure": 0.35,
+    "pores": 0.15,
+    "rays": 0.1,
+    "anisotropy": 0.5,
+    "finish": "oiled"
+  },
+  "depth": {
+    "amount": 0.35,
+    "micro": 0.6
+  },
+  "wear": {
+    "finishVariation": 0.2,
+    "dents": 0.1,
+    "edgeWear": 0.15
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

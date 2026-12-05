@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "brocade",
+  "name": "Brocade",
+  "family": "fabric",
+  "description": "Crimson silk brocade: a warp-faced satin ground with a floral figure woven in a gold weft that floats on the face inside each motif, stepped at the threads as a jacquard loom lifts them.",
+  "technique": "Woven threads",
+  "specimen": "drape",
+  "surface": {
+    "color": "#6a1a22",
+    "roughness": 0.5
+  },
+  "structure": {
+    "type": "loom",
+    "pattern": "satin",
+    "over": 4,
+    "under": 1,
+    "threadsPerUnit": 220,
+    "warpColor": "#741621",
+    "weftColor": "#5a121b",
+    "figure": "floral",
+    "figureScale": 2.2,
+    "figureColor": "#caa24c",
+    "relief": 0.45,
+    "twist": 0.3,
+    "variation": 0.12,
+    "lustre": 0.55,
+    "crumple": 0.1,
+    "sag": 0.35
+  },
+  "wear": {
+    "threadPulls": 0.15
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

@@ -1,0 +1,85 @@
+<!doctype html>
+<!-- A material as a surface (fit="surface"): four ways on one plain page, each a <natural-texture> filling its own box
+     behind its content. Run `npm run build -w packages/element`, then `npm run examples` and open
+     http://localhost:5191/examples/surfaces.html. docs/DESIGNERS.md, "As a surface", says how each is put together. -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Natural Textures: surfaces</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f4f1ea; color: #1d1b18; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-weight: 600; margin: 0 0 8px; } h2 { font-weight: 600; margin: 48px 0 12px; font-size: 20px; }
+  p.lead { margin: 0 0 24px; color: #5d5a54; max-width: 60ch; }
+  code { font: 14px ui-monospace, Menlo, monospace; }
+
+  /* Every surface: the element is the first child, filling its box (position:absolute; inset:0), behind the box's
+     content (z-index:-1 inside isolation:isolate). The box sets the size; the element never does. */
+  .surface { position: relative; isolation: isolate; overflow: hidden; }
+  .surface > natural-texture { position: absolute; inset: 0; z-index: -1; }
+
+  /* 1. A section background */
+  .hero { min-height: 340px; border-radius: 14px; display: grid; place-content: center; padding: 32px 16px; text-align: center; }
+  .hero h2 { margin: 0; font-size: clamp(32px, 7vw, 60px); line-height: 1.05; color: #fff; text-shadow: 0 2px 18px rgba(0, 0, 0, .65); }
+  .hero p { margin: 8px 0 0; color: #f1ebe0; text-shadow: 0 1px 10px rgba(0, 0, 0, .8); }
+
+  /* 2. A card's face */
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+  .card { border-radius: 16px; aspect-ratio: 1.6; padding: 18px 20px; display: flex; flex-direction: column; justify-content: flex-end; box-shadow: 0 10px 30px rgba(0, 0, 0, .25); color: #fff; }
+  .card strong { font-size: 20px; text-shadow: 0 1px 8px rgba(0, 0, 0, .8); } .card span { text-shadow: 0 1px 8px rgba(0, 0, 0, .8); }
+
+  /* 3. A button: a real <button>; the element inside it draws nothing a click could land on (a surface takes no presses) */
+  .buttons { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+  .btn { appearance: none; border: 0; border-radius: 999px; padding: 14px 28px; font: 600 17px system-ui, sans-serif; color: #fff; text-shadow: 0 1px 6px rgba(0, 0, 0, .85); cursor: pointer; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .3), 0 3px 10px rgba(0, 0, 0, .25); background: #6b5a45; }
+  .btn:focus-visible { outline: 3px solid #1f4fd1; outline-offset: 3px; }
+
+  /* 4. Text filled with a material: the element behind, and over it the words in black on the page's colour, blended
+     with mix-blend-mode: screen. Screen keeps the lighter of the two: white wins everywhere but in the black letters,
+     where the material shows. It must be pure white (a tinted colour lets the material's highlights through round the
+     letters), so on a tinted page the band is white. On a dark page: white letters on pure black with mix-blend-mode:
+     multiply, which keeps the darker.
+     The words stay real text: selectable, read by screen readers, in the page's own font. */
+  .fill { border-radius: 4px; }
+  .fill .knock { background: #fff; color: #000; mix-blend-mode: screen; font: 900 clamp(56px, 17vw, 168px)/0.95 system-ui, sans-serif; letter-spacing: -0.03em; text-align: center; padding: 8px 0; overflow-wrap: anywhere; }
+  .fill.dark { background: #000; }
+  .fill.dark .knock { background: #000; color: #fff; mix-blend-mode: multiply; }
+</style>
+
+<script type="module" src="../packages/element/dist/standalone/natural-texture.js"></script>
+
+<main>
+  <h1>A material as a surface</h1>
+  <p class="lead">Each box below holds a <code>&lt;natural-texture fit="surface"&gt;</code> behind its content: the material face on, filling the box at a fixed scale, with no stage, floor or shadow. Resize the window: a box shows more of the surface, never a stretched one. Move the pointer to move the light.</p>
+
+  <h2>A section background</h2>
+  <section class="surface hero">
+    <natural-texture id="hero" src="../materials/wood/charred-wood/preset.json" fit="surface" lighting="raking"></natural-texture>
+    <h2>Charred wood</h2>
+    <p>A section background at the default scale</p>
+  </section>
+
+  <h2>A card's face</h2>
+  <div class="cards">
+    <div class="surface card"><natural-texture id="card-marble" src="../materials/stone/carrara-marble/preset.json" fit="surface" scale="0.6"></natural-texture><strong>Carrara marble</strong><span>scale="0.6"</span></div>
+    <div class="surface card"><natural-texture id="card-leather" src="../materials/leather/saddle-leather/preset.json" fit="surface"></natural-texture><strong>Saddle leather</strong><span>default scale</span></div>
+    <div class="surface card"><natural-texture id="card-linen" src="../materials/fabric/linen/preset.json" fit="surface" scale="2"></natural-texture><strong>Linen, laid flat</strong><span>scale="2"</span></div>
+  </div>
+
+  <h2>A button</h2>
+  <div class="buttons">
+    <button class="surface btn" type="button"><natural-texture id="btn-copper" src="../materials/metal/hammered-copper/preset.json" fit="surface" scale="0.5"></natural-texture>Hammered copper</button>
+    <button class="surface btn" type="button"><natural-texture id="btn-steel" src="../materials/metal/brushed-steel/preset.json" fit="surface" scale="0.5"></natural-texture>Brushed steel</button>
+  </div>
+
+  <h2>Text filled with a material</h2>
+  <div class="surface fill"><natural-texture id="fill-gold" src="../materials/metal/hammered-copper/preset.json" fit="surface" scale="0.7" lighting="daylight"></natural-texture><div class="knock">COPPER</div></div>
+  <div class="surface fill dark" style="margin-top:16px"><natural-texture id="fill-granite" src="../materials/stone/granite/preset.json" fit="surface"></natural-texture><div class="knock">GRANITE</div></div>
+</main>
+<script>
+  // (for checking the page: which elements drew, and any that failed)
+  window.__drawn = []; window.__failed = [];
+  for (const t of document.querySelectorAll('natural-texture')) {
+    t.addEventListener('ready', () => window.__drawn.push(t.id));
+    t.addEventListener('error', (e) => window.__failed.push(t.id + ': ' + e.detail.message));
+  }
+</script>

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "armadillo-shell",
+  "name": "Armadillo Shell",
+  "family": "animal",
+  "description": "A nine-banded armadillo's middle: transverse bands of small leathery scutes, longer than wide and of uneven width, each band overlapping the next, pink-grey skin and a few pale bristles in the folds between.",
+  "technique": "Banded osteoderms",
+  "specimen": "slab",
+  "surface": {
+    "color": "#9a8a78",
+    "roughness": 0.7
+  },
+  "structure": {
+    "type": "reptile",
+    "kind": "armadillo",
+    "scale": 4,
+    "variation": 0.5,
+    "hairs": 0.45,
+    "folds": 0.6,
+    "dirt": 0.3,
+    "disorder": 0.8
+  },
+  "depth": {
+    "amount": 0.9,
+    "macro": 1,
+    "micro": 1
+  },
+  "wear": {
+    "dust": 0.15
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

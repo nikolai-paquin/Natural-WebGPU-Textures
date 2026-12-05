@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "id": "tarnished-silver",
+  "name": "Tarnished Silver",
+  "family": "metal",
+  "description": "An old repousse silver panel: polished bright where hands reach, tarnished in the hollows through straw and brown to blue and near-black, the colours of a sulphide film.",
+  "technique": "Tarnish film in recesses",
+  "specimen": "relief",
+  "surface": {
+    "color": "#e9e7e3",
+    "roughness": 0.14,
+    "metalness": 1
+  },
+  "structure": {
+    "type": "metal",
+    "film": 1,
+    "filmThickness": 15,
+    "filmVariation": 20,
+    "filmRecess": 1,
+    "tarnish": 0.35
+  },
+  "relief": {
+    "motif": "drapery",
+    "seed": 2,
+    "depth": 0.5,
+    "edge": "soft",
+    "ground": "flat",
+    "border": "raised",
+    "tools": "ground"
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 0.6,
+    "micro": 0.5
+  },
+  "wear": {
+    "edgeWear": 0.7,
+    "scratches": 0.25,
+    "scratchSpread": 0.9,
+    "finishVariation": 0.3
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

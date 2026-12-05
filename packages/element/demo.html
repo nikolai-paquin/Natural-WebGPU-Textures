@@ -1,0 +1,17 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>natural-texture demo</title>
+<!-- One material on the element, still. ?m=<family>/<id> (default stone/granite), ?shape=, ?lighting=, ?live (not still),
+     ?size= (px, default 480). The gate loads it plain (granite) and with ?shape=card and ?shape=fish. -->
+<style>body{margin:0;background:#111}</style>
+<natural-texture id="t" lighting="studio"></natural-texture>
+<script type="module">
+  import '/packages/element/src/index.ts';
+  const q = new URLSearchParams(location.search), t = document.getElementById('t');
+  t.style.width = `${q.get('size') ?? 480}px`;
+  if (!q.has('live')) t.setAttribute('still', '');
+  for (const a of ['shape', 'lighting', 'light', 'turn', 'reveal']) if (q.has(a)) t.setAttribute(a, q.get(a));
+  t.addEventListener('ready', () => { window.__ready = true; });
+  t.addEventListener('error', (e) => { window.__error = e.detail.message; });
+  t.setAttribute('src', `/materials/${q.get('m') ?? 'stone/granite'}/preset.json`);
+</script>

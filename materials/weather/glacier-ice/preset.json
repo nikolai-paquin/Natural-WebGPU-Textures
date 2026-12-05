@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "glacier-ice",
+  "name": "Glacier Ice",
+  "family": "weather",
+  "description": "The face of a glacier: deep blue ice full of trapped air bubbles and fracture planes that shift as you move, melted into cups with sharp white rims, dark dust in a few holes.",
+  "technique": "Blue ice, bubbles and melt cups",
+  "specimen": "slab",
+  "surface": {
+    "color": "#2a78a8",
+    "roughness": 0.15
+  },
+  "structure": {
+    "type": "frozen",
+    "kind": "glacier",
+    "scale": 1.5,
+    "bubbles": 0.7,
+    "fractures": 0.45,
+    "cups": 0.65,
+    "colors": [
+      "#dceaf2",
+      "#2a2620"
+    ],
+    "sparkle": 0.35,
+    "translucency": 0.6
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.5
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

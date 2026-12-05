@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "wicker-basket",
+  "name": "Willow Basket",
+  "family": "plant",
+  "description": "Willow basketry in randing: round rods woven in front of one stake and behind the next, buff, brown and green-grey rods, tapering, with buds.",
+  "technique": "Randed willow rods",
+  "specimen": "slab",
+  "surface": {
+    "color": "#c8a46a",
+    "roughness": 0.55
+  },
+  "structure": {
+    "type": "cordage",
+    "kind": "wicker",
+    "scale": 6,
+    "variation": 0.5,
+    "fibres": 0.5
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.7
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

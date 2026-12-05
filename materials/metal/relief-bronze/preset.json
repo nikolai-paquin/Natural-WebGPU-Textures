@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "id": "relief-bronze",
+  "name": "Relief Bronze",
+  "family": "metal",
+  "description": "Leaves, stems and berries cast in bronze under a dark brown-black patina: matte and dark in the hollows, the raised edges and high points rubbed back to warm bright metal, veins incised, finely scratched.",
+  "technique": "Cast panel, rubbed patina",
+  "specimen": "relief",
+  "surface": {
+    "color": "#c49a5a",
+    "roughness": 0.42,
+    "metalness": 1
+  },
+  "structure": {
+    "type": "metal",
+    "tarnish": 0.95,
+    "patina": 0.4,
+    "patinaColor": "#2a231d"
+  },
+  "relief": {
+    "motif": "botanical",
+    "seed": 1,
+    "depth": 0.45,
+    "edge": "bevel",
+    "ground": "smeared",
+    "border": "none",
+    "tools": "ground"
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 0.25,
+    "micro": 0.5
+  },
+  "wear": {
+    "edgeWear": 0.9,
+    "scratches": 0.45,
+    "scratchAngle": 25,
+    "scratchSpread": 0.8,
+    "pitting": 0.2,
+    "pitSize": 110,
+    "dust": 0.1,
+    "finishVariation": 0.4
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "lotus-leaf",
+  "name": "Lotus leaf",
+  "family": "leaf",
+  "description": "A lotus leaf: round, matt and bluish green under its water-repellent wax, veins radiating from the middle, water standing on it in clear round beads.",
+  "technique": "Radial veins, water beads",
+  "specimen": "card",
+  "surface": {
+    "color": "#4a7a4a",
+    "roughness": 0.85
+  },
+  "structure": {
+    "type": "foliage",
+    "kind": "radial",
+    "scale": 18,
+    "beads": 0.8,
+    "rim": 0.3,
+    "colors": [
+      "#9ab878",
+      "#5a7a3a"
+    ]
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,467 @@
+GPU: ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version) · zoom 1 · high tier · 1440×900 @2×
+  67 fps  flannel  (under 240)  (unsteady: counts disagree)
+  69 fps  cotton-gauze  (under 240)
+  95 fps  washed-linen  (under 240)
+ 100 fps  burlap  (under 240)
+ 114 fps  wool  (under 240)  (unsteady: counts disagree)
+ 116 fps  red-brick-wall  (under 240)
+ 116 fps  forest-floor  (under 240)
+ 120 fps  raw-canvas  (under 240)  (unsteady: counts disagree)
+ 124 fps  pangolin-scales  (under 240)
+ 126 fps  cork  (under 240)  (unsteady: counts disagree)
+ 134 fps  boucle  (under 240)
+ 136 fps  relief-bronze  (under 240)
+ 137 fps  cable-knit  (under 240)
+ 141 fps  sourdough-crumb  (under 240)  (unsteady: counts disagree)
+ 142 fps  sesame  (under 240)
+ 144 fps  wool-knit  (under 240)  (unsteady: counts disagree)
+ 145 fps  mosaic  (under 240)
+ 145 fps  linen  (under 240)
+ 147 fps  dragon-hide  (under 240)
+ 153 fps  lizard-skin  (under 240)  (unsteady: counts disagree)
+ 153 fps  herringbone  (under 240)
+ 154 fps  tweed  (under 240)
+ 154 fps  sea-salt  (under 240)
+ 155 fps  sugar-crystals  (under 240)
+ 155 fps  modelled-clay  (under 240)
+ 159 fps  antique-brass  (under 240)
+ 161 fps  peppercorns  (under 240)
+ 161 fps  tea-leaves  (under 240)
+ 161 fps  cork-board  (under 240)
+ 163 fps  carved-limestone  (under 240)
+ 165 fps  fleece  (under 240)
+ 166 fps  houndstooth  (under 240)
+ 169 fps  cast-plaster  (under 240)
+ 173 fps  gneiss  (under 240)
+ 177 fps  owl-feather  (under 240)
+ 178 fps  rice  (under 240)
+ 178 fps  oil-paint-impasto  (under 240)
+ 180 fps  tartan  (under 240)  (unsteady: counts disagree)
+ 181 fps  raku  (under 240)
+ 181 fps  toffee  (under 240)
+ 194 fps  brocade  (under 240)  (unsteady: counts disagree)
+ 194 fps  gravel  (under 240)
+ 195 fps  whiteboard  (under 240)
+ 197 fps  turquoise  (under 240)
+ 202 fps  rib-knit  (under 240)
+ 203 fps  terrazzo  (under 240)
+ 206 fps  flagstone  (under 240)
+ 206 fps  mossy-stone  (under 240)
+ 207 fps  marzipan  (under 240)
+ 208 fps  wrought-iron  (under 240)
+ 211 fps  whale-skin  (under 240)
+ 211 fps  bark  (under 240)
+ 212 fps  wasp-nest  (under 240)
+ 214 fps  denim  (under 240)  (unsteady: counts disagree)
+ 218 fps  agate  (under 240)
+ 218 fps  corten-steel  (under 240)
+ 218 fps  lacquer  (under 240)
+ 220 fps  turtle-shell  (under 240)
+ 220 fps  lapis-lazuli  (under 240)
+ 220 fps  peeling-paint  (under 240)
+ 220 fps  bracket-fungus  (under 240)
+ 221 fps  quartzite  (under 240)
+ 225 fps  limestone  (under 240)
+ 226 fps  toad-skin  (under 240)
+ 226 fps  slate  (under 240)
+ 227 fps  matcha  (under 240)
+ 227 fps  rusted-iron  (under 240)
+ 228 fps  concrete  (under 240)
+ 229 fps  corrugated-iron  (under 240)
+ 230 fps  granite  (under 240)
+ 231 fps  tuff  (under 240)
+ 231 fps  epoxy-floor  (under 240)
+ 233 fps  stucco  (under 240)
+ 234 fps  cobblestone  (under 240)
+ 235 fps  bat-wing  (under 240)
+ 235 fps  limewash  (under 240)
+ 237 fps  lichen  (under 240)
+ 237 fps  burl  (under 240)
+ 238 fps  tree-roots  (under 240)
+ 238 fps  asphalt  (under 240)
+ 239 fps  python-skin  (under 240)
+ 239 fps  sandstone  (under 240)
+ 240 fps  ground-coffee
+ 240 fps  shale
+ 241 fps  bone
+ 241 fps  zellige
+ 241 fps  abalone
+ 242 fps  labradorite
+ 242 fps  tarnished-silver
+ 242 fps  lake-ice
+ 242 fps  charred-wood
+ 242 fps  flaking-gilt
+ 243 fps  barnacles
+ 243 fps  birch-bark
+ 243 fps  soapstone
+ 243 fps  travertine
+ 243 fps  weathered-oak
+ 244 fps  schist
+ 244 fps  hail
+ 245 fps  brick
+ 245 fps  parmesan
+ 245 fps  aged-bronze
+ 245 fps  flint
+ 245 fps  polished-concrete
+ 246 fps  leopard-fur
+ 246 fps  chenille
+ 246 fps  bread-crust
+ 246 fps  conglomerate
+ 247 fps  caramel
+ 248 fps  horse-coat  (unsteady: counts disagree)
+ 248 fps  adobe
+ 248 fps  soil
+ 249 fps  thatch
+ 249 fps  flowstone
+ 249 fps  petrified-wood
+ 249 fps  glacier-ice
+ 250 fps  board-marked-concrete
+ 250 fps  chipboard
+ 251 fps  zinc
+ 251 fps  basalt
+ 251 fps  spalted-wood
+ 252 fps  coffee-beans
+ 252 fps  terrazzo-tile
+ 252 fps  fresh-snow
+ 253 fps  condensation
+ 253 fps  olive-wood
+ 254 fps  cheese-rind
+ 254 fps  vanilla-pod
+ 254 fps  jasper
+ 254 fps  beach-shingle
+ 254 fps  pine
+ 255 fps  sea-foam
+ 255 fps  hay
+ 255 fps  porphyry
+ 256 fps  river-rapids
+ 256 fps  gold-leaf
+ 256 fps  pyrite
+ 256 fps  straw
+ 256 fps  inscribed-marble
+ 257 fps  oyster-shell
+ 257 fps  linoleum
+ 258 fps  biscuit
+ 258 fps  rust-bloom
+ 259 fps  tundra
+ 260 fps  blue-cheese
+ 260 fps  grass
+ 261 fps  maple
+ 263 fps  sponge-foam
+ 264 fps  damask
+ 264 fps  nickel
+ 265 fps  polished-chrome
+ 265 fps  end-grain
+ 266 fps  tree-sap
+ 267 fps  astroturf
+ 267 fps  tide-pool
+ 269 fps  rhino-hide
+ 269 fps  oak
+ 270 fps  rough-hewn-marble
+ 271 fps  hoarfrost
+ 271 fps  rain-on-stone
+ 272 fps  elephant-skin
+ 272 fps  pasta
+ 273 fps  pine-needles
+ 274 fps  tarpaulin
+ 274 fps  barn-board
+ 275 fps  permafrost
+ 276 fps  ivory-substitute
+ 277 fps  birch
+ 277 fps  cherry
+ 277 fps  parquet
+ 279 fps  terracotta
+ 279 fps  meteorite
+ 279 fps  serpentine
+ 279 fps  teak
+ 280 fps  pheasant-feather
+ 283 fps  glazed-porcelain
+ 283 fps  tar
+ 284 fps  walnut
+ 285 fps  shibori
+ 285 fps  cast-iron
+ 285 fps  kelp
+ 285 fps  clay-soil
+ 286 fps  stained-glass
+ 286 fps  bush-hammered-granite
+ 287 fps  frog-skin
+ 288 fps  rough-diamond
+ 289 fps  pumice
+ 289 fps  mud
+ 292 fps  snake-skin
+ 293 fps  horn
+ 294 fps  garnet-schist
+ 295 fps  lead
+ 296 fps  cracked-earth
+ 299 fps  ceramic-tile
+ 299 fps  ash
+ 299 fps  roof-slate
+ 300 fps  acrylic
+ 300 fps  felt-board
+ 303 fps  octopus-skin  (unsteady: counts disagree)
+ 303 fps  mother-of-pearl
+ 304 fps  rose-quartz
+ 304 fps  bismuth
+ 304 fps  diamond-plate
+ 304 fps  river-pebbles
+ 304 fps  mahogany
+ 305 fps  fibreglass
+ 307 fps  damascus-steel
+ 307 fps  pine-bark
+ 308 fps  alligator-back
+ 308 fps  ikat
+ 309 fps  driftwood
+ 310 fps  enamel
+ 311 fps  sashiko
+ 311 fps  anodised-aluminium
+ 312 fps  polycarbonate
+ 312 fps  styrofoam
+ 314 fps  chalkboard
+ 315 fps  seal-skin
+ 315 fps  sandpaper
+ 316 fps  jacquard
+ 316 fps  rusting-steel
+ 317 fps  peat
+ 317 fps  rosewood
+ 318 fps  mackerel-skin
+ 318 fps  salmon-skin
+ 318 fps  cocoa-powder
+ 319 fps  ebony
+ 319 fps  zebrawood
+ 321 fps  verdigris-bronze
+ 322 fps  wood-shingles
+ 323 fps  moth-wing
+ 323 fps  wallpaper
+ 323 fps  puddle
+ 324 fps  porcupine-quill
+ 324 fps  tortoiseshell
+ 325 fps  ripstop
+ 325 fps  vinyl
+ 327 fps  carp-scales
+ 327 fps  river-bed
+ 329 fps  chameleon-skin
+ 329 fps  croissant
+ 329 fps  icicles
+ 331 fps  cedar
+ 332 fps  feathers
+ 334 fps  foam
+ 336 fps  alabaster
+ 337 fps  hammered-copper
+ 341 fps  crackle-glaze
+ 344 fps  ammonite-fossil
+ 345 fps  wet-sand
+ 346 fps  chalk
+ 349 fps  velvet
+ 351 fps  geode
+ 351 fps  cardboard
+ 353 fps  charcoal
+ 354 fps  tyre-tread
+ 354 fps  packed-snow
+ 359 fps  koi-scales
+ 359 fps  pomegranate
+ 360 fps  organza
+ 362 fps  shark-skin
+ 364 fps  mylar
+ 365 fps  jade
+ 366 fps  sponge
+ 368 fps  knurled-steel
+ 368 fps  moss
+ 370 fps  parrot-feather
+ 375 fps  fluorite
+ 375 fps  malachite
+ 376 fps  salt-flat
+ 381 fps  sea-surface
+ 384 fps  lava-rock
+ 385 fps  reef-scales
+ 386 fps  palm-trunk
+ 386 fps  velcro
+ 388 fps  carrara-marble
+ 392 fps  eggshell
+ 396 fps  gingham
+ 398 fps  lotus-pod
+ 399 fps  down-feathers
+ 399 fps  bamboo  (unsteady: counts disagree)
+ 400 fps  holographic-foil
+ 402 fps  seersucker
+ 403 fps  pinstripe
+ 404 fps  plywood-edge
+ 407 fps  crepe
+ 409 fps  citrus-flesh
+ 411 fps  jersey
+ 413 fps  silicone
+ 415 fps  peacock-feather
+ 415 fps  dark-chocolate-bar
+ 415 fps  emerald
+ 417 fps  snail-shell
+ 418 fps  chiffon
+ 419 fps  nautilus
+ 419 fps  icing
+ 419 fps  sand-dunes
+ 422 fps  pearl
+ 423 fps  armadillo-shell
+ 423 fps  starfish
+ 424 fps  corrugated-plastic
+ 425 fps  rubber
+ 427 fps  silver-scales
+ 427 fps  handmade-paper
+ 428 fps  sand
+ 431 fps  polished-gold
+ 432 fps  coral
+ 432 fps  kevlar
+ 436 fps  cocoon-silk
+ 437 fps  waffle
+ 439 fps  hedgehog-spines
+ 444 fps  satin
+ 445 fps  frosted-pane
+ 446 fps  circuit-board
+ 450 fps  bear-fur
+ 450 fps  nylon-webbing
+ 451 fps  giraffe-hide
+ 451 fps  zebra-hide
+ 452 fps  cinnamon-bark
+ 454 fps  brass
+ 455 fps  celadon
+ 458 fps  rabbit-fur
+ 458 fps  cotton-paper
+ 459 fps  tooled-leather
+ 460 fps  silk
+ 460 fps  butter
+ 462 fps  chainmail
+ 464 fps  fluted-glass
+ 466 fps  embroidery
+ 467 fps  frost-on-glass
+ 467 fps  snow
+ 469 fps  banana-peel
+ 470 fps  foil-stamped-card
+ 472 fps  crab-shell
+ 474 fps  parchment
+ 475 fps  perforated-steel
+ 475 fps  gold-foil-card
+ 475 fps  mushroom-cap
+ 477 fps  cowhide
+ 477 fps  brushed-aluminium
+ 480 fps  butterfly-wing
+ 481 fps  tiger-fur
+ 485 fps  wolf-fur
+ 488 fps  onyx
+ 490 fps  fishing-net
+ 491 fps  mokume-gane
+ 493 fps  moonstone
+ 493 fps  sapphire
+ 493 fps  engraved-silver
+ 494 fps  ruby
+ 495 fps  galvanised-steel
+ 499 fps  rose-gold
+ 500 fps  ostrich-leather
+ 500 fps  saddle-leather
+ 502 fps  washi
+ 504 fps  coal
+ 504 fps  bubble-wrap
+ 508 fps  jelly
+ 513 fps  titanium
+ 515 fps  twine
+ 516 fps  diamond
+ 516 fps  garnet
+ 518 fps  antler
+ 519 fps  wool-fleece
+ 519 fps  latex
+ 520 fps  terry
+ 520 fps  sandblasted-steel
+ 521 fps  monogram-leather
+ 521 fps  pewter
+ 526 fps  opal
+ 526 fps  frosted-glass
+ 528 fps  peach
+ 532 fps  avocado
+ 533 fps  mesh
+ 533 fps  kiwi
+ 535 fps  3d-print-layers
+ 547 fps  quilted
+ 548 fps  cracked-glass
+ 550 fps  full-grain-leather
+ 551 fps  ink-in-water
+ 552 fps  corduroy
+ 552 fps  tigers-eye
+ 555 fps  lace
+ 556 fps  shagreen
+ 557 fps  sand-dollar
+ 558 fps  blued-steel
+ 559 fps  dichroic-glass
+ 560 fps  brushed-gold
+ 561 fps  shearling
+ 563 fps  lily-pad
+ 563 fps  lotus-leaf
+ 563 fps  wire-mesh
+ 568 fps  crocodile-leather
+ 573 fps  brushed-steel
+ 576 fps  deer-hide
+ 577 fps  sequins
+ 581 fps  lemon
+ 582 fps  tulle
+ 583 fps  kraft-paper
+ 588 fps  grape
+ 589 fps  felt
+ 598 fps  fox-fur
+ 603 fps  soft-touch-plastic
+ 611 fps  neoprene
+ 612 fps  pinecone
+ 619 fps  plum
+ 622 fps  spider-web
+ 626 fps  wicker-basket
+ 639 fps  grass-mat
+ 640 fps  honeycomb
+ 656 fps  leaf-skeleton
+ 667 fps  studio-clay
+ 674 fps  vellum
+ 689 fps  sunflower
+ 699 fps  beetle-shell
+ 706 fps  seashell
+ 709 fps  obsidian
+ 723 fps  nubuck
+ 728 fps  jellyfish
+ 729 fps  clear-ice
+ 733 fps  succulent
+ 733 fps  patent-leather
+ 734 fps  cactus
+ 735 fps  suede
+ 736 fps  cobalt-glass
+ 736 fps  tulip-petal
+ 737 fps  eucalyptus
+ 737 fps  water
+ 738 fps  mercury
+ 739 fps  sea-urchin
+ 739 fps  orchid-petal
+ 740 fps  maple-leaf
+ 741 fps  fern
+ 741 fps  rose-petal
+ 743 fps  red-apple
+ 743 fps  sea-glass
+ 743 fps  green-leaf
+ 744 fps  soap-film
+ 744 fps  autumn-leaf
+ 746 fps  frosted-acrylic
+ 746 fps  palm-leaf
+ 746 fps  honey
+ 747 fps  quartz
+ 748 fps  molten-metal
+ 749 fps  clear-glass
+ 750 fps  amethyst
+ 751 fps  frosted-ice
+ 754 fps  milk
+ 759 fps  oil
+ 765 fps  dragonfly-wing
+ 766 fps  lava
+ 767 fps  chocolate
+ 772 fps  coconut
+ 772 fps  rattan-weave
+ 775 fps  orange-peel
+ 776 fps  strawberry
+ 780 fps  watermelon-rind
+ 785 fps  pineapple
+ 803 fps  carbon-fibre
+ 809 fps  carved-relief
+ 812 fps  hemp-rope
+ 817 fps  mushroom-gills
+ 818 fps  amber-resin
+ 819 fps  candle-wax
+ 820 fps  beeswax
+note: whole-library run 11:22-12:58 on 2026-11-27 with other projects (Foliage Generator, World Builder, Stone-Cliff) running gates and fps runs; 1-min load min 5.5, median 24, max 55. Readings under 240 here are not trusted; see loop/shots/fps-v9-recheck.txt for each one measured again alone.

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "birch",
+  "name": "Birch",
+  "family": "wood",
+  "description": "Yellow birch, satin-finished: pale and even, faint growth rings, fine closed grain with a soft shimmer along it.",
+  "technique": "Diffuse-porous grain",
+  "specimen": "slab",
+  "surface": {
+    "color": "#e2c8a0",
+    "roughness": 0.48,
+    "clearcoat": 0.25,
+    "clearcoatRoughness": 0.3
+  },
+  "structure": {
+    "type": "lumber",
+    "kind": "plank",
+    "scale": 5,
+    "rings": 15,
+    "variation": 0.3,
+    "colors": [
+      "#ceaa7c",
+      "#d8b890",
+      "#6a4a2a"
+    ],
+    "pores": 0.08,
+    "rays": 0.2,
+    "curl": 0.12,
+    "disorder": 0.7
+  },
+  "depth": {
+    "amount": 0.3,
+    "macro": 0.25,
+    "micro": 0.7
+  },
+  "wear": {
+    "finishVariation": 0.25,
+    "scratches": 0.06,
+    "edgeWear": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

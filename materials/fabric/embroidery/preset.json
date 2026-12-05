@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "embroidery",
+  "name": "Embroidery",
+  "family": "fabric",
+  "description": "Crewel flowers on natural linen: padded satin-stitch petals in red silk, French knots at their hearts, leaves in fishbone stitch and stems in stem stitch.",
+  "technique": "Stitched threads",
+  "specimen": "drape",
+  "surface": {
+    "color": "#e6dfcc",
+    "roughness": 0.85
+  },
+  "structure": {
+    "type": "textile",
+    "kind": "embroidery",
+    "scale": 2.5,
+    "groundColor": "#e4dcc6",
+    "threadColor": "#4a6a32",
+    "colors": [
+      "#b4283e",
+      "#e6b22c",
+      "#4f7d3a"
+    ],
+    "lustre": 0.6,
+    "relief": 0.6,
+    "variation": 0.3,
+    "motif": 0.4,
+    "fuzz": 0.15,
+    "sag": 0.45
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

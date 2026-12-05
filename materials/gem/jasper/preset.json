@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "jasper",
+  "name": "Jasper",
+  "family": "gem",
+  "description": "A tumbled brecciated jasper: angular fragments of brick-red and ochre jasper, each banded its own way, cemented by white quartz veins, a few ringed orbicules and dark dendrites, polished with pits.",
+  "technique": "Brecciated chalcedony",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#9a2a1e",
+    "roughness": 0.2
+  },
+  "structure": {
+    "type": "jewel",
+    "kind": "jasper",
+    "scale": 2.5,
+    "variation": 0.6,
+    "veins": 0.7,
+    "orbs": 0.45,
+    "bands": 0.75,
+    "pits": 0.3,
+    "disorder": 0.8
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 0.6,
+    "micro": 0.6
+  },
+  "wear": {
+    "scratches": 0.05
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

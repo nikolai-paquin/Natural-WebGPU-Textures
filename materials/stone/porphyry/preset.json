@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "porphyry",
+  "name": "Porphyry",
+  "family": "stone",
+  "description": "Imperial porphyry: a fine dark purple-red ground set with pale pink and white feldspar crystals, cut and polished, the crystals scattered and sharp.",
+  "technique": "Crystals in a fine ground",
+  "specimen": "slab",
+  "surface": {
+    "color": "#5b2a2c",
+    "roughness": 0.22
+  },
+  "structure": {
+    "type": "stone",
+    "scale": 1.5,
+    "aggregate": 0.35,
+    "aggregateSize": 16,
+    "aggregateColors": [
+      "#e0c6bf",
+      "#c89c93",
+      "#f0e4dc",
+      "#d4b0a6"
+    ],
+    "grain": 0.3,
+    "grainSize": 200,
+    "grainColors": [
+      "#7a3a3a",
+      "#2e1416"
+    ],
+    "polish": 0.7
+  },
+  "depth": {
+    "amount": 0.2,
+    "macro": 0.1,
+    "micro": 0.5
+  },
+  "wear": {
+    "scratches": 0.1,
+    "chips": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "sugar-crystals",
+  "name": "Sugar Crystals",
+  "family": "food",
+  "description": "A heap of coarse sugar: clear near-cubic grains, each face tilted its own way, glinting grain by grain, dark gaps between.",
+  "technique": "Crystal grains heaped",
+  "specimen": "slab",
+  "surface": {
+    "color": "#f4f2ee",
+    "roughness": 0.12
+  },
+  "structure": {
+    "type": "pantry",
+    "kind": "crystals",
+    "scale": 9,
+    "heap": 0.5,
+    "sparkle": 0.8,
+    "translucency": 0.5
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.4
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

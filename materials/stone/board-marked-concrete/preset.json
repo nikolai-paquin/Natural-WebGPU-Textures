@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "board-marked-concrete",
+  "name": "Board-Marked Concrete",
+  "family": "stone",
+  "description": "Concrete cast against rough sawn boards: the timber's grain and growth rings printed in relief, each board a little proud or sunk, fins of paste at the joints, bugholes and stains.",
+  "technique": "Timber formwork printed in",
+  "specimen": "slab",
+  "surface": {
+    "color": "#9c9993",
+    "roughness": 0.85
+  },
+  "structure": {
+    "type": "stone",
+    "scale": 1.2,
+    "boards": 0.9,
+    "boardWidth": 5.5,
+    "voids": 0.4,
+    "voidSize": 30
+  },
+  "depth": {
+    "amount": 0.6,
+    "macro": 0.3,
+    "micro": 1
+  },
+  "wear": {
+    "stains": 0.35,
+    "stainColor": "#55524b",
+    "chips": 0.15,
+    "dust": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

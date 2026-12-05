@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "plum",
+  "name": "Plum",
+  "family": "fruit",
+  "description": "A plum: dark purple under a dusty blue wax bloom, rubbed off in places to show the gloss beneath.",
+  "technique": "Waxy bloom",
+  "specimen": "fruit",
+  "surface": {
+    "color": "#3a1030",
+    "roughness": 0.25,
+    "clearcoat": 0.5,
+    "clearcoatRoughness": 0.1
+  },
+  "structure": {
+    "type": "fruit",
+    "kind": "plum",
+    "pores": 0.3,
+    "translucency": 0.3,
+    "glowColor": "#6a1040",
+    "blushColor": "#5a1028",
+    "bloom": 0.9,
+    "bloomColor": "#6a7090"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "toad-skin",
+  "name": "Toad Skin",
+  "family": "animal",
+  "description": "A common toad's dry back: warts of every size, each capped with tiny dark spicules and some ringed in dark blotches, a large pitted gland across it, finely granular skin between, matte and earthy.",
+  "technique": "Warts and glands",
+  "specimen": "slab",
+  "surface": {
+    "color": "#7a6248",
+    "roughness": 0.88
+  },
+  "structure": {
+    "type": "skin",
+    "kind": "toad",
+    "scale": 4,
+    "variation": 0.6,
+    "warts": 0.65,
+    "glands": 0.45
+  },
+  "depth": {
+    "amount": 0.9,
+    "macro": 1,
+    "micro": 1
+  },
+  "wear": {
+    "dust": 0.2
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

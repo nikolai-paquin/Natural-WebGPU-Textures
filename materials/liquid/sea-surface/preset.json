@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "sea-surface",
+  "name": "Sea Surface",
+  "family": "liquid",
+  "description": "The open sea in a fresh wind: wave trains crossing at angles, crests sharpened, green where light comes through them, a fine chop over all, whitecaps breaking on the highest and foam drawn down the wind in streaks.",
+  "technique": "Wave trains and whitecaps",
+  "specimen": "slab",
+  "surface": {
+    "color": "#123048",
+    "roughness": 0.08
+  },
+  "structure": {
+    "type": "flow",
+    "kind": "sea",
+    "scale": 3,
+    "variation": 0.5,
+    "direction": 0.05,
+    "waves": 0.75,
+    "chop": 0.7,
+    "whitecaps": 0.45,
+    "streaks": 0.45,
+    "translucency": 0.3
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.8
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

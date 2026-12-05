@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "chocolate",
+  "name": "Chocolate",
+  "family": "liquid",
+  "description": "Melted dark chocolate, tempered: a deep brown with a satin gloss, thick and slow, soft folds laid in as it was poured.",
+  "technique": "Opaque viscous pool",
+  "specimen": "pool",
+  "surface": {
+    "color": "#3a1f12",
+    "roughness": 0.22,
+    "ior": 1.5,
+    "sheen": 0.4,
+    "sheenColor": "#8a5a3a",
+    "clearcoat": 0.4,
+    "clearcoatRoughness": 0.18
+  },
+  "structure": {
+    "type": "fluid",
+    "kind": "chocolate",
+    "scale": 2.5,
+    "crust": 0.8
+  },
+  "behaviour": {
+    "type": "viscous",
+    "viscosity": 0.85,
+    "waveSpeed": 0.2,
+    "surfaceTension": 0.3
+  },
+  "response": {
+    "type": "stir"
+  }
+}

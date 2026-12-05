@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "pinecone",
+  "name": "Pine Cone",
+  "family": "plant",
+  "description": "A ripe pine cone, open: woody scales in two families of spirals, each with a thickened rhomb tip and a small boss, dark gaps between.",
+  "technique": "Spiral scales",
+  "specimen": "cone",
+  "surface": {
+    "color": "#7a4c2a",
+    "roughness": 0.8
+  },
+  "structure": {
+    "type": "grove",
+    "kind": "cone",
+    "scale": 4.5,
+    "variation": 0.5,
+    "umbo": 0.6,
+    "open": 0.5
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.8
+  },
+  "wear": {
+    "dust": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

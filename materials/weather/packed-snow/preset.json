@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "packed-snow",
+  "name": "Packed Snow",
+  "family": "weather",
+  "description": "Snow packed hard on a road: old rounded grains sintered together, a tyre's tread pressed in a band across, glazed to ice in patches, grey slush in the tread.",
+  "technique": "Sintered grains and a tread",
+  "specimen": "slab",
+  "surface": {
+    "color": "#dfe3e6",
+    "roughness": 0.7
+  },
+  "structure": {
+    "type": "frozen",
+    "kind": "packed",
+    "scale": 2.6,
+    "tracks": 0.8,
+    "glaze": 0.45,
+    "colors": [
+      "#a8b8c6",
+      "#8a8680"
+    ],
+    "sparkle": 0.35,
+    "translucency": 0.4,
+    "direction": 0.03
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.7
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

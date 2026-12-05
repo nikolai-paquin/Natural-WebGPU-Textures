@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "burlap",
+  "name": "Burlap",
+  "family": "fabric",
+  "description": "Coarse jute burlap: thick, hairy, uneven yarns in an open plain weave you can see through, the cut edge fraying.",
+  "technique": "Woven threads",
+  "specimen": "drape",
+  "surface": {
+    "color": "#a3824f",
+    "roughness": 0.95
+  },
+  "structure": {
+    "type": "weave",
+    "pattern": "plain",
+    "threadsPerUnit": 40,
+    "warpColor": "#a68456",
+    "weftColor": "#957646",
+    "relief": 0.8,
+    "gap": 0.2,
+    "irregularity": 0.9,
+    "twist": 0.6,
+    "variation": 0.4,
+    "fuzz": 0.55,
+    "fuzzLength": 0.3,
+    "lustre": 0.05,
+    "crumple": 0.3,
+    "openness": 0.35,
+    "fray": 0.25,
+    "sag": 0.2
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

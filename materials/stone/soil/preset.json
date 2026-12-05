@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "soil",
+  "name": "Soil",
+  "family": "stone",
+  "description": "Dark garden soil: crumbly clods with cracks between, dry and pale on top, damp and dark in the hollows, small pebbles standing out of it.",
+  "technique": "Clods, grains and pebbles",
+  "specimen": "slab",
+  "surface": {
+    "color": "#4d3828",
+    "roughness": 0.95
+  },
+  "structure": {
+    "type": "stone",
+    "scale": 1.2,
+    "clods": 0.65,
+    "clodSize": 4,
+    "granular": 0.6,
+    "grainSize": 90,
+    "grainColors": [
+      "#6b4f3a",
+      "#2b1f17"
+    ],
+    "aggregate": 0.25,
+    "aggregateSize": 14,
+    "aggregateColors": [
+      "#8a7a66",
+      "#6e6458",
+      "#a39070",
+      "#5e5048"
+    ],
+    "skin": 0.3,
+    "proud": 0.85
+  },
+  "depth": {
+    "amount": 0.9,
+    "macro": 0.8,
+    "micro": 1
+  },
+  "wear": {},
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

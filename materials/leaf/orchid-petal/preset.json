@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "orchid-petal",
+  "name": "Orchid Petal",
+  "family": "leaf",
+  "description": "White orchid petals turning magenta at the edges, streaked with colour from the throat.",
+  "technique": "Streaked petal",
+  "specimen": "flower",
+  "surface": {
+    "color": "#f4eef0",
+    "roughness": 0.45
+  },
+  "structure": {
+    "type": "petal",
+    "veins": 0.35,
+    "translucency": 0.7,
+    "edgeColor": "#d04aa0",
+    "streaks": 0.8,
+    "streakColor": "#a01870",
+    "picotee": 0.4,
+    "glowColor": "#f0c8e0",
+    "velvet": 0.3,
+    "centreColor": "#e8c040"
+  },
+  "behaviour": {
+    "type": "soft"
+  },
+  "response": {
+    "type": "light"
+  }
+}

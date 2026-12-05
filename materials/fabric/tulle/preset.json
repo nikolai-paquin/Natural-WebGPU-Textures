@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "id": "tulle",
+  "name": "Tulle",
+  "family": "fabric",
+  "description": "Blush silk tulle: a gossamer hexagonal net, mostly air, that softens whatever is behind it and glows where a fold is lit from behind.",
+  "technique": "Net",
+  "specimen": "drape",
+  "surface": {
+    "color": "#e8b8c0",
+    "roughness": 0.5
+  },
+  "structure": {
+    "type": "textile",
+    "kind": "tulle",
+    "scale": 60,
+    "openness": 0.7,
+    "translucency": 0.5,
+    "lustre": 0.4,
+    "fuzz": 0.05,
+    "relief": 0.5,
+    "sag": 0.95
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

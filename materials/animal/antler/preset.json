@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "antler",
+  "name": "Antler",
+  "family": "animal",
+  "description": "Deer antler: brown bone grooved lengthwise by the velvet's vessels, studded with pearls between, rubbed smooth and pale where it was scraped on trees.",
+  "technique": "Gutters and pearling along the beam",
+  "specimen": "knot",
+  "surface": {
+    "color": "#6e5034",
+    "roughness": 0.7
+  },
+  "structure": {
+    "type": "shell",
+    "kind": "antler",
+    "scale": 5,
+    "gutters": 0.8,
+    "pearls": 0.65,
+    "worn": 0.35,
+    "colors": [
+      "#4a3420",
+      "#e6dac2"
+    ]
+  },
+  "depth": {
+    "amount": 0.75,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

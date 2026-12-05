@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "down-feathers",
+  "name": "Down Feathers",
+  "family": "animal",
+  "description": "Goose down: soft loose tufts with no vane, each a cluster of fine barbs springing from a greyer middle, the tufts overlapping into a deep loft that glows at the edges.",
+  "technique": "Plumulaceous tufts",
+  "specimen": "slab",
+  "surface": {
+    "color": "#e8e4dc",
+    "roughness": 0.9
+  },
+  "structure": {
+    "type": "plumage",
+    "kind": "down",
+    "scale": 5,
+    "variation": 0.5,
+    "loft": 0.7,
+    "core": 0.4
+  },
+  "depth": {
+    "amount": 0.8,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

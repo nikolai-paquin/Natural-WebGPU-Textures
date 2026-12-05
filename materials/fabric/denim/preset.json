@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "denim",
+  "name": "Denim",
+  "family": "fabric",
+  "description": "Indigo warp over an undyed weft in a 3/1 twill: a stiff cloth that holds its creases, the dye worn pale along them, a snagged thread here and there.",
+  "technique": "Woven threads",
+  "specimen": "drape",
+  "surface": {
+    "color": "#1c2850",
+    "roughness": 0.8
+  },
+  "structure": {
+    "type": "weave",
+    "pattern": "twill",
+    "over": 3,
+    "under": 1,
+    "threadsPerUnit": 160,
+    "warpColor": "#1a2a5a",
+    "weftColor": "#9c9686",
+    "relief": 0.7,
+    "gap": 0.05,
+    "irregularity": 0.3,
+    "twist": 0.55,
+    "variation": 0.9,
+    "fuzz": 0.2,
+    "fuzzLength": 0.15,
+    "lustre": 0.06,
+    "crumple": 0.6,
+    "pressed": 0.3,
+    "sag": 0.1
+  },
+  "wear": {
+    "fading": 0.6,
+    "threadPulls": 0.4,
+    "finishVariation": 0.3
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "end-grain",
+  "name": "End Grain",
+  "family": "wood",
+  "description": "A log sawn across: growth rings round an off-centre pith, darker heartwood inside a pale sapwood band, fine rays, radial drying checks and kerf marks.",
+  "technique": "Rings, rays and checks",
+  "specimen": "slab",
+  "surface": {
+    "color": "#d2a874",
+    "roughness": 0.85
+  },
+  "structure": {
+    "type": "lumber",
+    "kind": "end",
+    "rings": 13,
+    "variation": 0.5,
+    "colors": ["#8a5a32", "#c09060", "#1a0e06"],
+    "rays": 0.6,
+    "checks": 0.6,
+    "saw": 0.5
+  },
+  "depth": {
+    "amount": 0.7,
+    "macro": 0.8,
+    "micro": 1
+  },
+  "wear": {
+    "dust": 0.15,
+    "stains": 0.15
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

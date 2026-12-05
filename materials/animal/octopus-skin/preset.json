@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "octopus-skin",
+  "name": "Octopus skin",
+  "family": "animal",
+  "description": "Wet octopus skin: soft papillae of every size, a few large and many small, over a dusky ground densely speckled with red-brown and purple-black chromatophores opened in patches into a darker mottle, fine wrinkles every way, a wet gloss.",
+  "technique": "Papillae and chromatophores",
+  "specimen": "card",
+  "surface": {
+    "color": "#4e1c2a",
+    "roughness": 0.32
+  },
+  "structure": {
+    "type": "hide",
+    "kind": "octopus",
+    "papillae": 0.75,
+    "chromatophores": 0.85,
+    "spots": 0,
+    "wrinkles": 0.6,
+    "colors": [
+      "#8c2a2e",
+      "#86504e"
+    ]
+  },
+  "depth": {
+    "amount": 0.75,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

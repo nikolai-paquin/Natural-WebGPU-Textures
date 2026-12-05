@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "felt-board",
+  "name": "Felt Board",
+  "family": "synthetic",
+  "description": "Needle-punched polyester felt board, grey: fibres matted flat every way, the needles' rows of dimples, flecks of recycled red and cream fibre, a few pills; stiffer and flatter than wool felt.",
+  "technique": "Needle-punched felt",
+  "specimen": "slab",
+  "surface": {
+    "color": "#7a7c80",
+    "roughness": 0.9,
+    "sheen": 0.3,
+    "sheenColor": "#a8aaae",
+    "sheenRoughness": 0.6
+  },
+  "structure": {
+    "type": "technical",
+    "kind": "feltboard",
+    "scale": 50,
+    "punch": 0.5,
+    "flecks": 0.15,
+    "pills": 0.25
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 0.4,
+    "micro": 1
+  },
+  "wear": {
+    "dust": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

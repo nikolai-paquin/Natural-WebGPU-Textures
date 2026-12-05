@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "neoprene",
+  "name": "Neoprene",
+  "family": "synthetic",
+  "description": "Neoprene sheet with a nylon jersey face: rows of fine knit stitches over the soft swell of the foam, a slight sheen.",
+  "technique": "Knit-faced foam",
+  "specimen": "slab",
+  "surface": {
+    "color": "#1d2430",
+    "roughness": 0.7
+  },
+  "structure": {
+    "type": "coating",
+    "kind": "neoprene",
+    "scale": 32,
+    "foam": 0.5,
+    "variation": 0.3,
+    "colors": [
+      "#2b3444",
+      "#1d2430"
+    ]
+  },
+  "depth": {
+    "amount": 0.6,
+    "macro": 1,
+    "micro": 0.8
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

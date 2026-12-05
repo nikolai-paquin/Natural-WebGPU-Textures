@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "satin",
+  "name": "Duchess Satin",
+  "family": "fabric",
+  "description": "Champagne duchess satin: an eight-end satin of long, smooth floats that throw a broad, bright band of light down every fold.",
+  "technique": "Woven threads",
+  "specimen": "drape",
+  "surface": {
+    "color": "#e2d2b4",
+    "roughness": 0.3
+  },
+  "structure": {
+    "type": "weave",
+    "pattern": "satin",
+    "over": 7,
+    "under": 1,
+    "threadsPerUnit": 360,
+    "warpColor": "#e8d9bc",
+    "weftColor": "#cdb894",
+    "relief": 0.18,
+    "variation": 0.04,
+    "lustre": 0.85,
+    "sag": 0.85
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

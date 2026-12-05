@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "cobalt-glass",
+  "name": "Cobalt Glass",
+  "family": "glass",
+  "description": "Deep blue blown glass, its surface gently uneven, with a few seeds caught inside.",
+  "technique": "Refracted room",
+  "specimen": "knot",
+  "surface": {
+    "color": "#2a3f9e",
+    "roughness": 0.03,
+    "transmission": 1,
+    "ior": 1.52,
+    "thickness": 0.55,
+    "attenuationColor": "#1e3cff",
+    "attenuationDistance": 0.45,
+    "dispersion": 0.25
+  },
+  "structure": {
+    "type": "glass",
+    "scale": 2.5,
+    "waviness": 0.35,
+    "bubbles": 0.3
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

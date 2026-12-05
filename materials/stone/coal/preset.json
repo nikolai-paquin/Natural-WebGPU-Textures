@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "coal",
+  "name": "Coal",
+  "family": "stone",
+  "description": "A lump of bituminous coal: bands of bright glassy vitrain and dull grainy durain, broken along its cleats into blocks at different levels, conchoidal ripples on the bright bands, white calcite in some cleats and a few brassy pyrite flecks.",
+  "technique": "Banded lithotypes, cleat",
+  "specimen": "rough",
+  "surface": {
+    "color": "#141416",
+    "roughness": 0.15
+  },
+  "structure": {
+    "type": "mineral",
+    "kind": "coal",
+    "scale": 3.5,
+    "variation": 0.5,
+    "bands": 0.5,
+    "cleats": 0.5,
+    "blocks": 0.6,
+    "pyrite": 0.2,
+    "colors": [
+      "#3a3632",
+      "#d8d4cc",
+      "#c4a24a"
+    ]
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.8
+  },
+  "wear": {
+    "dust": 0.15,
+    "chips": 0.15
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

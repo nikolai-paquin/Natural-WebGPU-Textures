@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "id": "milk",
+  "name": "Milk",
+  "family": "liquid",
+  "description": "Whole milk in a dark dish: a soft, opaque white that light scatters through, bluish at the thin rim, a gentle gloss.",
+  "technique": "Scattering pool",
+  "specimen": "pool",
+  "surface": {
+    "color": "#dedad0",
+    "roughness": 0.08,
+    "ior": 1.35
+  },
+  "structure": {
+    "type": "fluid",
+    "kind": "milk",
+    "scale": 3,
+    "ripples": 0.5
+  },
+  "behaviour": {
+    "type": "viscous",
+    "viscosity": 0.35,
+    "waveSpeed": 0.5,
+    "surfaceTension": 0.4
+  },
+  "response": {
+    "type": "stir"
+  }
+}

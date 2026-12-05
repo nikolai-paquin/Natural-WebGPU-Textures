@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "lead",
+  "name": "Lead",
+  "family": "metal",
+  "description": "Dressed sheet lead: very dull, soft grey, gently undulating from the dressing, dented and scored bright where it was knocked, with a white bloom of carbonate in patches.",
+  "technique": "Soft dull metal",
+  "specimen": "slab",
+  "surface": {
+    "color": "#7c7f83",
+    "roughness": 0.62,
+    "metalness": 1
+  },
+  "structure": {
+    "type": "metal",
+    "patina": 0.25,
+    "patinaColor": "#d4d4cf",
+    "tarnish": 0.35
+  },
+  "depth": {
+    "amount": 0.55,
+    "macro": 1,
+    "micro": 0.4
+  },
+  "wear": {
+    "dents": 0.6,
+    "scratches": 0.4,
+    "scratchSpread": 1,
+    "finishVariation": 0.4,
+    "dust": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

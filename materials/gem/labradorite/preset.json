@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "labradorite",
+  "name": "Labradorite",
+  "family": "gem",
+  "description": "A polished slab of labradorite: dark grey feldspar that lights up blue, green and gold crystal by crystal at one angle, striped by its twinning, and goes dark a few degrees away.",
+  "technique": "Schiller",
+  "specimen": "slab",
+  "surface": {
+    "color": "#3d4344",
+    "roughness": 0.1
+  },
+  "structure": {
+    "type": "gem",
+    "kind": "labradorite",
+    "scale": 2,
+    "play": 1,
+    "sharpness": 0.45,
+    "film": 0.35,
+    "spread": 0.6,
+    "tilt": 0.35,
+    "bands": 0.4,
+    "bandColor": "#545b5a",
+    "warp": 0.9,
+    "domains": 1.6,
+    "translucency": 0.05,
+    "polish": 0.95,
+    "inclusions": 0.5,
+    "inclusionColor": "#121414"
+  },
+  "depth": {
+    "amount": 0.3,
+    "macro": 0.3,
+    "micro": 0.6
+  },
+  "wear": {
+    "scratches": 0.1,
+    "chips": 0.15,
+    "finishVariation": 0.25
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

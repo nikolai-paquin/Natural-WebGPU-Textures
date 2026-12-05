@@ -1,0 +1,35 @@
+{
+  "name": "natural-textures",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w apps/studio",
+    "build": "npm run build -w packages/core && npm run build -w packages/element && npm run build -w packages/fluid && npm run build -w packages/r3f && npm run build -w packages/schema && npm run build -w apps/studio",
+    "typecheck": "tsc -p packages/core --noEmit && tsc -p packages/element --noEmit && tsc -p packages/fluid --noEmit && tsc -p packages/r3f --noEmit && tsc -p packages/schema --noEmit && tsc -p apps/studio --noEmit",
+    "unit": "vitest run",
+    "gate": "node scripts/gate.mjs",
+    "test": "node scripts/gate.mjs",
+    "material": "node scripts/material.mjs",
+    "fps": "node scripts/fps.mjs",
+    "references": "node scripts/references.mjs",
+    "examples": "python3 -m http.server 5191"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/three": "^0.187.0",
+    "pixelmatch": "^8.0.0",
+    "playwright": "^1.64.0",
+    "pngjs": "^7.0.0",
+    "three": "^0.187.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8",
+    "vitest": "^5.1.1"
+  }
+}

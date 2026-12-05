@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "succulent",
+  "name": "Succulent",
+  "family": "leaf",
+  "description": "A succulent's fleshy leaf: blue-green under a powdery wax bloom that has rubbed off in places, its margin and tip reddened by sun.",
+  "technique": "Glaucous bloom, fleshy blade",
+  "specimen": "leaf",
+  "surface": {
+    "color": "#3a6452",
+    "roughness": 0.62
+  },
+  "structure": {
+    "type": "foliage",
+    "kind": "succulent",
+    "bloom": 0.45,
+    "margin": 0.45,
+    "rubbed": 0.3,
+    "translucency": 0.2,
+    "colors": [
+      "#a83a3a",
+      "#9ab4ba"
+    ]
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "soft"
+  },
+  "response": {
+    "type": "light"
+  }
+}

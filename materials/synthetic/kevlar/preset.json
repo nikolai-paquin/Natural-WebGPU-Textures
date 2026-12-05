@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "kevlar",
+  "name": "Kevlar",
+  "family": "synthetic",
+  "description": "Aramid cloth: flat golden tows in a tight plain weave, each tow a bundle of filaments that shines along its length, warp and weft lit in turn, broken filaments fuzzing the face.",
+  "technique": "Plain-woven aramid",
+  "specimen": "slab",
+  "surface": {
+    "color": "#d8a830",
+    "roughness": 0.4
+  },
+  "structure": {
+    "type": "technical",
+    "kind": "kevlar",
+    "scale": 9,
+    "tightness": 0.6,
+    "fuzz": 0.35,
+    "crimp": 0.5
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 0.2,
+    "micro": 1
+  },
+  "wear": {
+    "dust": 0.05
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

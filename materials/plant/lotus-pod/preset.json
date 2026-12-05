@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "id": "lotus-pod",
+  "name": "Lotus Pod",
+  "family": "plant",
+  "description": "A dried lotus seed pod seen from above: grey-brown spongy disc with deep seed pits, a few dark seeds still in, finely wrinkled.",
+  "technique": "Seed pits",
+  "specimen": "slab",
+  "surface": {
+    "color": "#7c6a50",
+    "roughness": 0.85
+  },
+  "structure": {
+    "type": "grove",
+    "kind": "pod",
+    "scale": 4,
+    "variation": 0.5,
+    "seeds": 0.25
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.8
+  },
+  "wear": {
+    "dust": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

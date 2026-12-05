@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "pheasant-feather",
+  "name": "Pheasant Feather",
+  "family": "animal",
+  "description": "A cock pheasant's tail feathers: buff and copper vanes barred across with dark chevrons that follow the barbs, a pale rachis, splits in the vane, a coppery sheen toward grazing.",
+  "technique": "Barred vanes",
+  "specimen": "slab",
+  "surface": {
+    "color": "#b8864a",
+    "roughness": 0.55
+  },
+  "structure": {
+    "type": "plumage",
+    "kind": "vane",
+    "scale": 1.1,
+    "variation": 0.5,
+    "splits": 0.3,
+    "bars": 0.75,
+    "shift": 0.3,
+    "gloss": 0.35,
+    "colors": [
+      "#8a4a22",
+      "#e8c890",
+      "#140c08"
+    ]
+  },
+  "depth": {
+    "amount": 0.6,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

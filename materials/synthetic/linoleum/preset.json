@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "linoleum",
+  "name": "Marbled Linoleum",
+  "family": "synthetic",
+  "description": "Marbled linoleum sheet: granules of linseed, cork and pigment drawn out by the rollers into streaks of sage, cream and grey-green, flecked, satin-finished, with heel scuffs and dulled paths.",
+  "technique": "Calendered granules",
+  "specimen": "slab",
+  "surface": {
+    "color": "#8c9a84",
+    "roughness": 0.5
+  },
+  "structure": {
+    "type": "interior",
+    "kind": "lino",
+    "scale": 22,
+    "marbling": 0.7,
+    "stretch": 0.8,
+    "scuffs": 0.2,
+    "colors": [
+      "#c9cfb8",
+      "#5c6a58",
+      "#e8e2cc"
+    ]
+  },
+  "depth": {
+    "amount": 0.2,
+    "macro": 0.4,
+    "micro": 0.6
+  },
+  "wear": {
+    "dust": 0.1,
+    "scratches": 0.1,
+    "finishVariation": 0.4,
+    "stains": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

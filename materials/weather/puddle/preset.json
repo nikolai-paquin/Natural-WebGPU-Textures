@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "puddle",
+  "name": "Puddle",
+  "family": "weather",
+  "description": "A puddle on a dirt track after rain: brown water standing flat and glossy in the hollows, the trodden earth round it dark and damp, small stones set in it.",
+  "technique": "Standing water over dirt",
+  "specimen": "slab",
+  "surface": {
+    "color": "#7a6248",
+    "roughness": 0.9
+  },
+  "structure": {
+    "type": "terrain",
+    "kind": "dirt",
+    "scale": 1.4,
+    "stones": 0.45,
+    "ruts": 0.35,
+    "colors": [
+      "#5a5248",
+      "#3e3832"
+    ],
+    "water": 0.46,
+    "waterColor": "#8a7454",
+    "damp": 0.55,
+    "caustics": 0,
+    "rain": 0.25
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

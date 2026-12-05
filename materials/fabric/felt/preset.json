@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "felt",
+  "name": "Wool Felt",
+  "family": "fabric",
+  "description": "Slate-blue wool felt: fibres matted every way into a thick, soft, matte sheet with no weave, lumpy in its density and flecked with paler fibre.",
+  "technique": "Matted fibres",
+  "specimen": "drape",
+  "surface": {
+    "color": "#3d4a5a",
+    "roughness": 0.95,
+    "sheen": 1,
+    "sheenColor": "#7f8fa3",
+    "sheenRoughness": 0.7
+  },
+  "structure": {
+    "type": "textile",
+    "kind": "felt",
+    "scale": 40,
+    "groundColor": "#66768a",
+    "pile": 0.25,
+    "fuzz": 0.6,
+    "relief": 0.6,
+    "variation": 0.5,
+    "sag": 0.15,
+    "lustre": 0
+  },
+  "depth": {
+    "amount": 0.6
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

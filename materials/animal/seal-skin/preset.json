@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "seal-skin",
+  "name": "Seal Skin",
+  "family": "animal",
+  "description": "A harbour seal's pelt: very short, stiff, flattened hairs with a wet sheen, grey with scattered dark spots of uneven size. Drag across it to brush it.",
+  "technique": "Shell fur",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#6a6c68",
+    "roughness": 0.3
+  },
+  "structure": {
+    "type": "fur",
+    "length": 0.02,
+    "density": 150,
+    "thickness": 0.95,
+    "clumping": 0.08,
+    "stiffness": 0.95,
+    "rootColor": "#3a3c3a",
+    "tipColor": "#8a8c86",
+    "guard": 0,
+    "pattern": "spots",
+    "patternColor": "#1a1c1c",
+    "patternScale": 5
+  },
+  "behaviour": {
+    "type": "soft"
+  },
+  "response": {
+    "type": "brush"
+  }
+}

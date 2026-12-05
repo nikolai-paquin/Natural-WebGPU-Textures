@@ -1,0 +1,17 @@
+{
+  "name": "@natural-textures/bake",
+  "version": "0.1.0",
+  "description": "texture-bake: turns a picture into normal maps, seamless tiles and ready-made Natural Textures material folders.",
+  "license": "MIT",
+  "keywords": ["texture", "normal-map", "seamless", "tile", "cli", "webp"],
+  "repository": { "type": "git", "url": "git+https://github.com/nikolai-paquin/Natural-WebGPU-Textures.git", "directory": "packages/bake" },
+  "homepage": "https://github.com/nikolai-paquin/Natural-WebGPU-Textures#readme",
+  "bugs": "https://github.com/nikolai-paquin/Natural-WebGPU-Textures/issues",
+  "type": "module",
+  "sideEffects": false,
+  "bin": { "texture-bake": "./src/cli.mjs" },
+  "exports": { ".": "./src/index.mjs", "./package.json": "./package.json" },
+  "files": ["src", "README.md", "LICENSE"],
+  "engines": { "node": ">=20" },
+  "dependencies": { "sharp": "^0.35.5" }
+}

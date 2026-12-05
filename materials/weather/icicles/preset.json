@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "icicles",
+  "name": "Icicles",
+  "family": "weather",
+  "description": "A curtain of icicles hanging from an ice-sheeted ledge: each its own thickness and length, tapering to a tip with a drop, rippled round its length, a milky core down its middle, clear at the rim, dark rock behind.",
+  "technique": "Hanging tapered ice",
+  "specimen": "slab",
+  "surface": {
+    "color": "#a8c4d4",
+    "roughness": 0.06
+  },
+  "structure": {
+    "type": "frozen",
+    "kind": "icicles",
+    "scale": 5,
+    "variation": 0.5,
+    "length": 0.7,
+    "ripples": 0.5,
+    "drips": 0.5,
+    "cloud": 0.55,
+    "sparkle": 0.4,
+    "translucency": 0.6
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

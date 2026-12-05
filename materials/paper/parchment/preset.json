@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "parchment",
+  "name": "Parchment",
+  "family": "paper",
+  "description": "Parchment from skin: uneven, blotched tone, faint collagen fibres, strong cockle, translucent where it is thin.",
+  "technique": "Mottled skin sheet",
+  "specimen": "card",
+  "surface": {
+    "color": "#d9c39a",
+    "roughness": 0.62,
+    "sheen": 0.3,
+    "sheenColor": "#efe0c0",
+    "sheenRoughness": 0.5
+  },
+  "structure": {
+    "type": "paper",
+    "fibres": 0.15,
+    "fibreScale": 12,
+    "formation": 0.5,
+    "tooth": 0.2,
+    "cockle": 0.6,
+    "mottle": 0.7,
+    "mottleColor": "#a8834f",
+    "translucency": 0.5
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 0.8,
+    "micro": 0.5
+  },
+  "wear": {
+    "stains": 0.2,
+    "stainColor": "#6a4a28",
+    "finishVariation": 0.4
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

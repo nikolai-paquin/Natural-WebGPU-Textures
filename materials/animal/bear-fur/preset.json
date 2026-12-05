@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "bear-fur",
+  "name": "Bear Fur",
+  "family": "animal",
+  "description": "A grizzly's coat: long, coarse, shaggy brown guard hairs gathered in clumps with dark partings, blond-tipped, over a dense woolly undercoat. Drag across it to brush it.",
+  "technique": "Shell fur",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#5a3e26",
+    "roughness": 0.7
+  },
+  "structure": {
+    "type": "fur",
+    "length": 0.36,
+    "density": 26,
+    "thickness": 0.85,
+    "curl": 0.12,
+    "clumping": 0.7,
+    "stiffness": 0.3,
+    "rootColor": "#3a281a",
+    "tipColor": "#6a4a2c",
+    "guard": 0.25,
+    "guardColor": "#c8a878"
+  },
+  "behaviour": {
+    "type": "soft"
+  },
+  "response": {
+    "type": "brush"
+  }
+}

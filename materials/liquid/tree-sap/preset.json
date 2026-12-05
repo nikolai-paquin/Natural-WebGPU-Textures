@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "tree-sap",
+  "name": "Tree Sap",
+  "family": "liquid",
+  "description": "Resin bled from wounds in a pine's bark: clear amber runs of every length and width wander down the furrows, thin where they run and the bark showing through, thickening into a glowing drop where each has pooled and stopped; older runs crystallised white and matt.",
+  "technique": "Resin runs on bark",
+  "specimen": "slab",
+  "surface": {
+    "color": "#e0a040",
+    "roughness": 0.08
+  },
+  "structure": {
+    "type": "flow",
+    "kind": "sap",
+    "scale": 2.5,
+    "variation": 0.5,
+    "runs": 0.85,
+    "crust": 0.4,
+    "inclusions": 0.4,
+    "translucency": 0.5,
+    "colors": [
+      "#4a3a2c",
+      "#d6cbb2",
+      "#140c06"
+    ]
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 1
+  },
+  "wear": {
+    "dust": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

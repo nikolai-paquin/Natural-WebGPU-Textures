@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "id": "carved-relief",
+  "name": "Carved Relief",
+  "family": "stone",
+  "description": "A picture of stepped arches and a rosette, carved as a real relief panel from its own shading; the spotlight follows the pointer.",
+  "technique": "Picture relief",
+  "specimen": "picture",
+  "surface": { "color": "#8f8a80", "roughness": 0.9 },
+  "picture": { "map": "color.webp", "normal": "normal.webp", "gloss": 0.2, "relief": 1, "aspect": 1 },
+  "behaviour": { "type": "rigid" },
+  "response": { "type": "light" }
+}

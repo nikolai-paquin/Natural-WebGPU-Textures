@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "galvanised-steel",
+  "name": "Galvanised Steel",
+  "family": "metal",
+  "description": "Hot-dip galvanised sheet, bright cool silver: zinc crystal flowers a few centimetres across, each with a fern-like frost figure, meeting in soft feathery seams, the sheen shifting from grain to grain as the light moves; a few fingerprints and scratches.",
+  "technique": "Zinc spangle",
+  "specimen": "card",
+  "surface": {
+    "color": "#d2d9df",
+    "roughness": 0.36,
+    "metalness": 1
+  },
+  "structure": {
+    "type": "metalwork",
+    "kind": "sheet",
+    "spangle": 1,
+    "spangleSize": 3,
+    "tarnish": 0.06,
+    "tarnishColor": "#8c949b",
+    "smudges": 0.25
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 0.6,
+    "micro": 1
+  },
+  "wear": {
+    "scratches": 0.2,
+    "scratchSpread": 0.8,
+    "dust": 0.08,
+    "finishVariation": 0.2
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

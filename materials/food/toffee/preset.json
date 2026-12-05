@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "toffee",
+  "name": "Toffee",
+  "family": "food",
+  "description": "A slab of hard toffee broken with a hammer: shards along straight cracks, each tilted, rippled at its broken edges, dark amber with bubbles.",
+  "technique": "Sugar glass, broken",
+  "specimen": "slab",
+  "surface": {
+    "color": "#4a220a",
+    "roughness": 0.1
+  },
+  "structure": {
+    "type": "confection",
+    "kind": "caramel",
+    "scale": 2.2,
+    "cuts": 0,
+    "shards": 0.85,
+    "bubbles": 0.6,
+    "glow": 0.4,
+    "colors": [
+      "#b06a20",
+      "#e8c890",
+      "#e07a20"
+    ]
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

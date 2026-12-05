@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "deer-hide",
+  "name": "Deer Hide",
+  "family": "animal",
+  "description": "A red deer's winter coat, hair on: coarse, hollow, brittle hairs, grey-brown with a pale agouti band below each dark tip, lying in clumps with partings. Drag across it to brush it.",
+  "technique": "Shell fur",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#7a6248",
+    "roughness": 0.75
+  },
+  "structure": {
+    "type": "fur",
+    "length": 0.07,
+    "density": 56,
+    "thickness": 0.95,
+    "clumping": 0.45,
+    "stiffness": 0.8,
+    "rootColor": "#9a9086",
+    "tipColor": "#5a4430",
+    "guard": 0.05,
+    "guardColor": "#2a1e16",
+    "bands": 0.7,
+    "bandColor": "#c8b090"
+  },
+  "behaviour": {
+    "type": "soft"
+  },
+  "response": {
+    "type": "brush"
+  }
+}

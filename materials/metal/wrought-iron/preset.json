@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "wrought-iron",
+  "name": "Wrought Iron",
+  "family": "metal",
+  "description": "Hand-forged wrought iron: hammer marks over the bar, a dark forge scale rubbed to grey metal on the high points, slag fibres streaked along the grain and rust in the hollows.",
+  "technique": "Forged and scaled",
+  "specimen": "slab",
+  "surface": {
+    "color": "#45423f",
+    "roughness": 0.55,
+    "metalness": 1
+  },
+  "structure": {
+    "type": "metal",
+    "hammer": 0.55,
+    "hammerSize": 5,
+    "tarnish": 0.6,
+    "patina": 0.2,
+    "patinaColor": "#5c3420",
+    "brush": 0.35,
+    "brushScale": 60
+  },
+  "depth": {
+    "amount": 0.6,
+    "macro": 0.8,
+    "micro": 0.7
+  },
+  "wear": {
+    "edgeWear": 0.6,
+    "dust": 0.05
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

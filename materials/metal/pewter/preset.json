@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "pewter",
+  "name": "Pewter",
+  "family": "metal",
+  "description": "An old pewter plate: soft, dull grey tin, dented and scratched by use, dark in its hollows and softly polished where it has been handled.",
+  "technique": "Soft cast alloy",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#8c8c88",
+    "roughness": 0.45,
+    "metalness": 1
+  },
+  "structure": {
+    "type": "metal",
+    "grain": 0.35,
+    "grainSize": 300,
+    "tarnish": 0.6
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 0.6,
+    "micro": 0.6
+  },
+  "wear": {
+    "dents": 0.5,
+    "scratches": 0.45,
+    "scratchSpread": 1,
+    "edgeWear": 0.5,
+    "finishVariation": 0.5
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

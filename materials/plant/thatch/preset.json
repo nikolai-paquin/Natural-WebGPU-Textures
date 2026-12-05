@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "thatch",
+  "name": "Thatch",
+  "family": "plant",
+  "description": "A water-reed thatched roof: courses of reed laid up the slope, dressed into a bristling face of stalks and cut ends, weathered grey with moss.",
+  "technique": "Courses of reed",
+  "specimen": "slab",
+  "surface": {
+    "color": "#8c7a5c",
+    "roughness": 0.92
+  },
+  "structure": {
+    "type": "grove",
+    "kind": "thatch",
+    "scale": 3,
+    "variation": 0.5,
+    "stray": 0.3,
+    "moss": 0.2
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 1
+  },
+  "wear": {
+    "dust": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

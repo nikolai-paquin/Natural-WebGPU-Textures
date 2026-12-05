@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "horn",
+  "name": "Horn",
+  "family": "animal",
+  "description": "Polished horn: translucent honey-brown keratin streaked darker and paler along the grain, the streaks seen at two depths, faint growth rings across.",
+  "technique": "Layered translucent streaks",
+  "specimen": "slab",
+  "surface": {
+    "color": "#6b4a24",
+    "roughness": 0.16
+  },
+  "structure": {
+    "type": "nature",
+    "kind": "horn",
+    "scale": 2,
+    "direction": 0.25,
+    "bands": 0.7,
+    "ribs": 0.25,
+    "colors": [
+      "#1e140c",
+      "#c9a56a"
+    ]
+  },
+  "depth": {
+    "amount": 0.3,
+    "macro": 0.5,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

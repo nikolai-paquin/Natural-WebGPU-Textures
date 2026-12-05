@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "id": "rose-petal",
+  "name": "Rose Petal",
+  "family": "leaf",
+  "description": "Deep red rose petals: velvet-soft face-on, bright at their turned edges, fine veins fanning from the base.",
+  "technique": "Velvet petal",
+  "specimen": "flower",
+  "surface": {
+    "color": "#4a0410",
+    "roughness": 0.6
+  },
+  "structure": {
+    "type": "petal",
+    "veins": 0.45,
+    "translucency": 0.55,
+    "edgeColor": "#7a0814",
+    "glowColor": "#a01020",
+    "velvet": 1,
+    "centreColor": "#c8a040"
+  },
+  "behaviour": {
+    "type": "soft"
+  },
+  "response": {
+    "type": "light"
+  }
+}

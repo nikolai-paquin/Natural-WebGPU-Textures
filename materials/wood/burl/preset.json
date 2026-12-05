@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "burl",
+  "name": "Walnut Burl",
+  "family": "wood",
+  "description": "Walnut burl under lacquer: grain swirled round clusters of dark eyes, each ringed by its own tight rings, the figure shifting as you turn it.",
+  "technique": "Swirled growth",
+  "specimen": "slab",
+  "surface": {
+    "color": "#7a5232",
+    "roughness": 0.35
+  },
+  "structure": {
+    "type": "timber",
+    "kind": "burl",
+    "scale": 22,
+    "variation": 0.3,
+    "ringsPerUnit": 40,
+    "earlyColor": "#a06e42",
+    "lateColor": "#5e3a20",
+    "warp": 0.9,
+    "figure": 0.6,
+    "pores": 0.2,
+    "anisotropy": 0.5,
+    "finish": "lacquered"
+  },
+  "depth": {
+    "amount": 0.3
+  },
+  "wear": {
+    "finishVariation": 0.2
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

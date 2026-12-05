@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "red-brick-wall",
+  "name": "Red Brick Wall",
+  "family": "ceramic",
+  "description": "Red stock bricks in stretcher bond: each brick fired its own shade, kiln-flashed at the ends, sand-faced, with chipped arrises, set in pale lime mortar raked back so every course throws a shadow.",
+  "technique": "Bricks laid in bond",
+  "specimen": "slab",
+  "surface": {
+    "color": "#8a4130",
+    "roughness": 0.9
+  },
+  "structure": {
+    "type": "masonry",
+    "kind": "brick",
+    "scale": 7,
+    "colors": [
+      "#9a5038",
+      "#6e3428",
+      "#8c4a3a"
+    ],
+    "variation": 0.6,
+    "jointColor": "#b8ad98"
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 0.8,
+    "micro": 0.8
+  },
+  "wear": {
+    "dust": 0.15,
+    "dustColor": "#c9bba5",
+    "stains": 0.2,
+    "pitting": 0.2,
+    "pitSize": 90
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "marzipan",
+  "name": "Marzipan",
+  "family": "food",
+  "description": "Marzipan: matte, finely grainy, pressed in soft lumps, flecked with almond skin, crazed where its skin has dried.",
+  "technique": "Almond paste",
+  "specimen": "slab",
+  "surface": {
+    "color": "#ecdcb0",
+    "roughness": 0.75
+  },
+  "structure": {
+    "type": "confection",
+    "kind": "marzipan",
+    "scale": 2,
+    "grain": 0.6,
+    "cracks": 0.3,
+    "specks": 0.4
+  },
+  "depth": {
+    "amount": 0.6,
+    "macro": 1,
+    "micro": 0.8
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

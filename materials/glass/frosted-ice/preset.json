@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "frosted-ice",
+  "name": "Frosted Ice",
+  "family": "glass",
+  "description": "Ice straight from the cold: rimed in patches, wet between them, white and cloudy within.",
+  "technique": "Refracted room",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#eaf4ff",
+    "roughness": 0.12,
+    "transmission": 1,
+    "ior": 1.31,
+    "thickness": 2,
+    "attenuationColor": "#a9d2ff",
+    "attenuationDistance": 3,
+    "dispersion": 0.05
+  },
+  "structure": {
+    "type": "ice",
+    "scale": 1.6,
+    "cloud": 0.8,
+    "bubbles": 0.35,
+    "cracks": 0.3,
+    "frost": 0.85
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

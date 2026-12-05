@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "porcupine-quill",
+  "name": "Porcupine quill",
+  "family": "animal",
+  "description": "A porcupine's quills lying side by side and over each other, each a glossy tapering spine banded cream and black, sharp at the tip.",
+  "technique": "Overlapping banded cylinders",
+  "specimen": "slab",
+  "surface": {
+    "color": "#e6dcc8",
+    "roughness": 0.3
+  },
+  "structure": {
+    "type": "shell",
+    "kind": "quill",
+    "scale": 18,
+    "direction": 0.04,
+    "bands": 0.85,
+    "colors": [
+      "#16120e",
+      "#241c16"
+    ]
+  },
+  "depth": {
+    "amount": 0.8,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

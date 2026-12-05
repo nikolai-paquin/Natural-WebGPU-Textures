@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "kiwi",
+  "name": "Kiwi",
+  "family": "fruit",
+  "description": "A kiwi fruit's brown skin: lumpy and covered in short, coarse matted hairs that catch the light at the rim.",
+  "technique": "Fuzz with a sheen lobe",
+  "specimen": "fruit",
+  "surface": {
+    "color": "#7a5a32",
+    "roughness": 0.85
+  },
+  "structure": {
+    "type": "orchard",
+    "kind": "fuzz",
+    "scale": 6,
+    "hair": 1,
+    "fuzzColor": "#a88a60",
+    "colors": [
+      "#6a4a28",
+      "#3a2410"
+    ]
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

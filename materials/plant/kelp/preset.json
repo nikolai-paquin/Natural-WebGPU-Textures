@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "kelp",
+  "name": "Kelp",
+  "family": "plant",
+  "description": "Kelp washed up on wet sand: wide olive-brown blades with frilled, ruffled edges, slimy and glossy, a few gas bladders swelling them.",
+  "technique": "Wet blades",
+  "specimen": "slab",
+  "surface": {
+    "color": "#4a3814",
+    "roughness": 0.4
+  },
+  "structure": {
+    "type": "fungus",
+    "kind": "kelp",
+    "scale": 2,
+    "variation": 0.5,
+    "frill": 0.6,
+    "bladders": 0.3,
+    "colors": [
+      "#7a6420",
+      "#ffffff",
+      "#6e604c"
+    ]
+  },
+  "depth": {
+    "amount": 0.8,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

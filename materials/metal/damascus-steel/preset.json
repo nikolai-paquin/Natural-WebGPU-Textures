@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "damascus-steel",
+  "name": "Damascus Steel",
+  "family": "metal",
+  "description": "Pattern-welded steel, forged and etched: bright and dark layers folding and swirling over the blade, the dark ones etched matte and a hair lower.",
+  "technique": "Folded, etched layers",
+  "specimen": "slab",
+  "surface": {
+    "color": "#b7babd",
+    "roughness": 0.2,
+    "metalness": 1
+  },
+  "structure": {
+    "type": "metal",
+    "damascus": 1,
+    "damascusSize": 20,
+    "brush": 0.15,
+    "brushScale": 800
+  },
+  "depth": {
+    "amount": 0.35,
+    "macro": 0.2,
+    "micro": 0.45
+  },
+  "wear": {
+    "scratches": 0.15,
+    "edgeWear": 0.4,
+    "finishVariation": 0.2
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

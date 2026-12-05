@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "maple",
+  "name": "Figured Maple",
+  "family": "wood",
+  "description": "Hard maple, lacquered: pale cream, closed-pored, with curly fiddleback bands across the grain and a scatter of bird's-eye dimples.",
+  "technique": "Curl and bird's-eye figure",
+  "specimen": "slab",
+  "surface": {
+    "color": "#e0c49a",
+    "roughness": 0.4,
+    "clearcoat": 0.6,
+    "clearcoatRoughness": 0.12
+  },
+  "structure": {
+    "type": "lumber",
+    "kind": "plank",
+    "scale": 6,
+    "rings": 18,
+    "variation": 0.35,
+    "colors": [
+      "#c49e6c",
+      "#d8b07a",
+      "#5a3a1e"
+    ],
+    "pores": 0.05,
+    "rays": 0.25,
+    "curl": 0.75,
+    "eyes": 0.2
+  },
+  "depth": {
+    "amount": 0.3,
+    "macro": 0.25,
+    "micro": 0.8
+  },
+  "wear": {
+    "finishVariation": 0.2,
+    "scratches": 0.06,
+    "edgeWear": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "id": "green-leaf",
+  "name": "Green Leaf",
+  "family": "leaf",
+  "description": "A fresh leaf: raised pale veins, a waxy shine, glowing yellow-green where light comes through from behind.",
+  "technique": "Veins and thin-sheet light",
+  "specimen": "leaf",
+  "surface": {
+    "color": "#1d4c10",
+    "roughness": 0.42,
+    "clearcoat": 0.35,
+    "clearcoatRoughness": 0.25
+  },
+  "structure": {
+    "type": "leaf",
+    "veins": 0.7,
+    "translucency": 0.8,
+    "edgeColor": "#386a1a",
+    "veinColor": "#7aa848",
+    "glowColor": "#a0c830"
+  },
+  "behaviour": {
+    "type": "soft"
+  },
+  "response": {
+    "type": "light"
+  }
+}

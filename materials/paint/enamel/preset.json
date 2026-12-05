@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "enamel",
+  "name": "Vitreous Enamel",
+  "family": "paint",
+  "description": "Translucent blue enamel fused over engine-turned silver: the guilloch\u00e9 ground glinting through it as the light moves, deeper blue in the grooves.",
+  "technique": "Fired glass on metal",
+  "specimen": "slab",
+  "surface": {
+    "color": "#1f4fb8",
+    "roughness": 0.05
+  },
+  "structure": {
+    "type": "coating",
+    "kind": "enamel",
+    "scale": 1.2,
+    "ground": 0.9,
+    "ripple": 0.4,
+    "colors": [
+      "#e4e4e6",
+      "#1b1c1e"
+    ]
+  },
+  "depth": {
+    "amount": 0.25,
+    "macro": 0.5,
+    "micro": 0.4
+  },
+  "wear": {
+    "chips": 0.06,
+    "scratches": 0.04
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "id": "snake-skin",
+  "name": "Snake Skin",
+  "family": "animal",
+  "description": "Small smooth keeled snake scales overlapping along the body, satin rather than glossy, banded dark and pale.",
+  "technique": "Keeled scale relief",
+  "specimen": "knot",
+  "surface": {
+    "color": "#b39a6a",
+    "roughness": 0.42
+  },
+  "structure": {
+    "type": "scales",
+    "scale": 1.7,
+    "shape": "keeled",
+    "irregularity": 0.45,
+    "flow": 0.1,
+    "dome": 0.55,
+    "keel": 0.35,
+    "ridges": 0,
+    "rings": 0,
+    "crenulation": 0,
+    "margin": 0.15,
+    "edge": 0.6,
+    "film": 0.15,
+    "silver": 0,
+    "backColor": "#8a7448",
+    "patches": 0.6,
+    "patchColor": "#3a2a1c",
+    "patchScale": 0.8,
+    "bands": 0.85,
+    "belly": 0.8,
+    "stretch": 0.8,
+    "scars": 0.4,
+    "tilt": 0.5
+  },
+  "depth": {
+    "amount": 0.45
+  },
+  "wear": {
+    "finishVariation": 0.3
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

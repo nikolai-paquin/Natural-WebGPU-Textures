@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "sea-salt",
+  "name": "Sea Salt",
+  "family": "food",
+  "description": "Flaky sea salt: thin broken flakes and hollow square pyramids stepped down toward their middles, white, glinting at their steps.",
+  "technique": "Hopper crystals and flakes",
+  "specimen": "slab",
+  "surface": {
+    "color": "#f2f2f0",
+    "roughness": 0.2
+  },
+  "structure": {
+    "type": "pantry",
+    "kind": "flakes",
+    "scale": 6,
+    "hoppers": 0.55,
+    "sparkle": 0.7,
+    "translucency": 0.5
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

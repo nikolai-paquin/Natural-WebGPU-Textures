@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "soapstone",
+  "name": "Soapstone",
+  "family": "stone",
+  "description": "Honed soapstone: soft talc schist, dark grey-green with paler cloudy veins, smooth and waxy to the eye, with shallow scratches and a few rubbed edges.",
+  "technique": "Soft talc stone",
+  "specimen": "slab",
+  "surface": {
+    "color": "#4e5651",
+    "roughness": 0.55,
+    "sheen": 0.35,
+    "sheenColor": "#8a948e",
+    "sheenRoughness": 0.5
+  },
+  "structure": {
+    "type": "stone",
+    "scale": 1.3,
+    "veins": 0.55,
+    "veinColor": "#7f8a84",
+    "warp": 0.8,
+    "layers": 0.2,
+    "translucency": 0.1,
+    "polish": 0.2
+  },
+  "depth": {
+    "amount": 0.4,
+    "macro": 0.3,
+    "micro": 0.4
+  },
+  "wear": {
+    "scratches": 0.35,
+    "scratchSpread": 0.8,
+    "edgeWear": 0.35,
+    "finishVariation": 0.4
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

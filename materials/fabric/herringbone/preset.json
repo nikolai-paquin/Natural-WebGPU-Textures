@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "herringbone",
+  "name": "Herringbone",
+  "family": "fabric",
+  "description": "Charcoal and grey wool suiting in a 2/2 twill whose diagonal turns back every twelve yarns, so the cloth is striped with soft chevrons; heathered, a little hairy.",
+  "technique": "Woven threads",
+  "specimen": "drape",
+  "surface": {
+    "color": "#4a4845",
+    "roughness": 0.9,
+    "sheen": 0.5,
+    "sheenColor": "#77726a",
+    "sheenRoughness": 0.65
+  },
+  "structure": {
+    "type": "loom",
+    "pattern": "twill",
+    "over": 2,
+    "under": 2,
+    "threadsPerUnit": 170,
+    "reverse": 24,
+    "warpColor": "#34322f",
+    "weftColor": "#6f6a62",
+    "fleckColor": "#5f5a53",
+    "relief": 0.6,
+    "twist": 0.45,
+    "irregularity": 0.3,
+    "variation": 0.6,
+    "fuzz": 0.45,
+    "fuzzLength": 0.15,
+    "lustre": 0.04,
+    "crumple": 0.15,
+    "sag": 0.45
+  },
+  "wear": {
+    "pilling": 0.08
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "cobblestone",
+  "name": "Cobblestone",
+  "family": "stone",
+  "description": "Granite setts in courses that sag and swing across a street: each sett split to its own length, its top worn smooth and polished by wheels, the deep joints packed with dark grit.",
+  "technique": "Setts laid in courses",
+  "specimen": "slab",
+  "surface": {
+    "color": "#7d7a76",
+    "roughness": 0.75
+  },
+  "structure": {
+    "type": "masonry",
+    "kind": "sett",
+    "colors": [
+      "#8c867e",
+      "#6a6663",
+      "#9a8f84"
+    ],
+    "variation": 0.6,
+    "dome": 0.8,
+    "worn": 0.7,
+    "length": 1.4
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.7
+  },
+  "wear": {
+    "dust": 0.2,
+    "dustColor": "#8f8576",
+    "stains": 0.3,
+    "stainColor": "#2e2b27"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

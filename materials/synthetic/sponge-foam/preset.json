@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "sponge-foam",
+  "name": "Sponge",
+  "family": "synthetic",
+  "description": "A kitchen sponge: coarse yellow foam with round pores of many sizes, from wide holes to pinpricks, the walls between them porous in turn.",
+  "technique": "Coarse-pored foam",
+  "specimen": "slab",
+  "surface": {
+    "color": "#e6c23a",
+    "roughness": 0.9
+  },
+  "structure": {
+    "type": "polymer",
+    "kind": "sponge",
+    "scale": 7,
+    "open": 0.65,
+    "spread": 0.6,
+    "colors": [
+      "#7a5a10",
+      "#ffffff"
+    ]
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 0.4,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "soft"
+  },
+  "response": {
+    "type": "press"
+  }
+}

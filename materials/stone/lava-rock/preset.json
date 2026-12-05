@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "lava-rock",
+  "name": "Lava Rock",
+  "family": "stone",
+  "description": "Pahoehoe lava gone cold: its glassy black skin dragged into ropes bowed downstream, broken gas bubbles, rusty oxidised patches, glinting where the light catches the glass.",
+  "technique": "Ropy skin and vesicles",
+  "specimen": "slab",
+  "surface": {
+    "color": "#262426",
+    "roughness": 0.5
+  },
+  "structure": {
+    "type": "terrain",
+    "kind": "lava",
+    "scale": 2,
+    "direction": 0.03,
+    "ropes": 0.8,
+    "vesicles": 0.55,
+    "oxide": 0.2,
+    "colors": [
+      "#6a3020",
+      "#5a5a5e"
+    ],
+    "sparkle": 0.5
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.8
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

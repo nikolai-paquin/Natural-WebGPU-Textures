@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "acrylic",
+  "name": "Acrylic",
+  "family": "glass",
+  "description": "Cast acrylic sheet: water-clear, a little softer and lower in index than glass, so it bends the room less and shows no green; fine hairline scratches from wiping, a few swirls, dust settling on it.",
+  "technique": "Clear cast sheet",
+  "specimen": "slab",
+  "surface": {
+    "color": "#ffffff",
+    "roughness": 0.02,
+    "transmission": 1,
+    "ior": 1.49,
+    "thickness": 1.5,
+    "attenuationColor": "#f6f8f8",
+    "attenuationDistance": 20,
+    "dispersion": 0.12
+  },
+  "structure": {
+    "type": "glass",
+    "scale": 2,
+    "bubbles": 0.01,
+    "frost": 0.03
+  },
+  "depth": {
+    "amount": 0.15,
+    "macro": 0.2,
+    "micro": 0.6
+  },
+  "wear": {
+    "scratches": 0.35,
+    "scratchSpread": 0.8,
+    "dust": 0.2,
+    "finishVariation": 0.2
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "mushroom-cap",
+  "name": "Fly Agaric Cap",
+  "family": "plant",
+  "description": "A fly agaric's cap: glossy scarlet skin, orange toward the margin, slightly sticky, scattered with broken white warts of every size.",
+  "technique": "Veil warts",
+  "specimen": "mushroom",
+  "surface": {
+    "color": "#c41a0e",
+    "roughness": 0.45
+  },
+  "structure": {
+    "type": "fungus",
+    "kind": "cap",
+    "scale": 5,
+    "variation": 0.5,
+    "warts": 0.6
+  },
+  "depth": {
+    "amount": 0.8,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

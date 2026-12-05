@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "alabaster",
+  "name": "Alabaster",
+  "family": "stone",
+  "description": "Alabaster, honed soft: milky white with faint warm clouds and veins, light glowing through it as through wax.",
+  "technique": "Translucent stone",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#e7ddcc",
+    "roughness": 0.45
+  },
+  "structure": {
+    "type": "stone",
+    "scale": 1.2,
+    "veins": 0.5,
+    "veinColor": "#b8a487",
+    "warp": 0.9,
+    "polish": 0.1,
+    "subsurface": 0.7,
+    "translucency": 0.75,
+    "bands": 0.25,
+    "bandColor": "#d9c8ac"
+  },
+  "depth": {
+    "amount": 0.25,
+    "macro": 0.1,
+    "micro": 0.5
+  },
+  "wear": {
+    "finishVariation": 0.3,
+    "chips": 0.05,
+    "pitting": 0.05,
+    "pitSize": 200
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

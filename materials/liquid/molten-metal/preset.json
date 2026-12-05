@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "molten-metal",
+  "name": "Molten Metal",
+  "family": "liquid",
+  "description": "Metal melted in a dark crucible dish, glowing orange by its heat under a cooling crust that cracks and burns brighter where it is stirred.",
+  "technique": "Height-field pool",
+  "specimen": "pool",
+  "surface": {
+    "color": "#3a2c24",
+    "roughness": 0.25,
+    "metalness": 0.6,
+    "emissiveIntensity": 1.2
+  },
+  "structure": {
+    "type": "molten",
+    "scale": 5,
+    "temperature": 1400,
+    "crust": 0.55,
+    "glow": 0.6
+  },
+  "behaviour": {
+    "type": "viscous",
+    "viscosity": 0.55,
+    "waveSpeed": 0.4,
+    "surfaceTension": 0.5
+  },
+  "response": {
+    "type": "stir"
+  }
+}

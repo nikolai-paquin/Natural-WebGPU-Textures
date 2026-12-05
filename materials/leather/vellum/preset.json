@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "vellum",
+  "name": "Vellum",
+  "family": "leather",
+  "description": "Calfskin vellum: smooth and cream, a faint follicle pattern and soft blotches, light carried a little through it.",
+  "technique": "Prepared calfskin",
+  "specimen": "card",
+  "surface": {
+    "color": "#e8dcc0",
+    "roughness": 0.55,
+    "sheen": 0.3,
+    "sheenColor": "#f6eedc",
+    "sheenRoughness": 0.5
+  },
+  "structure": {
+    "type": "leather",
+    "grain": 0.12,
+    "grainSize": 70,
+    "creases": 0.15,
+    "pores": 0.25,
+    "polish": 0.1,
+    "mottle": 0.5,
+    "mottleColor": "#c8b28a",
+    "translucency": 0.6
+  },
+  "depth": {
+    "amount": 0.35,
+    "macro": 0.6,
+    "micro": 0.5
+  },
+  "wear": {
+    "finishVariation": 0.2
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "jersey",
+  "name": "Jersey",
+  "family": "fabric",
+  "description": "Heather-grey cotton jersey, as a T-shirt is: fine single-knit stockinette in columns of small V stitches, soft, a little crumpled and limp.",
+  "technique": "Machine knitted",
+  "specimen": "drape",
+  "surface": {
+    "color": "#8e8f91",
+    "roughness": 0.9,
+    "sheen": 0.3,
+    "sheenColor": "#76777a",
+    "sheenRoughness": 0.7
+  },
+  "structure": {
+    "type": "weave",
+    "pattern": "stockinette",
+    "threadsPerUnit": 90,
+    "warpColor": "#95969a",
+    "weftColor": "#7e7f83",
+    "fleckColor": "#b5b6b8",
+    "relief": 0.7,
+    "irregularity": 0.2,
+    "twist": 0.4,
+    "variation": 0.7,
+    "fuzz": 0.25,
+    "lustre": 0.03,
+    "crumple": 0.35,
+    "sag": 0.9
+  },
+  "wear": {
+    "pilling": 0.05
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

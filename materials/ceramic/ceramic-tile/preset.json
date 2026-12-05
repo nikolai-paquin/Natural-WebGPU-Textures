@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "ceramic-tile",
+  "name": "Ceramic Tile",
+  "family": "ceramic",
+  "description": "Square glazed wall tiles in a grid: a cream glaze, each tile a shade apart and set a hair off level so the lips catch the light, cushioned edges, narrow grout lines.",
+  "technique": "Glazed tiles on a grid",
+  "specimen": "slab",
+  "surface": {
+    "color": "#e7e0d1",
+    "roughness": 0.12
+  },
+  "structure": {
+    "type": "masonry",
+    "kind": "tile",
+    "colors": [
+      "#ece6d8",
+      "#dfd6c4",
+      "#e4dccb"
+    ],
+    "variation": 0.4,
+    "jointColor": "#bdb6a8"
+  },
+  "depth": {
+    "amount": 0.6,
+    "macro": 0.6,
+    "micro": 0.3
+  },
+  "wear": {
+    "dust": 0.05,
+    "stains": 0.08,
+    "stainColor": "#6a604e"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

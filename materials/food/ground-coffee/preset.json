@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "ground-coffee",
+  "name": "Ground Coffee",
+  "family": "food",
+  "description": "Freshly ground coffee: coarse particles each its own roast, heaped, a few caked clumps, a scoop's smooth pressed hollow with a raised rim.",
+  "technique": "Coarse powder and a scoop",
+  "specimen": "slab",
+  "surface": {
+    "color": "#3a2418",
+    "roughness": 0.85
+  },
+  "structure": {
+    "type": "pantry",
+    "kind": "powder",
+    "scale": 3,
+    "grain": 0.85,
+    "clumps": 0.4,
+    "scoop": 0.6,
+    "colors": [
+      "#24140c",
+      "#6a4a30"
+    ]
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

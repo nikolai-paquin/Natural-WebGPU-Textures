@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "id": "raku",
+  "name": "Raku",
+  "family": "ceramic",
+  "description": "Raku ware: white crackle glaze with smoke-blackened cracks, patches of iridescent copper lustre, and bare clay burnt black by the reduction.",
+  "technique": "Smoked crackle, lustre film",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#e9e5dc",
+    "roughness": 0.14
+  },
+  "structure": {
+    "type": "glaze",
+    "bodyColor": "#6e5a4c",
+    "coat": 0.8,
+    "opacity": 0.85,
+    "pooling": 0.4,
+    "thinEdges": 0.5,
+    "crackle": 1,
+    "crackleSize": 5,
+    "crackleColor": "#0d0b0a",
+    "lustre": 0.6,
+    "lustreColor": "#8a5a3c",
+    "bare": 0.3,
+    "smoke": 0.9,
+    "pinholes": 0.25,
+    "grog": 0.35,
+    "grogSize": 60,
+    "grit": 0.6,
+    "scale": 1.4
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 0.2,
+    "micro": 0.8
+  },
+  "wear": {
+    "finishVariation": 0.3,
+    "chips": 0.1,
+    "pitting": 0.15,
+    "pitSize": 120
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

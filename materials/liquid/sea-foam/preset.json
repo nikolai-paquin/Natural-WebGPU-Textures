@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "sea-foam",
+  "name": "Sea Foam",
+  "family": "liquid",
+  "description": "Foam left on the shore: bubbles of every size packed together, white at their rims and clear in their middles, thin-film colours on the larger ones, thinning to dark water between rafts, brown scum and sand in it.",
+  "technique": "Packed bubbles",
+  "specimen": "slab",
+  "surface": {
+    "color": "#eef0ee",
+    "roughness": 0.2
+  },
+  "structure": {
+    "type": "marine",
+    "kind": "foam",
+    "scale": 6,
+    "variation": 0.5,
+    "bubbles": 0.6,
+    "gaps": 0.4,
+    "film": 0.5,
+    "scum": 0.3,
+    "disorder": 0.85
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

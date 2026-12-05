@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "verdigris-bronze",
+  "name": "Verdigris Bronze",
+  "family": "metal",
+  "description": "Old bronze under a matte blue-green verdigris, the metal worn bare on its raised parts and edges.",
+  "technique": "Patina over metal",
+  "specimen": "knot",
+  "surface": {
+    "color": "#b08a52",
+    "roughness": 0.35,
+    "metalness": 1
+  },
+  "structure": {
+    "type": "metal",
+    "hammer": 0.45,
+    "hammerSize": 4,
+    "tarnish": 0.4,
+    "patina": 0.75,
+    "patinaColor": "#3f8a78"
+  },
+  "depth": {
+    "amount": 0.6,
+    "macro": 0.6,
+    "micro": 0.6
+  },
+  "wear": {
+    "edgeWear": 0.6,
+    "dust": 0.2,
+    "pitting": 0.3,
+    "stains": 0.2
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "zebra-hide",
+  "name": "Zebra hide",
+  "family": "animal",
+  "description": "Short, close zebra hair: bold black stripes on white, wavering, forking and joining as they run. Drag across it to brush it.",
+  "technique": "Shell fur, warped-sine stripes",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#ece6da",
+    "roughness": 0.6
+  },
+  "structure": {
+    "type": "fur",
+    "length": 0.04,
+    "density": 72,
+    "thickness": 0.85,
+    "clumping": 0.05,
+    "stiffness": 0.85,
+    "rootColor": "#d6cebe",
+    "tipColor": "#f0ebe0",
+    "guard": 0.02,
+    "pattern": "zebra",
+    "patternColor": "#121010",
+    "patternScale": 2.2
+  },
+  "behaviour": {
+    "type": "soft"
+  },
+  "response": {
+    "type": "brush"
+  }
+}

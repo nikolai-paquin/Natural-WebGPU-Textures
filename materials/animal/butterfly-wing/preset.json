@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "butterfly-wing",
+  "name": "Butterfly Wing",
+  "family": "animal",
+  "description": "A morpho's wing seen close: rows of tiny overlapping scales, structural blue bright face-on and darkening as it turns, dark veins, patches where scales have rubbed off to the grey membrane.",
+  "technique": "Scale rows, structural blue",
+  "specimen": "card",
+  "surface": {
+    "color": "#141a2e",
+    "roughness": 0.35
+  },
+  "structure": {
+    "type": "nature",
+    "kind": "wing",
+    "scale": 70,
+    "iridescence": 1,
+    "hue": 0.3,
+    "direction": 0.13,
+    "loss": 0.3,
+    "colors": [
+      "#5a5048",
+      "#141210"
+    ]
+  },
+  "depth": {
+    "amount": 0.35,
+    "macro": 0.6,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

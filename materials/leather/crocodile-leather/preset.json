@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "crocodile-leather",
+  "name": "Crocodile Leather",
+  "family": "leather",
+  "description": "Glazed crocodile: rows of near-square tiles, raised and polished in the middle, deep dark grooves between them.",
+  "technique": "Embossed tiles",
+  "specimen": "card",
+  "surface": {
+    "color": "#4a3220",
+    "roughness": 0.45,
+    "clearcoat": 0.3,
+    "clearcoatRoughness": 0.2
+  },
+  "structure": {
+    "type": "leather",
+    "grain": 0.25,
+    "grainSize": 90,
+    "creases": 0.3,
+    "pores": 0.2,
+    "polish": 0.5,
+    "tiles": 1,
+    "tileSize": 6,
+    "tileRound": 0.25,
+    "tileWear": 0.6
+  },
+  "depth": {
+    "amount": 0.55,
+    "macro": 1,
+    "micro": 0.5
+  },
+  "wear": {
+    "edgeWear": 0.3
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

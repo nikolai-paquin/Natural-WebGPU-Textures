@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "damask",
+  "name": "Damask",
+  "family": "fabric",
+  "description": "Ivory linen damask: one yarn colour throughout, the floral figure woven weft-faced in a warp-faced satin, so it shows only as the light turns on its floats.",
+  "technique": "Woven threads",
+  "specimen": "drape",
+  "surface": {
+    "color": "#e3d9c6",
+    "roughness": 0.55
+  },
+  "structure": {
+    "type": "loom",
+    "pattern": "satin",
+    "over": 4,
+    "under": 1,
+    "threadsPerUnit": 240,
+    "warpColor": "#e6dcc9",
+    "weftColor": "#d9ccb4",
+    "figure": "floral",
+    "figureScale": 2.6,
+    "relief": 0.3,
+    "twist": 0.25,
+    "irregularity": 0.3,
+    "variation": 0.08,
+    "lustre": 0.6,
+    "crumple": 0.2,
+    "pressed": 0.35,
+    "sag": 0.5
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

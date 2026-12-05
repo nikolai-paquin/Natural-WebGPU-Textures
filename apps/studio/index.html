@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>Natural Textures Studio</title>
+    <meta name="description" content="Natural materials for the web: light, touchable, real. An open-source WebGL material engine." />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#stage">Skip to the specimen</a>
+    <nav class="list" aria-label="Materials" id="nav">
+      <p class="mark"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="2.5" width="11" height="11" rx="2"/><path d="M2.5 6.2h11M2.5 9.8h11M6.2 2.5v11M9.8 2.5v11" opacity=".55"/></svg>Natural Textures <span>Studio</span></p>
+      <input class="filter" id="filter" type="search" placeholder="Filter materials" aria-label="Filter materials" autocomplete="off" spellcheck="false" />
+      <label class="exact-only" title="Only materials whose exported maps hold them faithfully, seen face on"><input type="checkbox" id="exact-only" /><span>Exports exactly</span><span class="count" id="exact-count"></span></label>
+      <div id="list"></div>
+      <p class="empty none-found" id="none-found" hidden>No material matches</p>
+    </nav>
+    <p class="wordmark" aria-hidden="true">Natural Textures</p>
+    <main>
+      <div class="stage" id="stage" role="img" aria-label="The chosen material on a specimen. Move the pointer to move the light; drag to turn it."></div>
+      <section class="label" id="label" aria-live="polite"></section>
+    </main>
+    <aside class="inspector" id="inspector" aria-label="Inspector">
+      <button class="handle" id="sheet" type="button" aria-expanded="false" aria-controls="panel"><span>Inspector</span><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10l4-4 4 4"/></svg></button>
+      <div class="panel" id="panel"></div>
+    </aside>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

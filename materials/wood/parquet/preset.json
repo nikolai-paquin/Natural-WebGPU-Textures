@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "parquet",
+  "name": "Herringbone Parquet",
+  "family": "wood",
+  "description": "Oak parquet in herringbone: blocks each their own piece of oak, small gaps, lippage, the lacquer worn dull where people walk.",
+  "technique": "Herringbone blocks",
+  "specimen": "slab",
+  "surface": {
+    "color": "#c8955a",
+    "roughness": 0.35,
+    "clearcoat": 0.55,
+    "clearcoatRoughness": 0.15
+  },
+  "structure": {
+    "type": "lumber",
+    "kind": "parquet",
+    "scale": 7,
+    "rings": 26,
+    "variation": 0.6,
+    "colors": ["#9a6634", "#8a5a32", "#1a120c"],
+    "pores": 0.5,
+    "rays": 0.35,
+    "gaps": 0.5,
+    "wear": 0.45,
+    "bevel": 0.4
+  },
+  "depth": {
+    "amount": 0.4,
+    "macro": 0.6,
+    "micro": 0.8
+  },
+  "wear": {
+    "scratches": 0.15,
+    "dust": 0.1,
+    "dents": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

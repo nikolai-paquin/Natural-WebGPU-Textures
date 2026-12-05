@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "cork",
+  "name": "Cork",
+  "family": "plant",
+  "description": "Cork board: granules of cork bark pressed together, each its own shade of tan, pierced by the dark pores of the bark's lenticels.",
+  "technique": "Pressed bark granules",
+  "specimen": "slab",
+  "surface": {
+    "color": "#a87a4a",
+    "roughness": 0.92
+  },
+  "structure": {
+    "type": "timber",
+    "kind": "cork",
+    "scale": 26,
+    "cracks": 0.5,
+    "ash": 0.3,
+    "variation": 0.45,
+    "accentColor": "#dcbc8c",
+    "deepColor": "#3a2414"
+  },
+  "depth": {
+    "amount": 0.8
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

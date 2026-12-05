@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "rice",
+  "name": "Rice",
+  "family": "food",
+  "description": "Long-grain white rice: translucent grains lying every way in layers, a chalky core in some, the germ's small notch at one end.",
+  "technique": "Packed grains",
+  "specimen": "slab",
+  "surface": {
+    "color": "#ece8de",
+    "roughness": 0.35
+  },
+  "structure": {
+    "type": "pantry",
+    "kind": "grains",
+    "scale": 7,
+    "elongation": 0.65,
+    "taper": 0,
+    "germ": 0.5,
+    "translucency": 0.45
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

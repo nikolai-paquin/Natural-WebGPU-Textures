@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "id": "ink-in-water",
+  "name": "Ink in Water",
+  "family": "liquid",
+  "description": "Drops of blue-black ink sinking through clear water, the plumes widening as they fall and breaking into slow curling tendrils.",
+  "technique": "Marched plumes",
+  "specimen": "pool",
+  "surface": {
+    "color": "#d8e4e6",
+    "roughness": 0.02,
+    "ior": 1.33,
+    "attenuationColor": "#bfe0dc",
+    "attenuationDistance": 1.4
+  },
+  "structure": {
+    "type": "fluid",
+    "kind": "ink",
+    "scale": 3,
+    "ripples": 0.3,
+    "plume": 0.55,
+    "floorColor": "#e2dccb",
+    "inkColor": "#1a2a6e"
+  },
+  "behaviour": {
+    "type": "viscous",
+    "viscosity": 0.35,
+    "waveSpeed": 0.5,
+    "surfaceTension": 0.4
+  },
+  "response": {
+    "type": "stir"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "shagreen",
+  "name": "Shagreen",
+  "family": "leather",
+  "description": "Shagreen, ray skin leather: close-packed round calcified beads of mixed sizes with a few large crown beads, dyed sea green and sanded so each bead's top shows white through the dye that stays in the gaps.",
+  "technique": "Sanded beads under dye",
+  "specimen": "card",
+  "surface": {
+    "color": "#2e6a52",
+    "roughness": 0.6
+  },
+  "structure": {
+    "type": "reptile",
+    "kind": "shagreen",
+    "scale": 28,
+    "variation": 0.5,
+    "sanding": 0.6,
+    "crown": 0.45,
+    "dye": 0.6
+  },
+  "depth": {
+    "amount": 0.6,
+    "macro": 1,
+    "micro": 1
+  },
+  "wear": {
+    "scratches": 0.15,
+    "edgeWear": 0.2
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

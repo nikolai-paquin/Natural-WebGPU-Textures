@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "tide-pool",
+  "name": "Tide Pool",
+  "family": "weather",
+  "description": "A rock pool left by the tide: clear water in a hollow of rock, green weed and pink coralline crust below the surface, barnacles crusting the rock above it.",
+  "technique": "Rock basin, weed and barnacles",
+  "specimen": "slab",
+  "surface": {
+    "color": "#6e6a64",
+    "roughness": 0.8
+  },
+  "structure": {
+    "type": "terrain",
+    "kind": "rock",
+    "scale": 1.2,
+    "fissures": 0.4,
+    "pits": 0.3,
+    "barnacles": 0.7,
+    "weed": 0.85,
+    "colors": [
+      "#3e5a22",
+      "#c07888"
+    ],
+    "water": 0.55,
+    "waterColor": "#7aa8a0",
+    "caustics": 0.35,
+    "damp": 0.5
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.7
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

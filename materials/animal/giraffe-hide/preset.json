@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "giraffe-hide",
+  "name": "Giraffe hide",
+  "family": "animal",
+  "description": "Short giraffe hair: chestnut patches of differing size and shape parted by a net of cream lines. Drag across it to brush it.",
+  "technique": "Shell fur, Worley-cell patches",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#ead9b8",
+    "roughness": 0.6
+  },
+  "structure": {
+    "type": "fur",
+    "length": 0.03,
+    "density": 72,
+    "thickness": 0.85,
+    "clumping": 0.05,
+    "stiffness": 0.85,
+    "rootColor": "#dccaa6",
+    "tipColor": "#efe0c2",
+    "guard": 0.02,
+    "pattern": "net",
+    "patternColor": "#7a3c14",
+    "patternScale": 2.2
+  },
+  "behaviour": {
+    "type": "soft"
+  },
+  "response": {
+    "type": "brush"
+  }
+}

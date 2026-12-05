@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "snow",
+  "name": "Snow",
+  "family": "weather",
+  "description": "Fresh snow pressed into a ball: grains bonded together, soft lumps and hollows, blue in the deepest of them, a few grains glinting.",
+  "technique": "Sintered grains",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#e4e9ef",
+    "roughness": 0.8
+  },
+  "structure": {
+    "type": "coating",
+    "kind": "snow",
+    "scale": 2.5,
+    "drift": 0.6,
+    "ripples": 0.35,
+    "sparkle": 0.7,
+    "colors": [
+      "#9ab8db",
+      "#e4e9ef"
+    ]
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.9
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

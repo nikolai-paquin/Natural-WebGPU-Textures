@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "peach",
+  "name": "Peach",
+  "family": "fruit",
+  "description": "A peach: velvety fuzz over yellow-orange skin with a deep red blush on the sunny side, flecked at its edge, and the suture down one side.",
+  "technique": "Fuzz with a sheen lobe, blush, suture",
+  "specimen": "fruit",
+  "surface": {
+    "color": "#eeaa4c",
+    "roughness": 0.7
+  },
+  "structure": {
+    "type": "orchard",
+    "kind": "fuzz",
+    "scale": 10,
+    "hair": 0.25,
+    "blush": 0.85,
+    "suture": 0.7,
+    "fuzzColor": "#f8e2cc",
+    "colors": [
+      "#c43a20",
+      "#4a2a10"
+    ]
+  },
+  "depth": {
+    "amount": 0.4,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

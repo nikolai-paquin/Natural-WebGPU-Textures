@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "oyster-shell",
+  "name": "Oyster Shell",
+  "family": "fish",
+  "description": "The rough upper valve of an oyster: frilled lamellae stacked round the umbo like a stair of flaking plates, purple rays and bands, chalky white where frills have broken off, the small round holes of boring sponges, a few coiled worm tubes.",
+  "technique": "Frilled growth lamellae",
+  "specimen": "slab",
+  "surface": {
+    "color": "#9c9688",
+    "roughness": 0.85
+  },
+  "structure": {
+    "type": "marine",
+    "kind": "oyster",
+    "scale": 1.2,
+    "variation": 0.6,
+    "lamellae": 0.75,
+    "frills": 0.55,
+    "borings": 0.3,
+    "tubes": 0.35
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 1
+  },
+  "wear": {
+    "stains": 0.2
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

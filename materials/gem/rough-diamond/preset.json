@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "rough-diamond",
+  "name": "Rough Diamond",
+  "family": "gem",
+  "description": "Rough diamonds in blue-grey kimberlite: octahedra, some rounded, their frosted greasy faces pitted with trigons, a few graphite spots, glinting with fire; altered olivine nodules in the rock round them.",
+  "technique": "Octahedra in kimberlite",
+  "specimen": "slab",
+  "surface": {
+    "color": "#c8c4b8",
+    "roughness": 0.12
+  },
+  "structure": {
+    "type": "jewel",
+    "kind": "diamond",
+    "scale": 2.2,
+    "variation": 0.5,
+    "crystals": 0.6,
+    "trigons": 0.6,
+    "frost": 0.5,
+    "fire": 0.5
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.8
+  },
+  "wear": {
+    "dust": 0.15
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

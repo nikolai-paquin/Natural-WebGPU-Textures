@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "id": "studio-clay",
+  "name": "Modelling Clay",
+  "family": "stone",
+  "description": "A matte grey modelling clay: plain, even and soft, so the form and the light read on their own.",
+  "technique": "Plain PBR surface",
+  "surface": {
+    "color": "#b9b2a6",
+    "roughness": 0.86,
+    "sheen": 0.25,
+    "sheenColor": "#d8d2c8",
+    "sheenRoughness": 0.7
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

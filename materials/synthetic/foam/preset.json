@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "foam",
+  "name": "Open-Cell Foam",
+  "family": "synthetic",
+  "description": "Cut open-cell polyurethane foam: a net of pale struts round burst cells, and through each open window the struts of the cells behind, deeper and yellower.",
+  "technique": "Reticulated cells",
+  "specimen": "slab",
+  "surface": {
+    "color": "#e3cf8c",
+    "roughness": 0.85
+  },
+  "structure": {
+    "type": "polymer",
+    "kind": "foam",
+    "scale": 18,
+    "open": 0.75,
+    "colors": [
+      "#8a6e30",
+      "#ffffff"
+    ]
+  },
+  "depth": {
+    "amount": 0.9,
+    "macro": 0.3,
+    "micro": 1
+  },
+  "wear": {
+    "dust": 0.1
+  },
+  "behaviour": {
+    "type": "soft"
+  },
+  "response": {
+    "type": "press"
+  }
+}

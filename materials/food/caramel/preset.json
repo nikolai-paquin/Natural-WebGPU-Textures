@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "caramel",
+  "name": "Caramel",
+  "family": "food",
+  "description": "Soft caramel cut into squares with rounded shoulders: glossy translucent amber, paler where thin, small air bubbles held inside.",
+  "technique": "Sugar glass, cut",
+  "specimen": "slab",
+  "surface": {
+    "color": "#7a3a0c",
+    "roughness": 0.08
+  },
+  "structure": {
+    "type": "confection",
+    "kind": "caramel",
+    "scale": 3,
+    "cuts": 0.75,
+    "shards": 0,
+    "bubbles": 0.4,
+    "glow": 0.6,
+    "colors": [
+      "#d88a28",
+      "#f6e0b0",
+      "#ff9a30"
+    ]
+  },
+  "depth": {
+    "amount": 0.8,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

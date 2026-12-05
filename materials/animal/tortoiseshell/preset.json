@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "tortoiseshell",
+  "name": "Tortoiseshell",
+  "family": "animal",
+  "description": "The tortoiseshell look, as on a polished scute and the cellulose made to imitate it: clear amber with dark blotches seen at different depths through it, fine growth lines and a seam between scutes.",
+  "technique": "Two-depth mottle under a clear polish",
+  "specimen": "slab",
+  "surface": {
+    "color": "#b86c1c",
+    "roughness": 0.14
+  },
+  "structure": {
+    "type": "shell",
+    "kind": "tortoise",
+    "mottle": 0.85,
+    "seams": 0.35,
+    "growth": 0.15,
+    "colors": [
+      "#2a1206",
+      "#5a2008"
+    ]
+  },
+  "depth": {
+    "amount": 0.35,
+    "macro": 1,
+    "micro": 0.8
+  },
+  "wear": {
+    "scratches": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "velcro",
+  "name": "Hook and Loop",
+  "family": "synthetic",
+  "description": "The hook side of hook-and-loop tape: stiff glossy nylon hooks standing thick over a dark woven backing, each curled its own way, paler at their crowns.",
+  "technique": "Woven monofilament hooks",
+  "specimen": "slab",
+  "surface": {
+    "color": "#2a2b2e",
+    "roughness": 0.35
+  },
+  "structure": {
+    "type": "technical",
+    "kind": "velcro",
+    "scale": 6,
+    "loops": 0
+  },
+  "depth": {
+    "amount": 0.8,
+    "macro": 0.2,
+    "micro": 1
+  },
+  "wear": {
+    "dust": 0.15
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

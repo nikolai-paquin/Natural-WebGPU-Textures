@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "honeycomb",
+  "name": "Honeycomb",
+  "family": "food",
+  "description": "A comb of bees' wax: hexagonal cells with thin pale walls, some capped with domed wax, the rest filled with glossy amber honey to their own levels.",
+  "technique": "Wax cells and honey",
+  "specimen": "slab",
+  "surface": {
+    "color": "#b86a10",
+    "roughness": 0.04
+  },
+  "structure": {
+    "type": "confection",
+    "kind": "comb",
+    "scale": 6,
+    "capped": 0.35,
+    "fill": 0.75,
+    "walls": 0.4,
+    "glow": 0.6
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

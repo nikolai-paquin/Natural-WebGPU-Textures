@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "cotton-gauze",
+  "name": "Cotton Gauze",
+  "family": "fabric",
+  "description": "Unbleached cotton gauze: an open, sheer plain weave you can see through, its raw edges fraying into loose threads, with a stitched hem.",
+  "technique": "Woven threads",
+  "specimen": "swatch",
+  "surface": {
+    "color": "#e2dccd",
+    "roughness": 0.9
+  },
+  "structure": {
+    "type": "weave",
+    "pattern": "plain",
+    "threadsPerUnit": 70,
+    "warpColor": "#e4ddcd",
+    "weftColor": "#dcd5c4",
+    "relief": 0.5,
+    "irregularity": 1,
+    "twist": 0.3,
+    "variation": 0.25,
+    "fuzz": 0.3,
+    "fuzzLength": 0.3,
+    "lustre": 0.03,
+    "crumple": 0.6,
+    "openness": 0.55,
+    "translucency": 0.5,
+    "fray": 0.45,
+    "hem": 0.35,
+    "sag": 0.7
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "tundra",
+  "name": "Tundra",
+  "family": "plant",
+  "description": "Arctic tundra in autumn: frost-heaved polygons, their troughs wet with moss and cotton-grass, their middles drier with pale reindeer lichen, dwarf shrubs turning russet with a few berries, and stones churned up and crusted with lichen, all over dark peat.",
+  "technique": "Low mat of moss, lichen and shrubs",
+  "specimen": "slab",
+  "surface": {
+    "color": "#5c6434",
+    "roughness": 0.8
+  },
+  "structure": {
+    "type": "litter",
+    "kind": "tundra",
+    "scale": 4,
+    "variation": 0.6,
+    "lichen": 0.4,
+    "moss": 0.6,
+    "shrubs": 0.5,
+    "cotton": 0.12,
+    "colors": [
+      "#b4b49a",
+      "#6a3222"
+    ]
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "hoarfrost",
+  "name": "Hoarfrost",
+  "family": "weather",
+  "description": "Hoarfrost after a clear cold night: feathery ice crystals grown out from dark frozen ground, each a spine with barbs, white and glinting.",
+  "technique": "Feather crystals over the ground",
+  "specimen": "slab",
+  "surface": {
+    "color": "#eef4fa",
+    "roughness": 0.5
+  },
+  "structure": {
+    "type": "frozen",
+    "kind": "hoarfrost",
+    "scale": 8,
+    "needles": 0.6,
+    "cover": 0.75,
+    "colors": [
+      "#2e2218",
+      "#a8c0d8"
+    ],
+    "sparkle": 0.9,
+    "translucency": 0.3
+  },
+  "depth": {
+    "amount": 0.9,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

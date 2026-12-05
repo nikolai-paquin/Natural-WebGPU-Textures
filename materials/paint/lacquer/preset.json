@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "lacquer",
+  "name": "Lacquer",
+  "family": "paint",
+  "description": "Black urushi lacquer levelled and polished to a deep mirror, gold flakes far down in it, faint polishing marks, the edges rubbed through to the red undercoat.",
+  "technique": "Polished coats",
+  "specimen": "slab",
+  "surface": {
+    "color": "#120c0a",
+    "roughness": 0.06
+  },
+  "structure": {
+    "type": "coating",
+    "kind": "lacquer",
+    "scale": 3,
+    "marks": 0.35,
+    "flakes": 0.45,
+    "flakeDepth": 0.6,
+    "sparkle": 0.7,
+    "colors": [
+      "#8e1f14",
+      "#d9b25c"
+    ]
+  },
+  "depth": {
+    "amount": 0.25,
+    "macro": 0.5,
+    "micro": 0.6
+  },
+  "wear": {
+    "edgeWear": 0.7,
+    "scratches": 0.05
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

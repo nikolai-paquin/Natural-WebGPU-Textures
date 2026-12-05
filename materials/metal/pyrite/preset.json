@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "pyrite",
+  "name": "Pyrite",
+  "family": "metal",
+  "description": "A druse of pyrite cubes on dark shale: interpenetrating cubes of many sizes, each face finely striated and the striations of neighbouring faces crossed, a blue tarnish on some faces, brown limonite where it has weathered.",
+  "technique": "Striated cube druse",
+  "specimen": "slab",
+  "surface": {
+    "color": "#cbb062",
+    "roughness": 0.22
+  },
+  "structure": {
+    "type": "mineral",
+    "kind": "pyrite",
+    "scale": 2.2,
+    "variation": 0.6,
+    "crystals": 0.75,
+    "striations": 0.75,
+    "tarnish": 0.3,
+    "rust": 0.25
+  },
+  "depth": {
+    "amount": 0.85,
+    "macro": 1,
+    "micro": 0.8
+  },
+  "wear": {
+    "dust": 0.15,
+    "chips": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

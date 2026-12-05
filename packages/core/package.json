@@ -1,0 +1,517 @@
+{
+  "name": "@natural-textures/core",
+  "version": "0.1.0",
+  "description": "A WebGPU engine for natural materials: a museum stage, material presets and picture relief, with woven cloth, stone, wood, metal, glass, wax, liquids, organics, fur, paper and leather, clay and glaze, gems and shell, textiles (corduroy, felt, lace, sequins, embroidery, quilting, terry), timber and plant surfaces, carved relief panels, words and logos as relief (mark), and one material growing over another (blend: rust, moss, frost, gold leaf, paint), in entries of their own.",
+  "license": "MIT",
+  "keywords": [
+    "webgpu",
+    "three.js",
+    "texture",
+    "material",
+    "shader",
+    "pbr",
+    "cloth"
+  ],
+  "repository": { "type": "git", "url": "git+https://github.com/nikolai-paquin/Natural-WebGPU-Textures.git", "directory": "packages/core" },
+  "homepage": "https://github.com/nikolai-paquin/Natural-WebGPU-Textures#readme",
+  "bugs": "https://github.com/nikolai-paquin/Natural-WebGPU-Textures/issues",
+  "type": "module",
+  "sideEffects": [
+    "./dist/fabric.js",
+    "./dist/solid.js",
+    "./dist/lucent.js",
+    "./dist/organic.js",
+    "./dist/liquid.js",
+    "./dist/fur.js",
+    "./dist/sheet.js",
+    "./dist/ceramic.js",
+    "./dist/gem.js",
+    "./dist/textile.js",
+    "./dist/timber.js",
+    "./dist/coating.js",
+    "./dist/nature.js",
+    "./dist/masonry.js",
+    "./dist/metalwork.js",
+    "./dist/loom.js",
+    "./dist/hide.js",
+    "./dist/shell.js",
+    "./dist/orchard.js",
+    "./dist/foliage.js",
+    "./dist/terrain.js",
+    "./dist/litter.js",
+    "./dist/frozen.js",
+    "./dist/bakery.js",
+    "./dist/confection.js",
+    "./dist/pantry.js",
+    "./dist/technical.js",
+    "./dist/polymer.js",
+    "./dist/interior.js",
+    "./dist/cordage.js",
+    "./dist/fungus.js",
+    "./dist/grove.js",
+    "./dist/lumber.js",
+    "./dist/reptile.js",
+    "./dist/skin.js",
+    "./dist/plumage.js",
+    "./dist/tanned.js",
+    "./dist/insect.js",
+    "./dist/marine.js",
+    "./dist/flow.js",
+    "./dist/mineral.js",
+    "./dist/rock.js",
+    "./dist/jewel.js",
+    "./dist/all.js",
+    "./src/fabric/index.ts",
+    "./src/solid/index.ts",
+    "./src/lucent/index.ts",
+    "./src/organic/index.ts",
+    "./src/liquid/index.ts",
+    "./src/fur/index.ts",
+    "./src/sheet/index.ts",
+    "./src/ceramic/index.ts",
+    "./src/gem/index.ts",
+    "./src/textile/index.ts",
+    "./src/timber/index.ts",
+    "./src/coating/index.ts",
+    "./src/nature/index.ts",
+    "./src/masonry/index.ts",
+    "./src/metalwork/index.ts",
+    "./src/loom/index.ts",
+    "./src/hide/index.ts",
+    "./src/shell/index.ts",
+    "./src/orchard/index.ts",
+    "./src/foliage/index.ts",
+    "./src/terrain/index.ts",
+    "./src/litter/index.ts",
+    "./src/frozen/index.ts",
+    "./src/bakery/index.ts",
+    "./src/confection/index.ts",
+    "./src/pantry/index.ts",
+    "./src/technical/index.ts",
+    "./src/polymer/index.ts",
+    "./src/interior/index.ts",
+    "./src/cordage/index.ts",
+    "./src/fungus/index.ts",
+    "./src/grove/index.ts",
+    "./src/lumber/index.ts",
+    "./src/reptile/index.ts",
+    "./src/skin/index.ts",
+    "./src/plumage/index.ts",
+    "./src/tanned/index.ts",
+    "./src/insect/index.ts",
+    "./src/marine/index.ts",
+    "./src/flow/index.ts",
+    "./src/mineral/index.ts",
+    "./src/rock/index.ts",
+    "./src/jewel/index.ts",
+    "./src/all/index.ts"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./fabric": {
+      "types": "./dist/fabric/index.d.ts",
+      "import": "./dist/fabric.js"
+    },
+    "./solid": {
+      "types": "./dist/solid/index.d.ts",
+      "import": "./dist/solid.js"
+    },
+    "./lucent": {
+      "types": "./dist/lucent/index.d.ts",
+      "import": "./dist/lucent.js"
+    },
+    "./organic": {
+      "types": "./dist/organic/index.d.ts",
+      "import": "./dist/organic.js"
+    },
+    "./liquid": {
+      "types": "./dist/liquid/index.d.ts",
+      "import": "./dist/liquid.js"
+    },
+    "./fur": {
+      "types": "./dist/fur/index.d.ts",
+      "import": "./dist/fur.js"
+    },
+    "./sheet": {
+      "types": "./dist/sheet/index.d.ts",
+      "import": "./dist/sheet.js"
+    },
+    "./ceramic": {
+      "types": "./dist/ceramic/index.d.ts",
+      "import": "./dist/ceramic.js"
+    },
+    "./gem": {
+      "types": "./dist/gem/index.d.ts",
+      "import": "./dist/gem.js"
+    },
+    "./textile": {
+      "types": "./dist/textile/index.d.ts",
+      "import": "./dist/textile.js"
+    },
+    "./timber": {
+      "types": "./dist/timber/index.d.ts",
+      "import": "./dist/timber.js"
+    },
+    "./coating": {
+      "types": "./dist/coating/index.d.ts",
+      "import": "./dist/coating.js"
+    },
+    "./nature": {
+      "types": "./dist/nature/index.d.ts",
+      "import": "./dist/nature.js"
+    },
+    "./masonry": {
+      "types": "./dist/masonry/index.d.ts",
+      "import": "./dist/masonry.js"
+    },
+    "./metalwork": {
+      "types": "./dist/metalwork/index.d.ts",
+      "import": "./dist/metalwork.js"
+    },
+    "./loom": {
+      "types": "./dist/loom/index.d.ts",
+      "import": "./dist/loom.js"
+    },
+    "./hide": {
+      "types": "./dist/hide/index.d.ts",
+      "import": "./dist/hide.js"
+    },
+    "./shell": {
+      "types": "./dist/shell/index.d.ts",
+      "import": "./dist/shell.js"
+    },
+    "./orchard": {
+      "types": "./dist/orchard/index.d.ts",
+      "import": "./dist/orchard.js"
+    },
+    "./foliage": {
+      "types": "./dist/foliage/index.d.ts",
+      "import": "./dist/foliage.js"
+    },
+    "./terrain": {
+      "types": "./dist/terrain/index.d.ts",
+      "import": "./dist/terrain.js"
+    },
+    "./litter": {
+      "types": "./dist/litter/index.d.ts",
+      "import": "./dist/litter.js"
+    },
+    "./frozen": {
+      "types": "./dist/frozen/index.d.ts",
+      "import": "./dist/frozen.js"
+    },
+    "./bakery": {
+      "types": "./dist/bakery/index.d.ts",
+      "import": "./dist/bakery.js"
+    },
+    "./confection": {
+      "types": "./dist/confection/index.d.ts",
+      "import": "./dist/confection.js"
+    },
+    "./pantry": {
+      "types": "./dist/pantry/index.d.ts",
+      "import": "./dist/pantry.js"
+    },
+    "./interior": {
+      "types": "./dist/interior/index.d.ts",
+      "import": "./dist/interior.js"
+    },
+    "./cordage": {
+      "types": "./dist/cordage/index.d.ts",
+      "import": "./dist/cordage.js"
+    },
+    "./fungus": {
+      "types": "./dist/fungus/index.d.ts",
+      "import": "./dist/fungus.js"
+    },
+    "./grove": {
+      "types": "./dist/grove/index.d.ts",
+      "import": "./dist/grove.js"
+    },
+    "./lumber": {
+      "types": "./dist/lumber/index.d.ts",
+      "import": "./dist/lumber.js"
+    },
+    "./reptile": {
+      "types": "./dist/reptile/index.d.ts",
+      "import": "./dist/reptile.js"
+    },
+    "./skin": {
+      "types": "./dist/skin/index.d.ts",
+      "import": "./dist/skin.js"
+    },
+    "./plumage": {
+      "types": "./dist/plumage/index.d.ts",
+      "import": "./dist/plumage.js"
+    },
+    "./tanned": {
+      "types": "./dist/tanned/index.d.ts",
+      "import": "./dist/tanned.js"
+    },
+    "./insect": {
+      "types": "./dist/insect/index.d.ts",
+      "import": "./dist/insect.js"
+    },
+    "./marine": {
+      "types": "./dist/marine/index.d.ts",
+      "import": "./dist/marine.js"
+    },
+    "./flow": {
+      "types": "./dist/flow/index.d.ts",
+      "import": "./dist/flow.js"
+    },
+    "./mineral": {
+      "types": "./dist/mineral/index.d.ts",
+      "import": "./dist/mineral.js"
+    },
+    "./rock": {
+      "types": "./dist/rock/index.d.ts",
+      "import": "./dist/rock.js"
+    },
+    "./jewel": {
+      "types": "./dist/jewel/index.d.ts",
+      "import": "./dist/jewel.js"
+    },
+    "./polymer": {
+      "types": "./dist/polymer/index.d.ts",
+      "import": "./dist/polymer.js"
+    },
+    "./technical": {
+      "types": "./dist/technical/index.d.ts",
+      "import": "./dist/technical.js"
+    },
+    "./relief": {
+      "types": "./dist/relief/index.d.ts",
+      "import": "./dist/relief.js"
+    },
+    "./flat": {
+      "types": "./dist/flat/index.d.ts",
+      "import": "./dist/flat.js"
+    },
+    "./mark": {
+      "types": "./dist/mark/index.d.ts",
+      "import": "./dist/mark.js"
+    },
+    "./shapes": {
+      "types": "./dist/shapes/index.d.ts",
+      "import": "./dist/shapes.js"
+    },
+    "./blend": {
+      "types": "./dist/blend/index.d.ts",
+      "import": "./dist/blend.js"
+    },
+    "./unlit": {
+      "types": "./dist/unlit/index.d.ts",
+      "import": "./dist/unlit.js"
+    },
+    "./relief16": {
+      "types": "./dist/relief16/index.d.ts",
+      "import": "./dist/relief16.js"
+    },
+    "./timing": {
+      "types": "./dist/timing/index.d.ts",
+      "import": "./dist/timing.js"
+    },
+    "./scatter": {
+      "types": "./dist/scatter/index.d.ts",
+      "import": "./dist/scatter.js"
+    },
+    "./strands": {
+      "types": "./dist/strands/index.d.ts",
+      "import": "./dist/strands.js"
+    },
+    "./norepeat": {
+      "types": "./dist/norepeat/index.d.ts",
+      "import": "./dist/norepeat.js"
+    },
+    "./gpucloth": {
+      "types": "./dist/gpucloth/index.d.ts",
+      "import": "./dist/gpucloth.js"
+    },
+    "./layers": {
+      "types": "./dist/layers/index.d.ts",
+      "import": "./dist/layers.js"
+    },
+    "./dense": {
+      "types": "./dist/dense/index.d.ts",
+      "import": "./dist/dense.js"
+    },
+    "./all": {
+      "types": "./dist/all/index.d.ts",
+      "import": "./dist/all.js"
+    },
+    "./tsl": {
+      "types": "./dist/tsl/index.d.ts",
+      "import": "./dist/tsl.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "vite build && tsc -p tsconfig.build.json"
+  },
+  "peerDependencies": {
+    "three": ">=0.170.0 <0.200.0"
+  },
+  "typesVersions": {
+    "*": {
+      "fabric": [
+        "./dist/fabric/index.d.ts"
+      ],
+      "solid": [
+        "./dist/solid/index.d.ts"
+      ],
+      "lucent": [
+        "./dist/lucent/index.d.ts"
+      ],
+      "organic": [
+        "./dist/organic/index.d.ts"
+      ],
+      "liquid": [
+        "./dist/liquid/index.d.ts"
+      ],
+      "fur": [
+        "./dist/fur/index.d.ts"
+      ],
+      "sheet": [
+        "./dist/sheet/index.d.ts"
+      ],
+      "ceramic": [
+        "./dist/ceramic/index.d.ts"
+      ],
+      "gem": [
+        "./dist/gem/index.d.ts"
+      ],
+      "textile": [
+        "./dist/textile/index.d.ts"
+      ],
+      "timber": [
+        "./dist/timber/index.d.ts"
+      ],
+      "coating": [
+        "./dist/coating/index.d.ts"
+      ],
+      "nature": [
+        "./dist/nature/index.d.ts"
+      ],
+      "masonry": [
+        "./dist/masonry/index.d.ts"
+      ],
+      "metalwork": [
+        "./dist/metalwork/index.d.ts"
+      ],
+      "loom": [
+        "./dist/loom/index.d.ts"
+      ],
+      "hide": [
+        "./dist/hide/index.d.ts"
+      ],
+      "shell": [
+        "./dist/shell/index.d.ts"
+      ],
+      "orchard": [
+        "./dist/orchard/index.d.ts"
+      ],
+      "foliage": [
+        "./dist/foliage/index.d.ts"
+      ],
+      "terrain": [
+        "./dist/terrain/index.d.ts"
+      ],
+      "litter": [
+        "./dist/litter/index.d.ts"
+      ],
+      "frozen": [
+        "./dist/frozen/index.d.ts"
+      ],
+      "bakery": [
+        "./dist/bakery/index.d.ts"
+      ],
+      "confection": [
+        "./dist/confection/index.d.ts"
+      ],
+      "pantry": [
+        "./dist/pantry/index.d.ts"
+      ],
+      "interior": [
+        "./dist/interior/index.d.ts"
+      ],
+      "cordage": [
+        "./dist/cordage/index.d.ts"
+      ],
+      "fungus": [
+        "./dist/fungus/index.d.ts"
+      ],
+      "grove": [
+        "./dist/grove/index.d.ts"
+      ],
+      "lumber": [
+        "./dist/lumber/index.d.ts"
+      ],
+      "reptile": [
+        "./dist/reptile/index.d.ts"
+      ],
+      "skin": [
+        "./dist/skin/index.d.ts"
+      ],
+      "plumage": [
+        "./dist/plumage/index.d.ts"
+      ],
+      "tanned": [
+        "./dist/tanned/index.d.ts"
+      ],
+      "insect": [
+        "./dist/insect/index.d.ts"
+      ],
+      "marine": [
+        "./dist/marine/index.d.ts"
+      ],
+      "flow": [
+        "./dist/flow/index.d.ts"
+      ],
+      "mineral": [
+        "./dist/mineral/index.d.ts"
+      ],
+      "rock": [
+        "./dist/rock/index.d.ts"
+      ],
+      "jewel": [
+        "./dist/jewel/index.d.ts"
+      ],
+      "polymer": [
+        "./dist/polymer/index.d.ts"
+      ],
+      "technical": [
+        "./dist/technical/index.d.ts"
+      ],
+      "relief": [
+        "./dist/relief/index.d.ts"
+      ],
+      "flat": [
+        "./dist/flat/index.d.ts"
+      ],
+      "mark": [
+        "./dist/mark/index.d.ts"
+      ],
+      "blend": [
+        "./dist/blend/index.d.ts"
+      ],
+      "norepeat": [
+        "./dist/norepeat/index.d.ts"
+      ],
+      "all": [
+        "./dist/all/index.d.ts"
+      ],
+      "tsl": [
+        "./dist/tsl/index.d.ts"
+      ]
+    }
+  }
+}

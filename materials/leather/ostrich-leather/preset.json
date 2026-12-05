@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "ostrich-leather",
+  "name": "Ostrich Leather",
+  "family": "leather",
+  "description": "Ostrich leather: raised quill follicles each with the hole where a feather grew, dense in the crown and sparser toward the edges, over a fine pebbled grain; cognac dye pooled darker in the holes, the bumps burnished.",
+  "technique": "Quill follicles",
+  "specimen": "card",
+  "surface": {
+    "color": "#8a4a22",
+    "roughness": 0.55,
+    "sheen": 0.15,
+    "sheenColor": "#b07040",
+    "sheenRoughness": 0.5
+  },
+  "structure": {
+    "type": "tanned",
+    "kind": "ostrich",
+    "scale": 5,
+    "variation": 0.5,
+    "quills": 0.95,
+    "crown": 0.7,
+    "grain": 0.5,
+    "polish": 0.45
+  },
+  "depth": {
+    "amount": 0.7,
+    "macro": 1,
+    "micro": 1
+  },
+  "wear": {
+    "edgeWear": 0.3,
+    "scratches": 0.1,
+    "finishVariation": 0.3
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

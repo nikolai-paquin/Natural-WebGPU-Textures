@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "suede",
+  "name": "Suede",
+  "family": "leather",
+  "description": "Tobacco suede: a short, soft nap with no shine, its shade turning lighter and darker where it has been brushed one way or the other.",
+  "technique": "Brushed nap",
+  "specimen": "card",
+  "surface": {
+    "color": "#8b6244",
+    "roughness": 1,
+    "sheen": 0.8,
+    "sheenColor": "#b48a68",
+    "sheenRoughness": 0.6
+  },
+  "structure": {
+    "type": "leather",
+    "grain": 0.15,
+    "grainSize": 30,
+    "creases": 0.2,
+    "pores": 0,
+    "polish": 0,
+    "nap": 0.8,
+    "napAngle": 90
+  },
+  "depth": {
+    "amount": 0.3,
+    "macro": 0.5,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

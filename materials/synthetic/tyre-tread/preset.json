@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "tyre-tread",
+  "name": "Tyre Tread",
+  "family": "synthetic",
+  "description": "Worn tyre tread: staggered rubber blocks between slanted grooves, cut by zigzag sipes, their edges rounded and tops abraded dull grey in fine ridges across the way of travel, small stones lodged in the grooves.",
+  "technique": "Moulded rubber, worn",
+  "specimen": "slab",
+  "surface": {
+    "color": "#1e1e1f",
+    "roughness": 0.75
+  },
+  "structure": {
+    "type": "polymer",
+    "kind": "tyre",
+    "scale": 3,
+    "grooves": 0.5,
+    "sipes": 0.6,
+    "wear": 0.55,
+    "stones": 0.35
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "wear": {
+    "dust": 0.3,
+    "dustColor": "#8a8072"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

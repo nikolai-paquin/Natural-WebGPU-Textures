@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "chipboard",
+  "name": "Oriented Strand Board",
+  "family": "wood",
+  "description": "OSB: large flat wood flakes laid in layers, mostly one way, pressed in resin, each flake its own tone and grain, voids between.",
+  "technique": "Pressed flakes",
+  "specimen": "slab",
+  "surface": {
+    "color": "#d4b078",
+    "roughness": 0.6
+  },
+  "structure": {
+    "type": "lumber",
+    "kind": "osb",
+    "scale": 5,
+    "rings": 20,
+    "variation": 0.6,
+    "colors": [
+      "#a87036",
+      "#8a5424",
+      "#5a3e22"
+    ],
+    "resin": 0.3
+  },
+  "depth": {
+    "amount": 0.45,
+    "macro": 0.3,
+    "micro": 0.6
+  },
+  "wear": {
+    "dust": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

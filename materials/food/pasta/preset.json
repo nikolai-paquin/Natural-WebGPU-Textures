@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "pasta",
+  "name": "Pasta",
+  "family": "food",
+  "description": "A pile of dried penne rigate: pale gold tubes cut on the slant, ridged along their length, their bores dark at each end.",
+  "technique": "Ridged tubes heaped",
+  "specimen": "slab",
+  "surface": {
+    "color": "#e8c470",
+    "roughness": 0.55
+  },
+  "structure": {
+    "type": "pantry",
+    "kind": "pasta",
+    "scale": 4,
+    "ridges": 0.7,
+    "length": 0.5
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

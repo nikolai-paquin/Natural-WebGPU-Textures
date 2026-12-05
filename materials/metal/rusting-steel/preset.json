@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "rusting-steel",
+  "name": "Rusting Steel",
+  "family": "metal",
+  "description": "Mild steel left out in the rain: orange rust blooming from its edges and pits, a crust that stands proud and a brown stain round it.",
+  "technique": "Blended rust layer",
+  "specimen": "slab",
+  "surface": {
+    "color": "#9a9ca0",
+    "roughness": 0.42,
+    "metalness": 1
+  },
+  "structure": {
+    "type": "metal",
+    "brush": 0.5,
+    "brushScale": 120,
+    "tarnish": 0.3
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 0.6,
+    "micro": 0.7
+  },
+  "wear": {
+    "pitting": 0.35,
+    "pitSize": 45,
+    "scratches": 0.2,
+    "scratchAngle": 10,
+    "edgeWear": 0.2
+  },
+  "blend": {
+    "layer": "rust",
+    "amount": 0.45,
+    "mode": "edges"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

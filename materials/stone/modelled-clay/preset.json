@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "id": "modelled-clay",
+  "name": "Modelled Clay",
+  "family": "stone",
+  "description": "Heavy drapery modelled in wet grey clay: soft rolled edges, the ground smeared with broad thumb and tool strokes, a damp sheen on the high points.",
+  "technique": "Modelled panel, smeared ground",
+  "specimen": "relief",
+  "surface": {
+    "color": "#7d7c78",
+    "roughness": 0.6,
+    "sheen": 0.3,
+    "sheenColor": "#a9a8a3",
+    "sheenRoughness": 0.5
+  },
+  "structure": {
+    "type": "stone",
+    "scale": 0.8,
+    "warp": 0.3,
+    "polish": 0.15
+  },
+  "relief": {
+    "motif": "drapery",
+    "seed": 2,
+    "depth": 0.55,
+    "edge": "soft",
+    "ground": "smeared",
+    "border": "none",
+    "tools": "ground"
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 0.3,
+    "micro": 0.25
+  },
+  "wear": {
+    "toolMarks": 0.55,
+    "tool": "smear",
+    "toolScale": 9,
+    "toolAngle": 35,
+    "edgeWear": 0.6,
+    "finishVariation": 0.55,
+    "pitting": 0.1,
+    "pitSize": 120,
+    "dents": 0.2
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

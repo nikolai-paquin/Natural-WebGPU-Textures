@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "sea-urchin",
+  "name": "Sea urchin",
+  "family": "fish",
+  "description": "A sea urchin's test, its spines shed: ten bands from pole to pole, columns of large tubercles in smooth sunken rings, narrow bands of paired pores between, pale violet.",
+  "technique": "Mercator-laid plates and tubercles",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#b49cbc",
+    "roughness": 0.6
+  },
+  "structure": {
+    "type": "hide",
+    "kind": "urchin",
+    "scale": 5,
+    "bosses": 0.75,
+    "pores": 0.6,
+    "sutures": 0.4,
+    "colors": [
+      "#f2e8ee",
+      "#6a6a8a"
+    ]
+  },
+  "depth": {
+    "amount": 0.7,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

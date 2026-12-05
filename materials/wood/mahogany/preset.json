@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "mahogany",
+  "name": "Mahogany",
+  "family": "wood",
+  "description": "Honduras mahogany, oiled and waxed: warm red-brown, fine straight grain with a ribbon stripe from interlocked fibres that turns light and dark as you move.",
+  "technique": "Grain with ribbon figure",
+  "specimen": "slab",
+  "surface": {
+    "color": "#8a3f24",
+    "roughness": 0.42,
+    "clearcoat": 0.35,
+    "clearcoatRoughness": 0.2
+  },
+  "structure": {
+    "type": "lumber",
+    "kind": "plank",
+    "scale": 5,
+    "rings": 22,
+    "variation": 0.4,
+    "colors": ["#5e2614", "#a8583a", "#2a0e06"],
+    "pores": 0.45,
+    "rays": 0.15,
+    "stripe": 0.55,
+    "ribbon": 0.8
+  },
+  "depth": {
+    "amount": 0.35,
+    "macro": 0.3,
+    "micro": 0.8
+  },
+  "wear": {
+    "finishVariation": 0.25,
+    "scratches": 0.08,
+    "edgeWear": 0.12
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

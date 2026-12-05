@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "parmesan",
+  "name": "Parmesan",
+  "family": "food",
+  "description": "The broken face of an aged grana: flakes and facets split along its grain, white tyrosine crystals that catch the light, pinholes.",
+  "technique": "Broken grana face",
+  "specimen": "slab",
+  "surface": {
+    "color": "#e8d098",
+    "roughness": 0.6
+  },
+  "structure": {
+    "type": "bakery",
+    "kind": "parmesan",
+    "scale": 3,
+    "facets": 0.65,
+    "crystals": 0.5,
+    "sparkle": 0.5
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

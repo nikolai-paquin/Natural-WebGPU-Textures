@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "teak",
+  "name": "Teak",
+  "family": "wood",
+  "description": "Oiled teak: golden brown flat-sawn cathedrals, open pores, dark streaks of mineral along the grain and the waxy, oily lustre that keeps water off.",
+  "technique": "Grain with streaks",
+  "specimen": "slab",
+  "surface": {
+    "color": "#a67642",
+    "roughness": 0.5
+  },
+  "structure": {
+    "type": "lumber",
+    "kind": "plank",
+    "scale": 5,
+    "rings": 13,
+    "variation": 0.75,
+    "colors": [
+      "#6e4824",
+      "#4a3018",
+      "#24160a"
+    ],
+    "pores": 0.55,
+    "rays": 0.1,
+    "disorder": 0.8
+  },
+  "depth": {
+    "amount": 0.4,
+    "macro": 0.3,
+    "micro": 0.9
+  },
+  "wear": {
+    "finishVariation": 0.35,
+    "stains": 0.1,
+    "scratches": 0.08,
+    "edgeWear": 0.15
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

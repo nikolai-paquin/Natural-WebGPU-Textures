@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "jellyfish",
+  "name": "Jellyfish",
+  "family": "fish",
+  "description": "A moon jellyfish's bell: clear and faintly blue, milky radial canals branching toward a ring canal, four violet horseshoe gonads round the middle, a fringe of fine tentacles at the margin; light comes through it.",
+  "technique": "Clear bell, canals and gonads",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#b8d0e4",
+    "roughness": 0.12
+  },
+  "structure": {
+    "type": "marine",
+    "kind": "jellyfish",
+    "scale": 1,
+    "variation": 0.5,
+    "canals": 0.7,
+    "gonads": 0.8,
+    "fringe": 0.6,
+    "wear": 0.5,
+    "translucency": 0.6
+  },
+  "depth": {
+    "amount": 0.3,
+    "macro": 0.5,
+    "micro": 0.8
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

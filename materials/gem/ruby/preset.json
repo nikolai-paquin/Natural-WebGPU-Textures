@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "ruby",
+  "name": "Ruby",
+  "family": "gem",
+  "description": "A faceted ruby: a round brilliant cut from corundum (index 1.77), its light thrown back up through the crown by the pavilion, deep red where the path through it is long and pinker at the thin edges, a silk of fine rutile needles and a few feathers seen inside.",
+  "technique": "Cut corundum",
+  "specimen": "gem",
+  "surface": {
+    "color": "#8a0e22",
+    "roughness": 0.02,
+    "transmission": 1,
+    "ior": 1.77,
+    "attenuationColor": "#f02040",
+    "attenuationDistance": 0.8,
+    "dispersion": 0.47
+  },
+  "structure": {
+    "type": "crystal",
+    "scale": 2,
+    "silk": 0.5,
+    "feathers": 0.4,
+    "inclusions": 0.03,
+    "zoning": 0.15
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

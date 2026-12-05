@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "rosewood",
+  "name": "Rosewood",
+  "family": "wood",
+  "description": "Indian rosewood, French-polished: deep purple-brown with near-black streaks, open pores and a glassy finish.",
+  "technique": "Dark streaked grain",
+  "specimen": "slab",
+  "surface": {
+    "color": "#5c2c20",
+    "roughness": 0.35,
+    "clearcoat": 0.8,
+    "clearcoatRoughness": 0.08
+  },
+  "structure": {
+    "type": "lumber",
+    "kind": "plank",
+    "scale": 5,
+    "rings": 17,
+    "variation": 0.8,
+    "colors": ["#22100a", "#8a4a2c", "#0e0604"],
+    "pores": 0.6,
+    "rays": 0.05,
+    "stripe": 0.35
+  },
+  "depth": {
+    "amount": 0.3,
+    "macro": 0.25,
+    "micro": 0.7
+  },
+  "wear": {
+    "finishVariation": 0.2,
+    "scratches": 0.08,
+    "edgeWear": 0.12
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

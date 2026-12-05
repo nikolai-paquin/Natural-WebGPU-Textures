@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "banana-peel",
+  "name": "Banana peel",
+  "family": "fruit",
+  "description": "A piece of ripe banana peel: yellow faces meeting at ridges along it, fine fibres lengthwise, green toward the ends, brown sugar spots of every size gathered in drifts, a bruise, a waxy low sheen.",
+  "technique": "Ridged faces, fibres, sugar spots",
+  "specimen": "card",
+  "surface": {
+    "color": "#e6c42e",
+    "roughness": 0.45
+  },
+  "structure": {
+    "type": "orchard",
+    "kind": "banana",
+    "spots": 0.6,
+    "bruises": 0.3,
+    "ridge": 0.6,
+    "fibres": 0.5,
+    "colors": [
+      "#5a3010",
+      "#6a4a2a"
+    ]
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "wolf-fur",
+  "name": "Wolf Fur",
+  "family": "animal",
+  "description": "A grey wolf's winter coat: a cream undercoat under long agouti guard hairs, each banded buff below a black tip, grizzled grey overall, the darker saddle in patches. Drag across it to brush it.",
+  "technique": "Shell fur",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#8a847a",
+    "roughness": 0.7
+  },
+  "structure": {
+    "type": "fur",
+    "length": 0.28,
+    "density": 34,
+    "thickness": 0.75,
+    "clumping": 0.4,
+    "stiffness": 0.4,
+    "rootColor": "#d8ceb8",
+    "tipColor": "#2a2622",
+    "guard": 0.3,
+    "guardColor": "#141210",
+    "bands": 0.8,
+    "bandColor": "#c8b898",
+    "pattern": "patches",
+    "patternColor": "#3a3632",
+    "patternScale": 1.2
+  },
+  "behaviour": {
+    "type": "soft"
+  },
+  "response": {
+    "type": "brush"
+  }
+}

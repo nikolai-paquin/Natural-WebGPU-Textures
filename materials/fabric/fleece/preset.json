@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "fleece",
+  "name": "Fleece",
+  "family": "fabric",
+  "description": "Slate-blue polar fleece: a polyester knit brushed and sheared into a dense, short, matted pile, soft and fuzzy with a halo of fibres, pilled in places, no loops showing.",
+  "technique": "Brushed knit pile",
+  "specimen": "drape",
+  "surface": {
+    "color": "#3d5170",
+    "roughness": 0.95,
+    "sheen": 0.8,
+    "sheenColor": "#8ea0bc",
+    "sheenRoughness": 0.55
+  },
+  "structure": {
+    "type": "loom",
+    "pattern": "stockinette",
+    "threadsPerUnit": 110,
+    "warpColor": "#40557a",
+    "weftColor": "#364a6a",
+    "fleckColor": "#52688e",
+    "relief": 0.15,
+    "variation": 0.25,
+    "fuzz": 1,
+    "fuzzLength": 0.25,
+    "pile": 0.8,
+    "tufts": 1,
+    "sag": 0.55
+  },
+  "wear": {
+    "pilling": 0.7
+  },
+  "depth": {
+    "amount": 0.5,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "lemon",
+  "name": "Lemon",
+  "family": "fruit",
+  "description": "A lemon's rind: bright yellow and waxy, pebbled with swellings and dimpled over its oil glands.",
+  "technique": "Pebbled rind, gland dimples",
+  "specimen": "fruit",
+  "surface": {
+    "color": "#ecd01e",
+    "roughness": 0.35
+  },
+  "structure": {
+    "type": "orchard",
+    "kind": "pebble",
+    "scale": 26,
+    "pebbles": 0.45,
+    "glands": 0.6,
+    "colors": [
+      "#c8d040",
+      "#b89a10"
+    ]
+  },
+  "depth": {
+    "amount": 0.45,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

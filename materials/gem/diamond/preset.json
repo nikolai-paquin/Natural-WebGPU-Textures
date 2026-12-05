@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "id": "diamond",
+  "name": "Diamond",
+  "family": "gem",
+  "description": "A round brilliant diamond (index 2.42, dispersion 0.044) in Tolkowsky's proportions: water-clear, the light entering the crown thrown back up by the pavilion's facets, so the stone breaks into bright and dark facets that change as it turns, fire splitting the light into colour as it leaves.",
+  "technique": "Round brilliant",
+  "specimen": "gem",
+  "surface": {
+    "color": "#22262c",
+    "roughness": 0.01,
+    "transmission": 1,
+    "ior": 2.42,
+    "attenuationColor": "#e8f0ff",
+    "attenuationDistance": 4,
+    "dispersion": 0.62
+  },
+  "structure": {
+    "type": "crystal",
+    "scale": 2,
+    "veils": 0.03,
+    "inclusions": 0.02
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

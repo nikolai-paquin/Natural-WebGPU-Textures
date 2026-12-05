@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "sequins",
+  "name": "Sequins",
+  "family": "fabric",
+  "description": "Gold sequins sewn in overlapping rows on black crepe: each disc tilted its own way, so the folds break into a field of separate flashes.",
+  "technique": "Sewn discs",
+  "specimen": "drape",
+  "surface": {
+    "color": "#c8a048",
+    "roughness": 0.2
+  },
+  "structure": {
+    "type": "textile",
+    "kind": "sequins",
+    "scale": 26,
+    "groundColor": "#151517",
+    "threadColor": "#b08a3a",
+    "colors": [
+      "#d4a640",
+      "#e2bc5c",
+      "#b8892e"
+    ],
+    "lustre": 0.8,
+    "variation": 0.4,
+    "relief": 0.6,
+    "fuzz": 0,
+    "sag": 0.6
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

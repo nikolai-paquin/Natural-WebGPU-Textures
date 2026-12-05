@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "ammonite-fossil",
+  "name": "Ammonite Fossil",
+  "family": "stone",
+  "description": "An ammonite in grey limestone: whorls growing round in a logarithmic spiral, ribbed across with some ribs forking, the shell kept in places and gone in others to show the frilled suture lines, a few chambers turned to pyrite, a gap round it in the rock.",
+  "technique": "Spiral fossil in matrix",
+  "specimen": "slab",
+  "surface": {
+    "color": "#c4ae8a",
+    "roughness": 0.5
+  },
+  "structure": {
+    "type": "rock",
+    "kind": "ammonite",
+    "scale": 1,
+    "variation": 0.5,
+    "ribs": 0.7,
+    "sutures": 0.8,
+    "shell": 0.5,
+    "pyrite": 0.2
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.8
+  },
+  "wear": {
+    "dust": 0.15,
+    "chips": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "sashiko",
+  "name": "Sashiko",
+  "family": "fabric",
+  "description": "Indigo cotton stitched in sashiko: rows and columns of running stitch in a thick white thread, each started on or off by chance (hitomezashi), the thread standing on the cloth.",
+  "technique": "Stitched",
+  "specimen": "drape",
+  "surface": {
+    "color": "#232d48",
+    "roughness": 0.85
+  },
+  "structure": {
+    "type": "loom",
+    "pattern": "plain",
+    "threadsPerUnit": 90,
+    "warpColor": "#222c48",
+    "weftColor": "#28324f",
+    "stitch": 9,
+    "stitchColor": "#ebe5d6",
+    "relief": 0.55,
+    "twist": 0.3,
+    "irregularity": 0.3,
+    "variation": 0.25,
+    "fuzz": 0.15,
+    "lustre": 0.03,
+    "crumple": 0.3,
+    "sag": 0.45
+  },
+  "wear": {
+    "fading": 0.2
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

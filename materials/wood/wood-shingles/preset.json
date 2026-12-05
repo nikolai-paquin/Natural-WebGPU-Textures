@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "wood-shingles",
+  "name": "Wood Shingles",
+  "family": "wood",
+  "description": "Split cedar shingles, weathered silver-grey: overlapping courses of random widths, thick butts throwing shadows, ridged split faces, moss by the butts.",
+  "technique": "Courses of shakes",
+  "specimen": "slab",
+  "surface": {
+    "color": "#8c867a",
+    "roughness": 0.9
+  },
+  "structure": {
+    "type": "lumber",
+    "kind": "shingle",
+    "scale": 3.2,
+    "rings": 16,
+    "variation": 0.6,
+    "pores": 0.1,
+    "cup": 0.5,
+    "gaps": 0.5,
+    "moss": 0.35
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 1
+  },
+  "wear": {
+    "dust": 0.1,
+    "stains": 0.2
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

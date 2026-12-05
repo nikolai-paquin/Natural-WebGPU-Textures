@@ -1,0 +1,19 @@
+{
+  "name": "@natural-textures/element",
+  "version": "0.1.0",
+  "description": "A <natural-texture> custom element: a Natural Textures material on a stage, with no framework.",
+  "license": "MIT",
+  "keywords": ["web-component", "custom-element", "webgl", "three.js", "material"],
+  "repository": { "type": "git", "url": "git+https://github.com/nikolai-paquin/Natural-WebGPU-Textures.git", "directory": "packages/element" },
+  "homepage": "https://github.com/nikolai-paquin/Natural-WebGPU-Textures#readme",
+  "bugs": "https://github.com/nikolai-paquin/Natural-WebGPU-Textures/issues",
+  "type": "module",
+  "sideEffects": true,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" }, "./package.json": "./package.json" },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": { "build": "vite build && tsc -p tsconfig.build.json && vite build -c vite.standalone.config.ts" },
+  "dependencies": { "@natural-textures/core": "*" },
+  "peerDependencies": { "three": ">=0.170.0 <0.200.0" }
+}

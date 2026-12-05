@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "zinc",
+  "name": "Weathered Zinc",
+  "family": "metal",
+  "description": "Zinc sheet left to weather: a dull blue-grey skin of carbonate, mottled pale where it is thickest, with streaks where water ran and a few bright scratches.",
+  "technique": "Weathered sheet",
+  "specimen": "slab",
+  "surface": {
+    "color": "#99a1a8",
+    "roughness": 0.55,
+    "metalness": 1
+  },
+  "structure": {
+    "type": "metal",
+    "grain": 0.35,
+    "grainSize": 260,
+    "patina": 0.2,
+    "patinaColor": "#b9bfc4",
+    "tarnish": 0.3
+  },
+  "depth": {
+    "amount": 0.4,
+    "macro": 0.3,
+    "micro": 0.5
+  },
+  "wear": {
+    "stains": 0.35,
+    "stainColor": "#6b7177",
+    "scratches": 0.18,
+    "scratchSpread": 0.8,
+    "dents": 0.2,
+    "finishVariation": 0.4
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

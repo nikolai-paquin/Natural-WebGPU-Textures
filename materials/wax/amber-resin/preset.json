@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "amber-resin",
+  "name": "Amber Resin",
+  "family": "wax",
+  "description": "Clear honey-coloured resin: light glows inside it, a few specks caught within.",
+  "technique": "Light through resin",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#e0962c",
+    "roughness": 0.08,
+    "transmission": 1,
+    "ior": 1.54,
+    "thickness": 2,
+    "attenuationColor": "#f0a032",
+    "attenuationDistance": 1.4,
+    "clearcoat": 0.5,
+    "clearcoatRoughness": 0.1,
+    "dispersion": 0.15
+  },
+  "structure": {
+    "type": "wax",
+    "glow": 0.5,
+    "glowColor": "#ff9a2a",
+    "wrap": 0.4,
+    "clarity": 0.85,
+    "inclusions": 0.35,
+    "scale": 2
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

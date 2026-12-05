@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "cinnamon-bark",
+  "name": "Cinnamon Bark",
+  "family": "food",
+  "description": "A bundle of cinnamon quills seen end on: each cut end a double scroll, the thin bark rolled in from both edges turn within turn, each turn's cut edge pale tan to cinnamon, the hollows and gaps dark, dusty and matte.",
+  "technique": "Rolled bark, double scrolls",
+  "specimen": "slab",
+  "surface": {
+    "color": "#8e4a26",
+    "roughness": 0.9
+  },
+  "structure": {
+    "type": "pantry",
+    "kind": "quills",
+    "scale": 4,
+    "seams": 0.8,
+    "checks": 0.3,
+    "direction": 0
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "wool",
+  "name": "Wool Twill",
+  "family": "fabric",
+  "description": "A heathered grey worsted in a 2/2 twill: plied yarns of mixed light and dark fibres under a soft halo of loose fibre, a little pilled.",
+  "technique": "Woven threads",
+  "specimen": "drape",
+  "surface": {
+    "color": "#77736d",
+    "roughness": 0.9,
+    "sheen": 0.6,
+    "sheenColor": "#8c8780",
+    "sheenRoughness": 0.6
+  },
+  "structure": {
+    "type": "weave",
+    "pattern": "twill",
+    "over": 2,
+    "under": 2,
+    "threadsPerUnit": 110,
+    "warpColor": "#858079",
+    "weftColor": "#66625d",
+    "fleckColor": "#a39d94",
+    "relief": 0.45,
+    "twist": 0.5,
+    "variation": 0.75,
+    "fuzz": 0.8,
+    "fuzzLength": 0.4,
+    "lustre": 0.04,
+    "crumple": 0.12,
+    "sag": 0.4
+  },
+  "wear": {
+    "pilling": 0.3
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

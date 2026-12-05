@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "bone",
+  "name": "Bone",
+  "family": "animal",
+  "description": "Old bone: smooth ivory cortex with fine pores and canals running along it, broken open in places to the spongy lattice inside, stained darker deep in its cells.",
+  "technique": "Cortex and cancellous lattice",
+  "specimen": "slab",
+  "surface": {
+    "color": "#e3d8bf",
+    "roughness": 0.6
+  },
+  "structure": {
+    "type": "nature",
+    "kind": "bone",
+    "scale": 3,
+    "broken": 0.45,
+    "pores": 0.5,
+    "colors": [
+      "#7a4a30",
+      "#b0a080"
+    ]
+  },
+  "depth": {
+    "amount": 0.8,
+    "macro": 1,
+    "micro": 1
+  },
+  "wear": {
+    "dust": 0.2,
+    "stains": 0.25
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

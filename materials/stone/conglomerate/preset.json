@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "conglomerate",
+  "name": "Conglomerate",
+  "family": "stone",
+  "description": "A weathered conglomerate: rounded clasts of white quartzite, red and black chert, speckled granite and tan sandstone, of many sizes, standing out of a sandy matrix; sockets where some have fallen out, cracks through others.",
+  "technique": "Rounded clasts in matrix",
+  "specimen": "slab",
+  "surface": {
+    "color": "#b8a080",
+    "roughness": 0.75
+  },
+  "structure": {
+    "type": "rock",
+    "kind": "conglomerate",
+    "scale": 2.2,
+    "variation": 0.6,
+    "packing": 0.6,
+    "sorting": 0.3,
+    "sockets": 0.3,
+    "cracks": 0.3,
+    "colors": [
+      "#d8d0c0",
+      "#7a4636",
+      "#3a3836"
+    ]
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.8
+  },
+  "wear": {
+    "dust": 0.15,
+    "stains": 0.15
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

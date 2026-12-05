@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "terracotta",
+  "name": "Terracotta",
+  "family": "ceramic",
+  "description": "Unglazed red earthenware: porous and matte, sandy with grog, its colour drifting where the kiln flame passed, a faint white bloom of salts low down.",
+  "technique": "Fired clay body",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#a45a3a",
+    "roughness": 0.88
+  },
+  "structure": {
+    "type": "clay",
+    "scale": 1.4,
+    "firing": 0.55,
+    "flashColor": "#7a3820",
+    "grog": 0.15,
+    "grogSize": 45,
+    "grogColor": "#d99a72",
+    "grit": 0.5,
+    "efflorescence": 0.25
+  },
+  "depth": {
+    "amount": 0.7,
+    "macro": 0.35,
+    "micro": 1
+  },
+  "wear": {
+    "pitting": 0.35,
+    "pitSize": 110,
+    "chips": 0.15,
+    "edgeWear": 0.15,
+    "stains": 0.15,
+    "stainColor": "#5a2c1a"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

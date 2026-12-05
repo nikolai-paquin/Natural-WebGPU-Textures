@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "chenille",
+  "name": "Chenille",
+  "family": "fabric",
+  "description": "Teal chenille: thick, soft pile yarns in a loose plain weave, each a fuzzy cord of short fibre tufts, dark looked into and bright at a slant.",
+  "technique": "Woven threads",
+  "specimen": "drape",
+  "surface": {
+    "color": "#2a6560",
+    "roughness": 0.9,
+    "sheen": 0.9,
+    "sheenColor": "#7cc0b4",
+    "sheenRoughness": 0.45
+  },
+  "structure": {
+    "type": "loom",
+    "pattern": "plain",
+    "threadsPerUnit": 34,
+    "warpColor": "#2c6a64",
+    "weftColor": "#245a55",
+    "relief": 0.8,
+    "twist": 0.2,
+    "irregularity": 0.35,
+    "variation": 0.25,
+    "fuzz": 0.8,
+    "pile": 0.7,
+    "tufts": 0.35,
+    "crumple": 0.1,
+    "sag": 0.6
+  },
+  "wear": {
+    "pilling": 0.1
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

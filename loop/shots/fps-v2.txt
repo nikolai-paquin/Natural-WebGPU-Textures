@@ -1,0 +1,467 @@
+GPU: ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version) · zoom 1 · high tier · 1440×900 @2× · V2 on WebGPU, 2026-12-01
+GPU time per frame is the median from timestamp queries (a reading, not a verdict). Put together from the run's log: the run stopped on the last timing page (zebrawood, read again alone).
+  99 fps  cotton-gauze  (under 240)  gpu 54.69 ms
+ 132 fps  washed-linen  (under 240)  gpu 36.96 ms
+ 180 fps  tartan  (under 240)  gpu 5.58 ms
+ 181 fps  flannel  (under 240)  gpu 5.61 ms
+ 181 fps  raw-canvas  (under 240)  gpu 5.47 ms
+ 184 fps  burlap  (under 240)  gpu 5.66 ms
+ 185 fps  houndstooth  (under 240)  gpu 5.32 ms
+ 196 fps  wool  (under 240)  gpu 5.05 ms
+ 199 fps  tweed  (under 240)  gpu 4.78 ms
+ 209 fps  linen  (under 240)  gpu 4.65 ms
+ 222 fps  herringbone  (under 240)  gpu 4.44 ms
+ 225 fps  wool-knit  (under 240)  gpu 4.33 ms
+ 227 fps  fleece  (under 240)  gpu 4.30 ms
+ 229 fps  cable-knit  (under 240)  gpu 4.10 ms
+ 235 fps  denim  (under 240)  gpu 4.23 ms
+ 241 fps  relief-bronze  gpu 33.48 ms
+ 249 fps  rib-knit  gpu 3.83 ms
+ 253 fps  boucle  gpu 4.00 ms
+ 256 fps  carved-limestone  gpu 33.92 ms
+ 265 fps  modelled-clay  gpu 30.69 ms
+ 278 fps  cast-plaster  gpu 32.48 ms
+ 281 fps  antique-brass  gpu 42.01 ms
+ 292 fps  quartzite  gpu 3.40 ms
+ 302 fps  labradorite  gpu 3.34 ms
+ 311 fps  raku  gpu 3.36 ms
+ 314 fps  sandstone  gpu 3.16 ms
+ 324 fps  stucco  gpu 3.19 ms
+ 327 fps  concrete  gpu 3.04 ms
+ 329 fps  turquoise  gpu 3.05 ms
+ 333 fps  adobe  gpu 3.32 ms
+ 334 fps  soil  gpu 3.07 ms
+ 346 fps  asphalt  gpu 2.86 ms
+ 349 fps  mossy-stone  gpu 2.84 ms
+ 350 fps  tarnished-silver  gpu 21.18 ms
+ 350 fps  travertine  gpu 2.85 ms
+ 351 fps  shale  gpu 2.78 ms
+ 351 fps  flaking-gilt  gpu 2.96 ms
+ 359 fps  granite  gpu 2.74 ms
+ 363 fps  basalt  gpu 2.83 ms
+ 369 fps  limestone  gpu 2.69 ms
+ 370 fps  lake-ice  gpu 2.59 ms
+ 379 fps  crackle-glaze  gpu 2.64 ms
+ 380 fps  serpentine  gpu 2.61 ms
+ 384 fps  board-marked-concrete  gpu 2.67 ms
+ 384 fps  burl  gpu 2.81 ms
+ 387 fps  gold-leaf  gpu 27.25 ms
+ 390 fps  dragon-hide  gpu 2.59 ms
+ 393 fps  terrazzo  gpu 2.51 ms
+ 396 fps  pine  gpu 2.76 ms
+ 396 fps  weathered-oak  gpu 2.66 ms
+ 397 fps  terrazzo-tile  gpu 2.56 ms
+ 399 fps  agate  gpu 2.52 ms
+ 400 fps  corten-steel  gpu 2.53 ms
+ 402 fps  slate  gpu 2.48 ms
+ 403 fps  porphyry  gpu 2.52 ms
+ 406 fps  abalone  gpu 2.48 ms
+ 411 fps  lapis-lazuli  gpu 2.38 ms
+ 411 fps  walnut  gpu 2.57 ms
+ 413 fps  brick  gpu 2.39 ms
+ 413 fps  soapstone  gpu 2.42 ms
+ 414 fps  glacier-ice  gpu 2.54 ms
+ 415 fps  rusted-iron  gpu 2.41 ms
+ 418 fps  oak  gpu 2.54 ms
+ 428 fps  teak  gpu 2.36 ms
+ 430 fps  tide-pool  gpu 2.12 ms
+ 433 fps  seersucker  gpu 2.27 ms
+ 433 fps  olive-wood  gpu 2.17 ms
+ 438 fps  gingham  gpu 2.25 ms
+ 439 fps  cherry  gpu 2.22 ms
+ 440 fps  maple  gpu 2.16 ms
+ 441 fps  soap-film  gpu 0.46 ms
+ 441 fps  bush-hammered-granite  gpu 2.23 ms
+ 445 fps  pumice  gpu 2.26 ms
+ 449 fps  rain-on-stone  gpu 2.36 ms
+ 451 fps  birch  gpu 2.14 ms
+ 453 fps  pinstripe  gpu 2.15 ms
+ 453 fps  inscribed-marble  gpu 2.16 ms
+ 462 fps  flagstone  gpu 2.21 ms
+ 463 fps  nickel  gpu 2.17 ms
+ 464 fps  stained-glass  gpu 2.14 ms
+ 467 fps  red-brick-wall  gpu 2.13 ms
+ 470 fps  linoleum  gpu 2.03 ms
+ 471 fps  corrugated-iron  gpu 2.09 ms
+ 471 fps  ebony  gpu 1.99 ms
+ 472 fps  mother-of-pearl  gpu 2.15 ms
+ 478 fps  aged-bronze  gpu 2.04 ms
+ 478 fps  diamond-plate  gpu 2.10 ms
+ 480 fps  rough-hewn-marble  gpu 2.07 ms
+ 486 fps  cork  gpu 2.12 ms
+ 486 fps  epoxy-floor  gpu 1.91 ms
+ 487 fps  rusting-steel  gpu 2.05 ms
+ 488 fps  chalk  gpu 2.04 ms
+ 489 fps  zinc  gpu 2.02 ms
+ 493 fps  wrought-iron  gpu 2.05 ms
+ 493 fps  petrified-wood  gpu 2.07 ms
+ 493 fps  barn-board  gpu 1.89 ms
+ 494 fps  tree-roots  gpu 2.02 ms
+ 494 fps  sand  gpu 2.04 ms
+ 495 fps  hail  gpu 1.88 ms
+ 499 fps  peppercorns  gpu 1.98 ms
+ 499 fps  acrylic  gpu 1.96 ms
+ 502 fps  coffee-beans  gpu 2.01 ms
+ 502 fps  rice  gpu 1.93 ms
+ 505 fps  mahogany  gpu 2.02 ms
+ 506 fps  permafrost  gpu 1.93 ms
+ 508 fps  blue-cheese  gpu 1.95 ms
+ 508 fps  cobblestone  gpu 1.93 ms
+ 510 fps  sesame  gpu 1.93 ms
+ 514 fps  spalted-wood  gpu 2.15 ms
+ 517 fps  gravel  gpu 1.93 ms
+ 517 fps  chipboard  gpu 1.86 ms
+ 523 fps  river-rapids  gpu 1.90 ms
+ 524 fps  feathers  gpu 1.82 ms
+ 527 fps  cast-iron  gpu 1.89 ms
+ 527 fps  parquet  gpu 1.79 ms
+ 529 fps  sea-salt  gpu 1.88 ms
+ 529 fps  zebrawood  gpu 1.90 ms
+ 531 fps  polycarbonate  gpu 1.87 ms
+ 532 fps  glazed-porcelain  gpu 1.89 ms
+ 533 fps  anodised-aluminium  gpu 1.86 ms
+ 534 fps  wasp-nest  gpu 1.84 ms
+ 534 fps  celadon  gpu 1.80 ms
+ 534 fps  rosewood  gpu 1.73 ms
+ 538 fps  bread-crust  gpu 1.84 ms
+ 538 fps  tea-leaves  gpu 1.87 ms
+ 540 fps  oyster-shell  gpu 1.83 ms
+ 541 fps  knurled-steel  gpu 1.83 ms
+ 541 fps  whiteboard  gpu 1.85 ms
+ 544 fps  sugar-crystals  gpu 1.83 ms
+ 547 fps  barnacles  gpu 1.82 ms
+ 547 fps  alabaster  gpu 1.86 ms
+ 550 fps  conglomerate  gpu 1.80 ms
+ 556 fps  owl-feather  gpu 1.81 ms
+ 556 fps  organza  gpu 1.76 ms
+ 556 fps  damascus-steel  gpu 1.80 ms
+ 559 fps  whale-skin  gpu 1.77 ms
+ 560 fps  thatch  gpu 1.77 ms
+ 560 fps  tarpaulin  gpu 1.70 ms
+ 561 fps  end-grain  gpu 1.66 ms
+ 563 fps  tundra  gpu 1.75 ms
+ 563 fps  schist  gpu 1.82 ms
+ 563 fps  astroturf  gpu 1.75 ms
+ 564 fps  bark  gpu 1.72 ms
+ 564 fps  driftwood  gpu 1.86 ms
+ 565 fps  meteorite  gpu 1.77 ms
+ 565 fps  tuff  gpu 1.75 ms
+ 567 fps  mosaic  gpu 1.76 ms
+ 567 fps  hoarfrost  gpu 1.76 ms
+ 568 fps  oil-paint-impasto  gpu 1.71 ms
+ 569 fps  wood-shingles  gpu 1.81 ms
+ 570 fps  horse-coat  gpu 1.73 ms
+ 570 fps  peeling-paint  gpu 1.74 ms
+ 582 fps  beach-shingle  gpu 1.70 ms
+ 583 fps  seal-skin  gpu 1.72 ms
+ 585 fps  gneiss  gpu 1.80 ms
+ 586 fps  terracotta  gpu 1.77 ms
+ 586 fps  chenille  gpu 1.67 ms
+ 590 fps  pyrite  gpu 1.68 ms
+ 591 fps  pangolin-scales  gpu 1.68 ms
+ 592 fps  giraffe-hide  gpu 1.71 ms
+ 592 fps  forest-floor  gpu 1.68 ms
+ 597 fps  vinyl  gpu 1.62 ms
+ 597 fps  charred-wood  gpu 1.66 ms
+ 599 fps  damask  gpu 1.62 ms
+ 599 fps  emerald  gpu 1.68 ms
+ 600 fps  lizard-skin  gpu 1.67 ms
+ 600 fps  brocade  gpu 1.60 ms
+ 601 fps  leopard-fur  gpu 1.58 ms
+ 602 fps  elephant-skin  gpu 1.66 ms
+ 602 fps  polished-concrete  gpu 1.67 ms
+ 603 fps  icicles  gpu 1.57 ms
+ 604 fps  polished-chrome  gpu 1.64 ms
+ 606 fps  tortoiseshell  gpu 1.64 ms
+ 606 fps  hay  gpu 1.63 ms
+ 610 fps  birch-bark  gpu 1.60 ms
+ 611 fps  rust-bloom  gpu 1.63 ms
+ 612 fps  sea-foam  gpu 1.62 ms
+ 614 fps  flowstone  gpu 1.62 ms
+ 615 fps  lead  gpu 1.62 ms
+ 615 fps  jade  gpu 1.70 ms
+ 618 fps  straw  gpu 1.59 ms
+ 621 fps  clay-soil  gpu 1.61 ms
+ 622 fps  cheese-rind  gpu 1.61 ms
+ 623 fps  hammered-copper  gpu 1.59 ms
+ 625 fps  grass  gpu 1.57 ms
+ 627 fps  mud  gpu 1.68 ms
+ 627 fps  cedar  gpu 1.54 ms
+ 628 fps  fresh-snow  gpu 1.62 ms
+ 629 fps  river-bed  gpu 1.58 ms
+ 630 fps  opal  gpu 1.62 ms
+ 632 fps  zellige  gpu 1.58 ms
+ 634 fps  plywood-edge  gpu 1.46 ms
+ 637 fps  ceramic-tile  gpu 1.55 ms
+ 637 fps  pine-needles  gpu 1.56 ms
+ 639 fps  shibori  gpu 1.53 ms
+ 642 fps  marzipan  gpu 1.56 ms
+ 644 fps  kelp  gpu 1.54 ms
+ 645 fps  rough-diamond  gpu 1.52 ms
+ 652 fps  chalkboard  gpu 1.51 ms
+ 653 fps  cowhide  gpu 1.52 ms
+ 653 fps  tar  gpu 1.52 ms
+ 657 fps  bone  gpu 1.49 ms
+ 658 fps  frosted-pane  gpu 1.49 ms
+ 658 fps  foam  gpu 1.48 ms
+ 659 fps  jacquard  gpu 1.47 ms
+ 661 fps  sashiko  gpu 1.47 ms
+ 661 fps  caramel  gpu 1.47 ms
+ 666 fps  ikat  gpu 1.46 ms
+ 668 fps  toad-skin  gpu 1.49 ms
+ 670 fps  garnet-schist  gpu 1.47 ms
+ 671 fps  turtle-shell  gpu 1.47 ms
+ 676 fps  puddle  gpu 1.39 ms
+ 677 fps  tree-sap  gpu 1.48 ms
+ 683 fps  fibreglass  gpu 1.45 ms
+ 687 fps  frog-skin  gpu 1.42 ms
+ 689 fps  ripstop  gpu 1.41 ms
+ 690 fps  river-pebbles  gpu 1.44 ms
+ 691 fps  felt-board  gpu 1.45 ms
+ 697 fps  bismuth  gpu 1.43 ms
+ 697 fps  polished-gold  gpu 1.45 ms
+ 698 fps  chainmail  gpu 1.45 ms
+ 699 fps  zebra-hide  gpu 1.38 ms
+ 699 fps  croissant  gpu 1.42 ms
+ 699 fps  carrara-marble  gpu 1.38 ms
+ 704 fps  packed-snow  gpu 1.31 ms
+ 708 fps  malachite  gpu 1.43 ms
+ 708 fps  brass  gpu 1.40 ms
+ 708 fps  enamel  gpu 1.40 ms
+ 709 fps  charcoal  gpu 1.40 ms
+ 714 fps  engraved-silver  gpu 1.40 ms
+ 719 fps  velvet  gpu 1.34 ms
+ 723 fps  vanilla-pod  gpu 1.38 ms
+ 723 fps  cracked-earth  gpu 1.36 ms
+ 726 fps  jersey  gpu 1.33 ms
+ 727 fps  jasper  gpu 1.37 ms
+ 727 fps  roof-slate  gpu 1.35 ms
+ 730 fps  biscuit  gpu 1.36 ms
+ 732 fps  pasta  gpu 1.36 ms
+ 733 fps  mackerel-skin  gpu 1.38 ms
+ 733 fps  holographic-foil  gpu 1.28 ms
+ 736 fps  wolf-fur  gpu 1.34 ms
+ 737 fps  geode  gpu 1.33 ms
+ 737 fps  rose-quartz  gpu 1.38 ms
+ 738 fps  verdigris-bronze  gpu 1.36 ms
+ 740 fps  carp-scales  gpu 1.37 ms
+ 741 fps  wet-sand  gpu 1.30 ms
+ 745 fps  tiger-fur  gpu 1.33 ms
+ 747 fps  condensation  gpu 1.33 ms
+ 751 fps  ammonite-fossil  gpu 1.30 ms
+ 753 fps  bracket-fungus  gpu 1.32 ms
+ 754 fps  toffee  gpu 1.32 ms
+ 761 fps  pearl  gpu 1.31 ms
+ 761 fps  sea-surface  gpu 1.30 ms
+ 764 fps  ruby  gpu 1.33 ms
+ 764 fps  mylar  gpu 1.21 ms
+ 767 fps  alligator-back  gpu 1.29 ms
+ 770 fps  icing  gpu 1.31 ms
+ 771 fps  garnet  gpu 1.33 ms
+ 771 fps  sapphire  gpu 1.32 ms
+ 772 fps  sponge-foam  gpu 1.27 ms
+ 777 fps  salt-flat  gpu 1.28 ms
+ 778 fps  diamond  gpu 1.31 ms
+ 778 fps  pine-bark  gpu 1.26 ms
+ 779 fps  cork-board  gpu 1.30 ms
+ 779 fps  lichen  gpu 1.28 ms
+ 784 fps  ground-coffee  gpu 1.27 ms
+ 784 fps  ash  gpu 1.25 ms
+ 787 fps  sandpaper  gpu 1.25 ms
+ 788 fps  peat  gpu 1.26 ms
+ 789 fps  lacquer  gpu 1.24 ms
+ 791 fps  deer-hide  gpu 1.22 ms
+ 792 fps  fluorite  gpu 1.22 ms
+ 793 fps  salmon-skin  gpu 1.27 ms
+ 796 fps  rabbit-fur  gpu 1.26 ms
+ 796 fps  handmade-paper  gpu 1.24 ms
+ 797 fps  reef-scales  gpu 1.29 ms
+ 800 fps  saddle-leather  gpu 1.26 ms
+ 802 fps  rose-gold  gpu 1.30 ms
+ 805 fps  chiffon  gpu 1.19 ms
+ 807 fps  chameleon-skin  gpu 1.22 ms
+ 807 fps  monogram-leather  gpu 1.24 ms
+ 807 fps  corrugated-plastic  gpu 1.18 ms
+ 808 fps  galvanised-steel  gpu 1.25 ms
+ 810 fps  mokume-gane  gpu 1.25 ms
+ 812 fps  fox-fur  gpu 1.24 ms
+ 812 fps  shearling  gpu 1.21 ms
+ 814 fps  fluted-glass  gpu 1.20 ms
+ 816 fps  limewash  gpu 1.20 ms
+ 819 fps  onyx  gpu 1.25 ms
+ 820 fps  bat-wing  gpu 1.21 ms
+ 822 fps  frost-on-glass  gpu 1.17 ms
+ 822 fps  flint  gpu 1.21 ms
+ 822 fps  styrofoam  gpu 1.19 ms
+ 830 fps  brushed-aluminium  gpu 1.20 ms
+ 846 fps  bear-fur  gpu 1.18 ms
+ 847 fps  cocoa-powder  gpu 1.15 ms
+ 849 fps  palm-trunk  gpu 1.17 ms
+ 851 fps  sand-dunes  gpu 1.08 ms
+ 856 fps  tyre-tread  gpu 1.09 ms
+ 858 fps  wool-fleece  gpu 1.14 ms
+ 861 fps  matcha  gpu 1.15 ms
+ 863 fps  pheasant-feather  gpu 1.14 ms
+ 872 fps  cardboard  gpu 1.14 ms
+ 875 fps  lava-rock  gpu 1.09 ms
+ 877 fps  koi-scales  gpu 1.13 ms
+ 879 fps  parmesan  gpu 1.12 ms
+ 879 fps  wallpaper  gpu 1.12 ms
+ 886 fps  sourdough-crumb  gpu 1.12 ms
+ 889 fps  down-feathers  gpu 1.13 ms
+ 891 fps  snake-skin  gpu 1.14 ms
+ 895 fps  sandblasted-steel  gpu 1.14 ms
+ 896 fps  circuit-board  gpu 1.09 ms
+ 898 fps  python-skin  gpu 1.11 ms
+ 900 fps  frosted-glass  gpu 1.09 ms
+ 907 fps  full-grain-leather  gpu 1.11 ms
+ 911 fps  perforated-steel  gpu 1.10 ms
+ 912 fps  pomegranate  gpu 1.10 ms
+ 914 fps  velcro  gpu 1.04 ms
+ 916 fps  dark-chocolate-bar  gpu 1.07 ms
+ 918 fps  octopus-skin  gpu 1.10 ms
+ 921 fps  tigers-eye  gpu 1.09 ms
+ 921 fps  titanium  gpu 1.09 ms
+ 924 fps  mushroom-cap  gpu 1.09 ms
+ 928 fps  moss  gpu 1.09 ms
+ 937 fps  tooled-leather  gpu 1.06 ms
+ 941 fps  cracked-glass  gpu 1.06 ms
+ 944 fps  mesh  gpu 1.01 ms
+ 945 fps  crab-shell  gpu 1.08 ms
+ 949 fps  horn  gpu 1.05 ms
+ 952 fps  parchment  gpu 1.04 ms
+ 959 fps  lotus-pod  gpu 1.04 ms
+ 960 fps  pewter  gpu 1.02 ms
+ 969 fps  nautilus  gpu 1.02 ms
+ 979 fps  butter  gpu 1.00 ms
+ 989 fps  eggshell  gpu 1.05 ms
+ 990 fps  obsidian  gpu 1.02 ms
+ 995 fps  silicone  gpu 1.01 ms
+ 996 fps  silver-scales  gpu 1.03 ms
+1004 fps  lotus-leaf  gpu 1.02 ms
+1008 fps  sponge  gpu 0.97 ms
+1011 fps  lily-pad  gpu 0.99 ms
+1017 fps  bubble-wrap  gpu 0.94 ms
+1017 fps  rubber  gpu 0.96 ms
+1019 fps  cocoon-silk  gpu 1.00 ms
+1024 fps  starfish  gpu 0.98 ms
+1027 fps  kevlar  gpu 0.96 ms
+1036 fps  armadillo-shell  gpu 0.94 ms
+1037 fps  terry  gpu 0.92 ms
+1041 fps  banana-peel  gpu 0.97 ms
+1049 fps  ivory-substitute  gpu 0.96 ms
+1051 fps  cinnamon-bark  gpu 0.94 ms
+1057 fps  parrot-feather  gpu 0.93 ms
+1058 fps  waffle  gpu 0.94 ms
+1062 fps  ink-in-water  gpu 2.18 ms
+1078 fps  snow  gpu 0.89 ms
+1099 fps  crepe  gpu 0.86 ms
+1099 fps  moonstone  gpu 0.90 ms
+1102 fps  foil-stamped-card  gpu 0.86 ms
+1105 fps  washi  gpu 0.91 ms
+1108 fps  kraft-paper  gpu 0.91 ms
+1115 fps  satin  gpu 0.84 ms
+1130 fps  nylon-webbing  gpu 0.88 ms
+1132 fps  latex  gpu 0.88 ms
+1138 fps  dichroic-glass  gpu 0.86 ms
+1151 fps  twine  gpu 0.85 ms
+1152 fps  rhino-hide  gpu 0.86 ms
+1156 fps  hedgehog-spines  gpu 0.85 ms
+1156 fps  ostrich-leather  gpu 0.86 ms
+1157 fps  porcupine-quill  gpu 0.85 ms
+1159 fps  silk  gpu 0.81 ms
+1168 fps  cotton-paper  gpu 0.85 ms
+1179 fps  coral  gpu 0.84 ms
+1184 fps  butterfly-wing  gpu 0.85 ms
+1196 fps  citrus-flesh  gpu 0.83 ms
+1200 fps  coal  gpu 0.85 ms
+1219 fps  blued-steel  gpu 0.82 ms
+1220 fps  3d-print-layers  gpu 0.78 ms
+1257 fps  brushed-steel  gpu 0.80 ms
+1269 fps  shagreen  gpu 0.78 ms
+1271 fps  wire-mesh  gpu 0.79 ms
+1286 fps  crocodile-leather  gpu 0.78 ms
+1287 fps  shark-skin  gpu 0.76 ms
+1291 fps  embroidery  gpu 0.70 ms
+1291 fps  felt  gpu 0.72 ms
+1296 fps  gold-foil-card  gpu 0.78 ms
+1305 fps  vellum  gpu 0.77 ms
+1347 fps  lace  gpu 0.70 ms
+1377 fps  peacock-feather  gpu 0.72 ms
+1407 fps  dragonfly-wing  gpu 0.72 ms
+1417 fps  plum  gpu 0.71 ms
+1424 fps  moth-wing  gpu 0.70 ms
+1443 fps  avocado  gpu 0.70 ms
+1451 fps  honeycomb  gpu 0.67 ms
+1456 fps  lemon  gpu 0.69 ms
+1460 fps  brushed-gold  gpu 0.69 ms
+1464 fps  antler  gpu 0.69 ms
+1488 fps  sand-dollar  gpu 0.66 ms
+1500 fps  neoprene  gpu 0.65 ms
+1501 fps  seashell  gpu 0.65 ms
+1531 fps  clear-ice  gpu 0.63 ms
+1546 fps  nubuck  gpu 0.66 ms
+1557 fps  kiwi  gpu 0.63 ms
+1559 fps  red-apple  gpu 0.64 ms
+1560 fps  bamboo  gpu 0.63 ms
+1569 fps  peach  gpu 0.65 ms
+1592 fps  rattan-weave  gpu 0.61 ms
+1594 fps  watermelon-rind  gpu 0.65 ms
+1611 fps  suede  gpu 0.62 ms
+1618 fps  wicker-basket  gpu 0.60 ms
+1627 fps  patent-leather  gpu 0.63 ms
+1630 fps  sequins  gpu 0.54 ms
+1650 fps  mushroom-gills  gpu 0.61 ms
+1682 fps  soft-touch-plastic  gpu 0.59 ms
+1685 fps  beetle-shell  gpu 0.59 ms
+1685 fps  orange-peel  gpu 0.61 ms
+1711 fps  jelly  gpu 0.59 ms
+1714 fps  fishing-net  gpu 0.58 ms
+1724 fps  corduroy  gpu 0.51 ms
+1762 fps  grass-mat  gpu 0.56 ms
+1767 fps  quilted  gpu 0.50 ms
+1848 fps  carved-relief  gpu 4.75 ms
+1855 fps  jellyfish  gpu 0.54 ms
+1873 fps  snail-shell  gpu 0.49 ms
+1905 fps  grape  gpu 0.53 ms
+1912 fps  carbon-fibre  gpu 0.51 ms
+1927 fps  eucalyptus  gpu 0.53 ms
+1962 fps  leaf-skeleton  gpu 0.52 ms
+2062 fps  cactus  gpu 0.48 ms
+2085 fps  tulle  gpu 0.43 ms
+2098 fps  oil  gpu 2.11 ms
+2140 fps  pinecone  gpu 0.46 ms
+2159 fps  lava  gpu 2.45 ms
+2178 fps  molten-metal  gpu 1.44 ms
+2212 fps  spider-web  gpu 0.46 ms
+2214 fps  sea-urchin  gpu 0.44 ms
+2238 fps  coconut  gpu 0.45 ms
+2247 fps  strawberry  gpu 0.45 ms
+2307 fps  frosted-ice  gpu 0.44 ms
+2356 fps  hemp-rope  gpu 0.42 ms
+2400 fps  succulent  gpu 0.43 ms
+2425 fps  tulip-petal  gpu 0.42 ms
+2451 fps  sea-glass  gpu 0.40 ms
+2499 fps  sunflower  gpu 0.41 ms
+2655 fps  water  gpu 2.08 ms
+2658 fps  maple-leaf  gpu 0.38 ms
+2922 fps  amethyst  gpu 0.36 ms
+2971 fps  quartz  gpu 0.36 ms
+3025 fps  amber-resin  gpu 0.30 ms
+3169 fps  palm-leaf  gpu 0.33 ms
+3302 fps  green-leaf  gpu 0.29 ms
+3337 fps  pineapple  gpu 0.30 ms
+3392 fps  milk  gpu 0.73 ms
+3429 fps  cobalt-glass  gpu 0.29 ms
+3536 fps  fern  gpu 0.28 ms
+3550 fps  autumn-leaf  gpu 0.29 ms
+3623 fps  rose-petal  gpu 0.27 ms
+3900 fps  clear-glass  gpu 0.27 ms
+3945 fps  orchid-petal  gpu 0.26 ms
+4006 fps  chocolate  gpu 1.38 ms
+4045 fps  honey  gpu 0.77 ms
+4234 fps  mercury  gpu 1.19 ms
+4270 fps  studio-clay  gpu 0.23 ms
+4458 fps  beeswax  gpu 0.23 ms
+4656 fps  candle-wax  gpu 0.24 ms
+4994 fps  frosted-acrylic  gpu 0.21 ms

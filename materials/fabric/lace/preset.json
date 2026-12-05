@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "lace",
+  "name": "Lace",
+  "family": "fabric",
+  "description": "Ivory lace: flowers of close cloth stitch outlined in a raised cord, on a fine hexagonal net that the light shines through.",
+  "technique": "Net and cord",
+  "specimen": "drape",
+  "surface": {
+    "color": "#f1ead8",
+    "roughness": 0.75
+  },
+  "structure": {
+    "type": "textile",
+    "kind": "lace",
+    "scale": 45,
+    "openness": 0.4,
+    "motif": 0.8,
+    "translucency": 0.4,
+    "lustre": 0.2,
+    "fuzz": 0.1,
+    "relief": 0.6,
+    "sag": 0.85
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

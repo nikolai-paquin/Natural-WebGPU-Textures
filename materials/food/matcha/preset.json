@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "matcha",
+  "name": "Matcha",
+  "family": "food",
+  "description": "Matcha: very fine vivid green tea powder, soft and velvety, caked in clumps, a scoop's hollow pressed smooth.",
+  "technique": "Fine powder and a scoop",
+  "specimen": "slab",
+  "surface": {
+    "color": "#7aa040",
+    "roughness": 0.9
+  },
+  "structure": {
+    "type": "pantry",
+    "kind": "powder",
+    "scale": 3,
+    "grain": 0.1,
+    "clumps": 0.6,
+    "scoop": 0.5
+  },
+  "depth": {
+    "amount": 0.8,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

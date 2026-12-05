@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "cracked-earth",
+  "name": "Cracked Earth",
+  "family": "stone",
+  "description": "A dried mud flat: wide old cracks round plates of every size, narrower later cracks splitting each plate and ending on the older ones, the plates curled up at their rims under a fine dusty skin.",
+  "technique": "Desiccation crack network",
+  "specimen": "slab",
+  "surface": {
+    "color": "#b89470",
+    "roughness": 0.95
+  },
+  "structure": {
+    "type": "terrain",
+    "kind": "mud",
+    "scale": 1.6,
+    "cracks": 0.75,
+    "curl": 0.7,
+    "crust": 0.2,
+    "splits": 0.65,
+    "colors": [
+      "#3a2a1e",
+      "#d8bc98"
+    ]
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.7
+  },
+  "wear": {
+    "dust": 0.15,
+    "dustColor": "#d8c4a4"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

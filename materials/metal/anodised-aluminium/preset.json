@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "anodised-aluminium",
+  "name": "Anodised Aluminium",
+  "family": "metal",
+  "description": "Brushed, bead-blasted aluminium anodised and dyed deep blue: a fine satin grain, the colour in the metal, and edges and dings worn through to bright bare aluminium.",
+  "technique": "Dyed oxide, worn edges",
+  "specimen": "slab",
+  "surface": {
+    "color": "#2a4f9c",
+    "roughness": 0.4,
+    "metalness": 1
+  },
+  "structure": {
+    "type": "metal",
+    "grain": 0.6,
+    "grainSize": 500,
+    "wearThrough": 0.55,
+    "wornColor": "#dfe1e4",
+    "wornMetal": 1,
+    "brush": 0.6,
+    "brushScale": 700
+  },
+  "depth": {
+    "amount": 0.4,
+    "macro": 0.2,
+    "micro": 0.8
+  },
+  "wear": {
+    "edgeWear": 0.7,
+    "chips": 0.3,
+    "scratches": 0.2,
+    "scratchSpread": 0.7,
+    "finishVariation": 0.2
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

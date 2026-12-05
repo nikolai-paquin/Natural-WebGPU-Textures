@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "velvet",
+  "name": "Velvet",
+  "family": "fabric",
+  "description": "Garnet velvet: a short cut pile that swallows light seen straight on, glows at the folds' edges and is brushed this way and that.",
+  "technique": "Pile over weave",
+  "specimen": "drape",
+  "surface": {
+    "color": "#5c0c22",
+    "roughness": 0.85,
+    "sheen": 1,
+    "sheenColor": "#e04a70",
+    "sheenRoughness": 0.4
+  },
+  "structure": {
+    "type": "weave",
+    "pattern": "plain",
+    "threadsPerUnit": 120,
+    "warpColor": "#640d26",
+    "weftColor": "#560a1f",
+    "relief": 0.05,
+    "variation": 0.1,
+    "fuzz": 0.3,
+    "fuzzLength": 0,
+    "pile": 1,
+    "crumple": 0.1,
+    "sag": 0.7
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

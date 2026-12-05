@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "full-grain-leather",
+  "name": "Full-Grain Leather",
+  "family": "leather",
+  "description": "Tan full-grain leather: pebbled grain with fine creases and pores, a satin sheen broken by the grain, its high spots and edges burnished.",
+  "technique": "Pebbled grain",
+  "specimen": "card",
+  "surface": {
+    "color": "#7a4a2a",
+    "roughness": 0.55,
+    "sheen": 0.2,
+    "sheenColor": "#a8744c",
+    "sheenRoughness": 0.5
+  },
+  "structure": {
+    "type": "leather",
+    "grain": 0.7,
+    "grainSize": 70,
+    "creases": 0.5,
+    "pores": 0.5,
+    "polish": 0.4,
+    "mottle": 0.3,
+    "mottleColor": "#5a3018"
+  },
+  "depth": {
+    "amount": 0.6,
+    "macro": 0.6,
+    "micro": 0.8
+  },
+  "wear": {
+    "edgeWear": 0.4,
+    "scratches": 0.15,
+    "finishVariation": 0.3
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

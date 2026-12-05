@@ -1,0 +1,63 @@
+GPU: ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version) · zoom 1 · high tier · 1440×900 @2×
+  71 fps  dragon-hide  (under 240)
+  79 fps  cotton-gauze  (under 240)
+  95 fps  washed-linen  (under 240)
+ 137 fps  raw-canvas  (under 240)
+ 137 fps  relief-bronze  (under 240)
+ 142 fps  linen  (under 240)
+ 146 fps  wool  (under 240)
+ 160 fps  modelled-clay  (under 240)
+ 161 fps  denim  (under 240)
+ 170 fps  carved-limestone  (under 240)
+ 170 fps  cast-plaster  (under 240)
+ 172 fps  wool-knit  (under 240)
+ 198 fps  rib-knit  (under 240)
+ 218 fps  reef-scales  (under 240)
+ 227 fps  rusted-iron  (under 240)
+ 233 fps  granite  (under 240)
+ 233 fps  limestone  (under 240)
+ 240 fps  slate
+ 244 fps  aged-bronze
+ 245 fps  weathered-oak
+ 253 fps  carp-scales
+ 271 fps  rough-hewn-marble
+ 275 fps  koi-scales
+ 278 fps  oak
+ 286 fps  walnut
+ 288 fps  bush-hammered-granite
+ 295 fps  silver-scales
+ 322 fps  verdigris-bronze
+ 324 fps  ebony
+ 337 fps  hammered-copper
+ 340 fps  velvet
+ 385 fps  snake-skin
+ 398 fps  carrara-marble
+ 469 fps  silk
+ 569 fps  rabbit-fur
+ 572 fps  wool-fleece
+ 573 fps  brushed-gold
+ 573 fps  brushed-steel
+ 573 fps  tiger-fur
+ 576 fps  fox-fur
+ 716 fps  orange-peel
+ 716 fps  plum
+ 730 fps  molten-metal
+ 731 fps  sea-glass
+ 733 fps  red-apple
+ 736 fps  mercury
+ 742 fps  orchid-petal
+ 743 fps  beeswax
+ 746 fps  honey
+ 747 fps  studio-clay
+ 749 fps  clear-ice
+ 749 fps  amber-resin
+ 749 fps  candle-wax
+ 750 fps  carved-relief
+ 751 fps  rose-petal
+ 752 fps  autumn-leaf
+ 756 fps  green-leaf
+ 764 fps  frosted-ice
+ 765 fps  quartz
+ 766 fps  cobalt-glass
+ 767 fps  amethyst
+ 768 fps  clear-glass

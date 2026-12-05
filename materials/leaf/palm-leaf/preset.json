@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "palm-leaf",
+  "name": "Palm leaf",
+  "family": "leaf",
+  "description": "A palm leaflet: glossy dark green, folded into pleats along its parallel veins, split here and there between them at the margin, drying brown at the tip.",
+  "technique": "Parallel venation, plicate pleats",
+  "specimen": "leaf",
+  "surface": {
+    "color": "#2a5a1a",
+    "roughness": 0.35
+  },
+  "structure": {
+    "type": "foliage",
+    "kind": "parallel",
+    "scale": 40,
+    "dry": 0.3,
+    "pleats": 0.6,
+    "splits": 0.3,
+    "colors": [
+      "#5a8a30",
+      "#8a6a3a"
+    ]
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "soft"
+  },
+  "response": {
+    "type": "light"
+  }
+}

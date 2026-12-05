@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "chameleon-skin",
+  "name": "Chameleon Skin",
+  "family": "animal",
+  "description": "A chameleon's flank seen close: round granules of mixed sizes, each its own shade, larger flat plates ringed by rosettes of granules, a row of conical tubercles; the green drifting from yellow to blue-green, a pale band and turquoise patches breaking into a mosaic granule by granule, dark speckled granules and dark skin between.",
+  "technique": "Granule mosaic",
+  "specimen": "slab",
+  "surface": {
+    "color": "#5e7c44",
+    "roughness": 0.55
+  },
+  "structure": {
+    "type": "reptile",
+    "kind": "chameleon",
+    "scale": 32,
+    "variation": 0.6,
+    "plates": 0.45,
+    "bands": 0.7,
+    "speckles": 0.4,
+    "folds": 0.12,
+    "colors": [
+      "#4e8a7e",
+      "#c4bc7c",
+      "#10150e"
+    ]
+  },
+  "depth": {
+    "amount": 0.75,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

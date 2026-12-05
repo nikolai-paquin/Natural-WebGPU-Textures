@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "barn-board",
+  "name": "Barn Board",
+  "family": "wood",
+  "description": "Old barn siding: silver-grey boards with raised grain and checks, nail holes and rust run down below them, traces of red paint in the hollows.",
+  "technique": "Weathered boards",
+  "specimen": "slab",
+  "surface": {
+    "color": "#8e8a82",
+    "roughness": 0.88
+  },
+  "structure": {
+    "type": "lumber",
+    "kind": "barn",
+    "scale": 2,
+    "rings": 16,
+    "variation": 0.6,
+    "nails": 0.6,
+    "paint": 0.2,
+    "gaps": 0.5,
+    "colors": [
+      "#6e675c",
+      "#8a3a2a",
+      "#120e0c"
+    ]
+  },
+  "depth": {
+    "amount": 0.8,
+    "macro": 0.8,
+    "micro": 1
+  },
+  "wear": {
+    "raisedGrain": 0.8,
+    "checks": 0.5,
+    "dust": 0.1,
+    "stains": 0.15
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

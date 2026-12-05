@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "sand",
+  "name": "Sand",
+  "family": "stone",
+  "description": "Wind-blown sand in ripples: long gentle slopes and steep lee faces, dark heavy grains gathered in the troughs, single quartz grains glinting as the light moves.",
+  "technique": "Granular, wind ripples",
+  "specimen": "slab",
+  "surface": {
+    "color": "#d2b88c",
+    "roughness": 0.95
+  },
+  "structure": {
+    "type": "stone",
+    "scale": 1.5,
+    "granular": 1,
+    "grainSize": 240,
+    "grainColors": [
+      "#e0cca8",
+      "#a08a6a"
+    ],
+    "sparkle": 0.18,
+    "ripples": 0.9,
+    "rippleSize": 5
+  },
+  "depth": {
+    "amount": 0.85,
+    "macro": 0.7,
+    "micro": 1
+  },
+  "wear": {
+    "finishVariation": 0.2
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

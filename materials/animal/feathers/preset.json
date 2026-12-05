@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "feathers",
+  "name": "Feathers",
+  "family": "animal",
+  "description": "A bird's breast plumage: soft overlapping contour feathers, each with a pale rachis and fine barbs, vanes split at their edges, the exposed tips shimmering green and purple as on a pigeon's neck.",
+  "technique": "Overlapping vanes, barbule iridescence",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#5d6670",
+    "roughness": 0.6
+  },
+  "structure": {
+    "type": "nature",
+    "kind": "feather",
+    "scale": 4.5,
+    "iridescence": 0.3,
+    "hue": 0.42,
+    "ragged": 0.45,
+    "colors": [
+      "#c9c3b8",
+      "#3a4048"
+    ]
+  },
+  "depth": {
+    "amount": 0.6,
+    "macro": 1,
+    "micro": 0.8,
+    "mode": "displace"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

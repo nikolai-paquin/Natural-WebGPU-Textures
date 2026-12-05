@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "grass",
+  "name": "Grass",
+  "family": "plant",
+  "description": "A mown lawn: dense flat blades tapering to points, leaning one way, each its own green, some tips dried straw-yellow, dark soil glimpsed between.",
+  "technique": "Layered blades",
+  "specimen": "slab",
+  "surface": {
+    "color": "#447026",
+    "roughness": 0.6
+  },
+  "structure": {
+    "type": "litter",
+    "kind": "grass",
+    "scale": 6,
+    "variation": 0.8,
+    "dry": 0.25,
+    "lean": 0.35,
+    "colors": [
+      "#c8b46a",
+      "#2a4418"
+    ],
+    "groundColor": "#1e2a12",
+    "translucency": 0.35,
+    "direction": 0.25
+  },
+  "depth": {
+    "amount": 0.9,
+    "macro": 1,
+    "micro": 0.5
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

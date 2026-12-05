@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "id": "bark",
+  "name": "Bark",
+  "family": "plant",
+  "description": "Old pine bark: thick plates split apart by long, deep furrows, each plate flaking in layers, reddish inside the furrows and spotted with grey-green lichen.",
+  "technique": "Plates and furrows",
+  "specimen": "slab",
+  "surface": {
+    "color": "#6a5e54",
+    "roughness": 0.95
+  },
+  "structure": {
+    "type": "timber",
+    "kind": "bark",
+    "scale": 5,
+    "cracks": 0.6,
+    "ash": 0.35,
+    "variation": 0.4,
+    "accentColor": "#9aa480",
+    "deepColor": "#3a2418"
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

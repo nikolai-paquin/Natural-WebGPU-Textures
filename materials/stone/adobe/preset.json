@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "adobe",
+  "name": "Adobe",
+  "family": "stone",
+  "description": "Sun-dried adobe: earth and straw pressed and plastered by hand, pale ochre and dun, cracked where it shrank in drying, crumbling soft at the surface with fragments of chopped straw showing.",
+  "technique": "Earth and straw",
+  "specimen": "slab",
+  "surface": {
+    "color": "#b48a62",
+    "roughness": 0.95
+  },
+  "structure": {
+    "type": "stone",
+    "scale": 1.4,
+    "cracks": 0.3,
+    "crackSize": 1.5,
+    "granular": 0.35,
+    "grainSize": 70,
+    "grainColors": [
+      "#c9a47e",
+      "#8a6a4c"
+    ],
+    "voids": 0.15,
+    "voidSize": 60,
+    "voidStretch": 0.6,
+    "fillColor": "#d7bf86",
+    "voidFill": 0.5
+  },
+  "depth": {
+    "amount": 0.8,
+    "macro": 0.7,
+    "micro": 0.9
+  },
+  "wear": {
+    "dust": 0.3,
+    "dustColor": "#cdb595",
+    "stains": 0.15,
+    "stainColor": "#6e5034"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

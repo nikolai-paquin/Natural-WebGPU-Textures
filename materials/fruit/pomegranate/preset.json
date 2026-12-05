@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "pomegranate",
+  "name": "Pomegranate",
+  "family": "fruit",
+  "description": "A pomegranate: a faintly six-sided ball whose rind is drawn up at the top into a crown of six thick pointed sepals round a hollow; leathery, a red blush mottled over a yellow-pink ground with darker maroon blotches, fine pits and pale dots, russet patches, low gloss.",
+  "technique": "Leathery rind, faint angles",
+  "specimen": "crowned",
+  "surface": {
+    "color": "#8c1420",
+    "roughness": 0.6
+  },
+  "structure": {
+    "type": "orchard",
+    "kind": "pomegranate",
+    "facets": 1,
+    "burn": 0.35,
+    "crown": 1,
+    "colors": [
+      "#d4a07a",
+      "#5a3a22"
+    ]
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

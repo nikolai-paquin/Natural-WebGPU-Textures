@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "id": "red-apple",
+  "name": "Red Apple",
+  "family": "fruit",
+  "description": "A waxed apple: red streaked blush over yellow-green, pale lenticel specks.",
+  "technique": "Blushed skin",
+  "specimen": "fruit",
+  "surface": {
+    "color": "#c8c040",
+    "roughness": 0.3,
+    "clearcoat": 0.6,
+    "clearcoatRoughness": 0.08
+  },
+  "structure": {
+    "type": "fruit",
+    "kind": "apple",
+    "pores": 0.6,
+    "translucency": 0.25,
+    "blush": 0.9,
+    "blushColor": "#a0141a",
+    "speckColor": "#e8dc9c"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

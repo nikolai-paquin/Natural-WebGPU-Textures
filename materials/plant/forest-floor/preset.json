@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "forest-floor",
+  "name": "Forest Floor",
+  "family": "plant",
+  "description": "The floor of a mixed wood in autumn: fallen leaves in layers, cupped as they dried, at every stage from orange to dark rotted brown, pine needles and twigs among them, humus below.",
+  "technique": "Layered leaf litter",
+  "specimen": "slab",
+  "surface": {
+    "color": "#8a5a2a",
+    "roughness": 0.75
+  },
+  "structure": {
+    "type": "litter",
+    "kind": "leaves",
+    "scale": 5.5,
+    "groundColor": "#3a2a1c",
+    "needles": 0.5,
+    "twigs": 0.35,
+    "decay": 0.45,
+    "colors": [
+      "#d0a040",
+      "#6a3a1e"
+    ],
+    "damp": 0.25,
+    "translucency": 0.1
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.5
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

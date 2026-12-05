@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "rose-quartz",
+  "name": "Rose Quartz",
+  "family": "gem",
+  "description": "A tumbled lump of rose quartz: milky pink, deeper where it is thicker, veils and fractures inside that flash rainbow as it turns, white crescent bruises from tumbling.",
+  "technique": "Milky massive quartz",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#b86a7c",
+    "roughness": 0.15
+  },
+  "structure": {
+    "type": "jewel",
+    "kind": "rosequartz",
+    "scale": 1.2,
+    "variation": 0.5,
+    "fractures": 0.25,
+    "rainbows": 0.6,
+    "bruises": 0.25,
+    "cloud": 0.3,
+    "translucency": 0.85
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 0.7,
+    "micro": 0.6
+  },
+  "wear": {
+    "scratches": 0.05
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

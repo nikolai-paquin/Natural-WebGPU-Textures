@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "beach-shingle",
+  "name": "Beach Shingle",
+  "family": "stone",
+  "description": "A storm beach of flint shingle: flattened pebbles sorted by the waves and packed edge to edge, leaning on one another, grey, brown and near black, some with a white cortex rind, a few chalk pebbles, grit and shell bits between, strands of wrack.",
+  "technique": "Imbricated flint pebbles",
+  "specimen": "slab",
+  "surface": {
+    "color": "#7a7874",
+    "roughness": 0.55
+  },
+  "structure": {
+    "type": "terrain",
+    "kind": "shingle",
+    "scale": 5,
+    "variation": 0.6,
+    "sorting": 0.6,
+    "wrack": 0.3,
+    "shells": 0.25,
+    "chalk": 0.3,
+    "damp": 0.25,
+    "sparkle": 0
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.8
+  },
+  "wear": {
+    "dust": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

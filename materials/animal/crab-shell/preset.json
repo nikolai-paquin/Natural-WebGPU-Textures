@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "crab-shell",
+  "name": "Crab shell",
+  "family": "animal",
+  "description": "A crab's carapace: reddish-brown shell studded with granules and clustered tubercles, pale at their tips, shallow grooves between the regions.",
+  "technique": "Granules, tubercles and grooves",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#9a4a28",
+    "roughness": 0.55
+  },
+  "structure": {
+    "type": "shell",
+    "kind": "crab",
+    "granules": 0.65,
+    "grooves": 0.5,
+    "tips": 0.6,
+    "colors": [
+      "#f0c8a0",
+      "#4a1c0c"
+    ]
+  },
+  "depth": {
+    "amount": 0.6,
+    "macro": 1,
+    "micro": 1
+  },
+  "wear": {
+    "scratches": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

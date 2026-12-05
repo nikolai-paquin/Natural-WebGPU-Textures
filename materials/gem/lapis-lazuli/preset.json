@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "lapis-lazuli",
+  "name": "Lapis Lazuli",
+  "family": "gem",
+  "description": "Polished lapis lazuli: a deep ultramarine blue clouded with paler lazurite, white calcite streaks, and flecks of golden pyrite that glint as it turns.",
+  "technique": "Polished blue stone",
+  "specimen": "slab",
+  "surface": {
+    "color": "#1f3a8c",
+    "roughness": 0.18
+  },
+  "structure": {
+    "type": "stone",
+    "scale": 1.6,
+    "veins": 0.45,
+    "veinColor": "#d8d8dc",
+    "warp": 0.9,
+    "grain": 0.06,
+    "grainSize": 110,
+    "grainColors": [
+      "#d8b44a",
+      "#14286a"
+    ],
+    "mica": 0.6,
+    "polish": 0.7
+  },
+  "depth": {
+    "amount": 0.2,
+    "macro": 0.1,
+    "micro": 0.4
+  },
+  "wear": {
+    "scratches": 0.1,
+    "pitting": 0,
+    "pitSize": 150
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "abalone",
+  "name": "Abalone",
+  "family": "gem",
+  "description": "Paua shell polished through to its nacre: deep blue, green and violet swirling in folded bands over a dark body, the colours sliding as it turns.",
+  "technique": "Layered thin film",
+  "specimen": "slab",
+  "surface": {
+    "color": "#3b4a55",
+    "roughness": 0.1
+  },
+  "structure": {
+    "type": "gem",
+    "kind": "nacre",
+    "scale": 2.2,
+    "play": 1,
+    "sharpness": 0.45,
+    "film": 0.6,
+    "spread": 0.6,
+    "tilt": 0.6,
+    "bands": 0.6,
+    "bandColor": "#1d2a33",
+    "warp": 1,
+    "translucency": 0.1,
+    "polish": 0.85
+  },
+  "depth": {
+    "amount": 0.4,
+    "macro": 0.5,
+    "micro": 0.6
+  },
+  "wear": {
+    "scratches": 0.1,
+    "finishVariation": 0.35,
+    "pitting": 0.08,
+    "pitSize": 150
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

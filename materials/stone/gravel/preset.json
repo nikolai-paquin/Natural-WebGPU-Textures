@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "gravel",
+  "name": "Gravel",
+  "family": "stone",
+  "description": "Crushed stone gravel: angular chips of two sizes, sharp-edged and faceted, grey, buff and dark, lying over and among one another with dust in the hollows.",
+  "technique": "Packed angular stones",
+  "specimen": "slab",
+  "surface": {
+    "color": "#8b8780",
+    "roughness": 0.9
+  },
+  "structure": {
+    "type": "masonry",
+    "kind": "gravel",
+    "colors": [
+      "#6b6864",
+      "#a59a88",
+      "#4b4a48"
+    ],
+    "variation": 0.7,
+    "scale": 9
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.7
+  },
+  "wear": {
+    "dust": 0.3,
+    "dustColor": "#a39a8a"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "id": "clear-glass",
+  "name": "Clear Glass",
+  "family": "glass",
+  "description": "Clear soda-lime glass: the room seen through it bent and turned over, colour fringes at the edges.",
+  "technique": "Refracted room",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#ffffff",
+    "roughness": 0.02,
+    "transmission": 1,
+    "ior": 1.52,
+    "thickness": 2,
+    "attenuationColor": "#e8f4ee",
+    "attenuationDistance": 6,
+    "dispersion": 0.35
+  },
+  "structure": {
+    "type": "glass",
+    "scale": 2,
+    "bubbles": 0.08
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

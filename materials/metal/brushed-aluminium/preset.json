@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "brushed-aluminium",
+  "name": "Brushed Aluminium",
+  "family": "metal",
+  "description": "Aluminium sheet brushed in one direction: pale, fine grooves with the highlight drawn out across them, a few scuffs, fingerprints where it was handled.",
+  "technique": "Brushed sheet",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#cfd2d5",
+    "roughness": 0.3,
+    "metalness": 1
+  },
+  "structure": {
+    "type": "metal",
+    "brush": 0.9,
+    "brushScale": 420,
+    "smudges": 0.35
+  },
+  "depth": {
+    "amount": 0.3,
+    "macro": 0.08,
+    "micro": 0.6
+  },
+  "wear": {
+    "scratches": 0.3,
+    "scratchAngle": 0,
+    "scratchSpread": 0.25,
+    "edgeWear": 0.15,
+    "finishVariation": 0.25,
+    "dents": 0.15
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

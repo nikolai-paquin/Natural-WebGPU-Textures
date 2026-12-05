@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "lichen",
+  "name": "Lichen",
+  "family": "plant",
+  "description": "Orange and grey-green lichen colonies on grey stone: round rosettes of differing age, lobed raised rims, cracked old middles, small fruiting cups, the stone showing between.",
+  "technique": "Crustose colonies on stone",
+  "specimen": "slab",
+  "surface": {
+    "color": "#d99a2a",
+    "roughness": 0.85
+  },
+  "structure": {
+    "type": "nature",
+    "kind": "lichen",
+    "scale": 3,
+    "cover": 0.85,
+    "cups": 0.45,
+    "colors": [
+      "#b8501a",
+      "#8d8a80"
+    ]
+  },
+  "depth": {
+    "amount": 0.7,
+    "macro": 0.8,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

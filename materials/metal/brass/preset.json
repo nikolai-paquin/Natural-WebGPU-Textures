@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "brass",
+  "name": "Polished Brass",
+  "family": "metal",
+  "description": "Polished yellow brass: a warm mirror with a faint dulling of tarnish in patches, hairline scratches and the haze of fingerprints.",
+  "technique": "Polished alloy",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#dcb469",
+    "roughness": 0.1,
+    "metalness": 1
+  },
+  "structure": {
+    "type": "metal",
+    "tarnish": 0.12,
+    "smudges": 0.6
+  },
+  "depth": {
+    "amount": 0.2,
+    "macro": 0.08,
+    "micro": 0.4
+  },
+  "wear": {
+    "scratches": 0.25,
+    "scratchSpread": 1,
+    "edgeWear": 0.3,
+    "finishVariation": 0.2
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "coral",
+  "name": "Brain Coral",
+  "family": "fish",
+  "description": "A brain coral's bleached skeleton: winding valleys between rounded walls, fine septa across each valley, porous all over.",
+  "technique": "Meander relief",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#e3d6bd",
+    "roughness": 0.8
+  },
+  "structure": {
+    "type": "nature",
+    "kind": "coral",
+    "scale": 3,
+    "meander": 1,
+    "pores": 0.5,
+    "colors": [
+      "#b09878",
+      "#7a6650"
+    ]
+  },
+  "depth": {
+    "amount": 0.9,
+    "macro": 1,
+    "micro": 1
+  },
+  "wear": {
+    "dust": 0.15
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

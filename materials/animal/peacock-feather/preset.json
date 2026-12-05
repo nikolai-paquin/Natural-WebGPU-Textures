@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "peacock-feather",
+  "name": "Peacock feather",
+  "family": "animal",
+  "description": "A peacock's train: overlapping eye feathers, each eye a navy heart in rings of blue, bronze, gold and green, all of it structural colour shifting with the light; loose green-gold barbs between.",
+  "technique": "Ocelli, barbule photonic colour",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#2e2412",
+    "roughness": 0.45
+  },
+  "structure": {
+    "type": "nature",
+    "kind": "peacock",
+    "scale": 2.2,
+    "iridescence": 1,
+    "ragged": 0.5
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 0.8,
+    "micro": 0.8
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

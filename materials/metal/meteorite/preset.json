@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "meteorite",
+  "name": "Iron Meteorite",
+  "family": "metal",
+  "description": "A cut and etched iron meteorite: the Widmanstätten pattern of kamacite plates in three directions edged with bright taenite, dark plessite between, troilite nodules, rust spots, and the black fusion crust dimpled with thumbprints round the rest.",
+  "technique": "Widmanstätten plates, fusion crust",
+  "specimen": "slab",
+  "surface": {
+    "color": "#a8a8a8",
+    "roughness": 0.3
+  },
+  "structure": {
+    "type": "mineral",
+    "kind": "meteorite",
+    "scale": 4,
+    "variation": 0.6,
+    "lamellae": 0.5,
+    "plessite": 0.5,
+    "crust": 0.6,
+    "rust": 0.2
+  },
+  "depth": {
+    "amount": 0.8,
+    "macro": 0.8,
+    "micro": 0.6
+  },
+  "wear": {
+    "scratches": 0.08,
+    "edgeWear": 0.2
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

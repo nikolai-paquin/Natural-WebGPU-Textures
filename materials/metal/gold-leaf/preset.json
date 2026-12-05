@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "gold-leaf",
+  "name": "Gold Leaf",
+  "family": "metal",
+  "description": "Water gilding on a carved panel: squares of gold leaf laid in overlapping rows, wrinkled and broken here and there, burnished bright on the high points and rubbed through to the red bole on edges.",
+  "technique": "Leaf over bole",
+  "specimen": "relief",
+  "surface": {
+    "color": "#e5bf62",
+    "roughness": 0.2,
+    "metalness": 1
+  },
+  "structure": {
+    "type": "metal",
+    "leaf": 1,
+    "leafSize": 5,
+    "wrinkles": 0.2,
+    "wearThrough": 0.75,
+    "wornColor": "#8c3b24",
+    "wornMetal": 0
+  },
+  "relief": {
+    "motif": "botanical",
+    "seed": 3,
+    "depth": 0.5,
+    "edge": "soft",
+    "ground": "flat",
+    "border": "raised",
+    "tools": "ground"
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 0.6,
+    "micro": 0.7
+  },
+  "wear": {
+    "edgeWear": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

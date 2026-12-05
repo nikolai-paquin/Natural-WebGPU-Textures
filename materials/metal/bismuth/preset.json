@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "bismuth",
+  "name": "Bismuth",
+  "family": "metal",
+  "description": "Bismuth grown from the melt: hopper crystals stepping down in square terraces into their hollow middles, some running on in a spiral, the oxide skin gold, magenta, blue and green terrace by terrace, dull grey in places.",
+  "technique": "Hopper crystals, oxide film",
+  "specimen": "slab",
+  "surface": {
+    "color": "#c8a8c0",
+    "roughness": 0.16
+  },
+  "structure": {
+    "type": "mineral",
+    "kind": "bismuth",
+    "scale": 1.6,
+    "variation": 0.6,
+    "crystals": 0.95,
+    "film": 0.85,
+    "dull": 0.2,
+    "steps": 0.6
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "wear": {
+    "dust": 0.05
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

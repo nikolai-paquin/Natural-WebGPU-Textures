@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "id": "mylar",
+  "name": "Mylar",
+  "family": "synthetic",
+  "description": "Crumpled mylar film: an aluminised mirror broken into flat facets by sharp straight creases that run a way and die out, soft dents between, the creases a little dulled.",
+  "technique": "Crumpled metallised film",
+  "specimen": "slab",
+  "surface": {
+    "color": "#d8dadc",
+    "roughness": 0.04
+  },
+  "structure": {
+    "type": "polymer",
+    "kind": "mylar",
+    "scale": 3,
+    "crumple": 0.85
+  },
+  "depth": {
+    "amount": 0.5,
+    "macro": 1,
+    "micro": 0.7
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

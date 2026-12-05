@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "blue-cheese",
+  "name": "Blue Cheese",
+  "family": "food",
+  "description": "A broken face of blue cheese: crumbly ivory paste with openings lined with blue-green mould that spreads from them in veins.",
+  "technique": "Blue-veined paste, broken",
+  "specimen": "slab",
+  "surface": {
+    "color": "#efe6cc",
+    "roughness": 0.7
+  },
+  "structure": {
+    "type": "bakery",
+    "kind": "blue",
+    "scale": 2.5,
+    "veins": 0.65,
+    "cavities": 0.5,
+    "crumble": 0.6,
+    "colors": [
+      "#2f6a78",
+      "#163038",
+      "#ffffff"
+    ]
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

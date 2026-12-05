@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "washi",
+  "name": "Washi",
+  "family": "paper",
+  "description": "Japanese kozo paper: long pale fibres in a cloudy, uneven formation, thin enough to carry light, with a soft deckle edge.",
+  "technique": "Long-fibre mat",
+  "specimen": "card",
+  "surface": {
+    "color": "#efe9da",
+    "roughness": 0.9,
+    "sheen": 0.3,
+    "sheenColor": "#fbf8ef",
+    "sheenRoughness": 0.45
+  },
+  "structure": {
+    "type": "paper",
+    "fibres": 0.85,
+    "fibreScale": 7,
+    "fibreColor": "#fdfbf4",
+    "formation": 0.7,
+    "tooth": 0.3,
+    "cockle": 0.3,
+    "translucency": 0.6,
+    "deckle": 0.4
+  },
+  "depth": {
+    "amount": 0.35,
+    "macro": 0.35,
+    "micro": 0.8
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

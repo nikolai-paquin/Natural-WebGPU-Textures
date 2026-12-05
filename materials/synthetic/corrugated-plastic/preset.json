@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "corrugated-plastic",
+  "name": "Corrugated Plastic",
+  "family": "synthetic",
+  "description": "Blue twin-wall corrugated polypropylene board: the translucent skin showing the ribs inside as lighter lines and sagging a little between them, extrusion streaks along, a crushed fold across, scuffed.",
+  "technique": "Extruded twin-wall sheet",
+  "specimen": "slab",
+  "surface": {
+    "color": "#2f6fb0",
+    "roughness": 0.45
+  },
+  "structure": {
+    "type": "polymer",
+    "kind": "corrugated",
+    "scale": 12,
+    "ribs": 0.8,
+    "sag": 0.45,
+    "crush": 0.4,
+    "scuffs": 0.25
+  },
+  "depth": {
+    "amount": 0.35,
+    "macro": 0.5,
+    "micro": 0.7
+  },
+  "wear": {
+    "dust": 0.1,
+    "scratches": 0.15
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

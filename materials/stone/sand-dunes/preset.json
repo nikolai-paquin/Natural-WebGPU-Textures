@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "sand-dunes",
+  "name": "Sand Dunes",
+  "family": "stone",
+  "description": "Desert sand blown into dunes: long windward slopes covered in small ripples, a sharp brink, a steep slip face where sand has avalanched in tongues, quartz grains glinting.",
+  "technique": "Wind ripples and slip faces",
+  "specimen": "slab",
+  "surface": {
+    "color": "#d9a86a",
+    "roughness": 0.95
+  },
+  "structure": {
+    "type": "terrain",
+    "kind": "dunes",
+    "scale": 0.9,
+    "direction": 0.44,
+    "ripples": 0.7,
+    "dunes": 0.9,
+    "colors": [
+      "#9a6a3c",
+      "#ecc890"
+    ],
+    "sparkle": 0.45
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

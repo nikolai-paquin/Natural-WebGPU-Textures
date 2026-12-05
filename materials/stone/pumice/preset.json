@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "pumice",
+  "name": "Pumice",
+  "family": "stone",
+  "description": "Pumice: frothed volcanic glass, pale grey, riddled with holes of every size, drawn out along the flow, the walls between them thin and sharp, so light as to float.",
+  "technique": "Vesicular glass",
+  "specimen": "slab",
+  "surface": {
+    "color": "#bdb9af",
+    "roughness": 0.95
+  },
+  "structure": {
+    "type": "stone",
+    "scale": 1.2,
+    "voids": 1,
+    "voidSize": 14,
+    "voidStretch": 0.35,
+    "granular": 0.3,
+    "grainSize": 150,
+    "grainColors": [
+      "#ccc8bf",
+      "#8d8a83"
+    ],
+    "sparkle": 0.15
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 0.5,
+    "micro": 1
+  },
+  "wear": {
+    "dust": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

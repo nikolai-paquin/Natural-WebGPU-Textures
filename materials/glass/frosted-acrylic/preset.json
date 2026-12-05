@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "frosted-acrylic",
+  "name": "Frosted Acrylic",
+  "family": "glass",
+  "description": "A sheet of frosted acrylic: both faces evenly frosted, so what lies behind shows only as soft blurred light through it, the polished edges crisp and glowing with the light the sheet carries to them.",
+  "technique": "Frosted cast sheet",
+  "specimen": "card",
+  "surface": {
+    "color": "#b9c6c8",
+    "roughness": 0.35,
+    "transmission": 1,
+    "ior": 1.49,
+    "thickness": 1,
+    "attenuationColor": "#e6f2ef",
+    "attenuationDistance": 0.45
+  },
+  "structure": {
+    "type": "wax",
+    "scale": 2,
+    "glow": 0.5,
+    "glowColor": "#f2fbf9",
+    "wrap": 0.7,
+    "clarity": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

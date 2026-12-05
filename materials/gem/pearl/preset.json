@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "pearl",
+  "name": "Pearl",
+  "family": "gem",
+  "description": "A round cultured pearl: a cream lustre with a sharp highlight and a soft halo, a rose overtone at the rim and a faint orient of colour that shifts with the light.",
+  "technique": "Orient over lustre",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#ddd3c3",
+    "roughness": 0.05
+  },
+  "structure": {
+    "type": "gem",
+    "kind": "pearl",
+    "scale": 2,
+    "play": 0.8,
+    "sharpness": 0.3,
+    "film": 0.5,
+    "spread": 0.5,
+    "tilt": 0.4,
+    "bands": 0.8,
+    "bandColor": "#e8bfc0",
+    "translucency": 0.3,
+    "polish": 0.95
+  },
+  "depth": {
+    "amount": 0.25,
+    "macro": 0.3,
+    "micro": 0.5
+  },
+  "wear": {
+    "pitting": 0.06,
+    "pitSize": 40,
+    "finishVariation": 0.2
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

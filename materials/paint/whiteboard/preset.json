@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "whiteboard",
+  "name": "Whiteboard",
+  "family": "paint",
+  "description": "A whiteboard's glossy enamel: faint ghosts of blue, red and black marker that never quite came off, grey streaks from wiping, a row of fresh writing, fingerprints dulling the gloss, orange peel in the reflection.",
+  "technique": "Enamelled board, dry-erase ink",
+  "specimen": "slab",
+  "surface": {
+    "color": "#f2f3f1",
+    "roughness": 0.12,
+    "clearcoat": 0.8,
+    "clearcoatRoughness": 0.04
+  },
+  "structure": {
+    "type": "interior",
+    "kind": "white",
+    "scale": 4,
+    "wiping": 0.6,
+    "ghosts": 0.5,
+    "writing": 0.2
+  },
+  "depth": {
+    "amount": 0.12,
+    "macro": 0.3,
+    "micro": 0.5
+  },
+  "wear": {
+    "scratches": 0.08,
+    "finishVariation": 0.2
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "terry",
+  "name": "Terry Towelling",
+  "family": "fabric",
+  "description": "White cotton terry: a dense pile of uncut loops, each tilted its own way, deep and soft and wholly matte.",
+  "technique": "Looped pile",
+  "specimen": "drape",
+  "surface": {
+    "color": "#efece4",
+    "roughness": 0.97,
+    "sheen": 0.8,
+    "sheenColor": "#d8d4cc",
+    "sheenRoughness": 0.7
+  },
+  "structure": {
+    "type": "textile",
+    "kind": "terry",
+    "scale": 85,
+    "pile": 0.3,
+    "fuzz": 0.6,
+    "relief": 0.85,
+    "variation": 0.15,
+    "sag": 0.5
+  },
+  "depth": {
+    "amount": 0.7
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

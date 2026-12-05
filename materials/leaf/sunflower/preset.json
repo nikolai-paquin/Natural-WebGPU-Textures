@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "sunflower",
+  "name": "Sunflower",
+  "family": "leaf",
+  "description": "A sunflower's head: dark seeds set on Vogel's golden-angle spiral, florets still flowering at the rim, a green middle, a ring of yellow ray petals.",
+  "technique": "Vogel phyllotaxis",
+  "specimen": "card",
+  "surface": {
+    "color": "#f0b818",
+    "roughness": 0.5
+  },
+  "structure": {
+    "type": "foliage",
+    "kind": "seedhead",
+    "scale": 12,
+    "colors": [
+      "#2a1c10",
+      "#5a6a20"
+    ]
+  },
+  "depth": {
+    "amount": 0.6,
+    "macro": 1,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

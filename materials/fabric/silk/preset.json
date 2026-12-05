@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "silk",
+  "name": "Silk Satin",
+  "family": "fabric",
+  "description": "Emerald silk in a five-end satin: long, fine warp floats that throw a soft band of coloured light along liquid folds.",
+  "technique": "Woven threads",
+  "specimen": "drape",
+  "surface": {
+    "color": "#0b5236",
+    "roughness": 0.42
+  },
+  "structure": {
+    "type": "weave",
+    "pattern": "satin",
+    "over": 4,
+    "under": 1,
+    "threadsPerUnit": 320,
+    "warpColor": "#0b5236",
+    "weftColor": "#164a78",
+    "relief": 0.25,
+    "variation": 0.06,
+    "lustre": 0.5,
+    "sag": 0.95
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "hail",
+  "name": "Hail",
+  "family": "weather",
+  "description": "Hailstones after a storm lying on dark ground: many small and a few large lumpy ones, each with an opaque white core in milky rings under a clear rim, glinting, melting wet at their edges.",
+  "technique": "Layered stones on the ground",
+  "specimen": "slab",
+  "surface": {
+    "color": "#c0d4de",
+    "roughness": 0.15
+  },
+  "structure": {
+    "type": "frozen",
+    "kind": "hail",
+    "scale": 6,
+    "variation": 0.5,
+    "hailstones": 0.7,
+    "size": 0.5,
+    "layers": 0.5,
+    "melt": 0.4,
+    "sparkle": 0.5,
+    "translucency": 0.5
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.8
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

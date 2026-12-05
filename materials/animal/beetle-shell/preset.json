@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "beetle-shell",
+  "name": "Beetle Shell",
+  "family": "animal",
+  "description": "A jewel beetle's wing cases: two domes meeting in a straight suture, rows of punctures beside it, the structural colour green face-on, gold where the layers thicken, blue toward the rim.",
+  "technique": "Multilayer structural colour",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#1a2a10",
+    "roughness": 0.2
+  },
+  "structure": {
+    "type": "nature",
+    "kind": "beetle",
+    "scale": 9,
+    "iridescence": 1,
+    "hue": 0.42,
+    "pores": 0.5
+  },
+  "depth": {
+    "amount": 0.4,
+    "macro": 0.6,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "blued-steel",
+  "name": "Blued Steel",
+  "family": "metal",
+  "description": "Polished steel heat-blued: a deep blue oxide shading to purple and straw where the heat was uneven, rubbed back to bright steel on the edges.",
+  "technique": "Temper film",
+  "specimen": "knot",
+  "surface": {
+    "color": "#a8abb0",
+    "roughness": 0.14,
+    "metalness": 1
+  },
+  "structure": {
+    "type": "metal",
+    "film": 1,
+    "filmThickness": 64,
+    "filmVariation": 14,
+    "brush": 0.1,
+    "brushScale": 1200
+  },
+  "depth": {
+    "amount": 0.2,
+    "macro": 0.2,
+    "micro": 0.4
+  },
+  "wear": {
+    "edgeWear": 0.5,
+    "scratches": 0.15,
+    "finishVariation": 0.2
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

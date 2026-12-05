@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "fresh-snow",
+  "name": "Fresh Snow",
+  "family": "weather",
+  "description": "Snow just fallen on open ground: soft pillows and drifts, whole six-armed crystals lying on top, glinting as the light moves, blue in the hollows.",
+  "technique": "Powder and whole crystals",
+  "specimen": "slab",
+  "surface": {
+    "color": "#e2e8f0",
+    "roughness": 0.85
+  },
+  "structure": {
+    "type": "frozen",
+    "kind": "powder",
+    "scale": 2.5,
+    "drift": 0.6,
+    "flakes": 0.55,
+    "colors": [
+      "#94b4d8",
+      "#f4f8fc"
+    ],
+    "sparkle": 0.85,
+    "translucency": 0.55
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.8
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

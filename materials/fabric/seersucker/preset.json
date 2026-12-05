@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "seersucker",
+  "name": "Seersucker",
+  "family": "fabric",
+  "description": "Blue and white cotton seersucker: lengthwise stripes, the blue ones woven slack so they pucker into blisters between flat white ones.",
+  "technique": "Woven threads",
+  "specimen": "drape",
+  "surface": {
+    "color": "#b9cbe0",
+    "roughness": 0.85
+  },
+  "structure": {
+    "type": "loom",
+    "pattern": "plain",
+    "threadsPerUnit": 130,
+    "warpSett": "#f1efe9 10 #4a78b4 10",
+    "weftColor": "#eeece5",
+    "relief": 0.5,
+    "twist": 0.35,
+    "irregularity": 0.2,
+    "variation": 0.12,
+    "fuzz": 0.1,
+    "lustre": 0.03,
+    "pucker": 1,
+    "crumple": 0.25,
+    "sag": 0.5
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

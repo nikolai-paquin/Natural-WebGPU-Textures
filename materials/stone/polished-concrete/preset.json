@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "polished-concrete",
+  "name": "Polished Concrete",
+  "family": "stone",
+  "description": "A ground and polished concrete floor: fine aggregate cut flush in a mottled grey paste, the power trowel's darker burnished arcs, pinholes, hairline cracks that wander and stop, scuffed in the traffic paths.",
+  "technique": "Ground, densified, burnished",
+  "specimen": "slab",
+  "surface": {
+    "color": "#a39d94",
+    "roughness": 0.3
+  },
+  "structure": {
+    "type": "interior",
+    "kind": "concrete",
+    "scale": 13,
+    "fines": 0.45,
+    "burnish": 0.6,
+    "cracks": 0.5,
+    "scuffs": 0,
+    "colors": [
+      "#7d766c",
+      "#c4bcae",
+      "#4a4642"
+    ]
+  },
+  "depth": {
+    "amount": 0.3,
+    "macro": 0.3,
+    "micro": 0.8
+  },
+  "wear": {
+    "dust": 0.1,
+    "finishVariation": 0.4
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

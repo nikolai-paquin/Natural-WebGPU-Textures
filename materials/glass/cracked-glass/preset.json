@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "cracked-glass",
+  "name": "Cracked Glass",
+  "family": "glass",
+  "description": "A thick clear glass ball crazed through by a network of cracks, each a bright plane inside that flashes as the light moves, the shards bending the room each its own way.",
+  "technique": "Crack planes",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#ffffff",
+    "roughness": 0.02,
+    "transmission": 1,
+    "ior": 1.52,
+    "thickness": 2,
+    "attenuationColor": "#e4f1ec",
+    "attenuationDistance": 6,
+    "dispersion": 0.3
+  },
+  "structure": {
+    "type": "glass",
+    "scale": 2,
+    "cracks": 1,
+    "crackSize": 3
+  },
+  "depth": {
+    "amount": 0.3,
+    "macro": 0.2,
+    "micro": 0.8
+  },
+  "wear": {
+    "scratches": 0.08
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

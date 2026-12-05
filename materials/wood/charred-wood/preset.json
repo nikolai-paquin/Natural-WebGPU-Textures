@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "charred-wood",
+  "name": "Charred Wood",
+  "family": "wood",
+  "description": "Cedar charred deep in the Japanese way (yakisugi): the char split into an alligator skin of rounded blocks, deep cracks between them full of grey ash.",
+  "technique": "Burnt and split",
+  "specimen": "slab",
+  "surface": {
+    "color": "#100e0c",
+    "roughness": 0.7
+  },
+  "structure": {
+    "type": "timber",
+    "kind": "char",
+    "scale": 7,
+    "cracks": 0.75,
+    "ash": 0.35,
+    "resin": 0.12,
+    "variation": 0.35,
+    "ringsPerUnit": 14,
+    "earlyColor": "#8a6a48",
+    "lateColor": "#5a4030",
+    "warp": 0.6
+  },
+  "depth": {
+    "amount": 0.9,
+    "macro": 1,
+    "micro": 1
+  },
+  "wear": {
+    "edgeWear": 0.15
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

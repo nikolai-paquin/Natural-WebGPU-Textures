@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "malachite",
+  "name": "Malachite",
+  "family": "gem",
+  "description": "Polished malachite: concentric bands of bright and deep green round each cluster, eyes and seams where clusters meet, with a silky sheen that runs round the rings.",
+  "technique": "Concentric banding",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#178a45",
+    "roughness": 0.08
+  },
+  "structure": {
+    "type": "gem",
+    "kind": "malachite",
+    "scale": 6,
+    "play": 0.35,
+    "sharpness": 0.45,
+    "bands": 0.85,
+    "bandColor": "#073019",
+    "warp": 1,
+    "domains": 0.9,
+    "translucency": 0.05,
+    "polish": 0.95
+  },
+  "depth": {
+    "amount": 0.25,
+    "macro": 0.2,
+    "micro": 0.6
+  },
+  "wear": {
+    "scratches": 0.06,
+    "pitting": 0.1,
+    "pitSize": 120,
+    "finishVariation": 0.25
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

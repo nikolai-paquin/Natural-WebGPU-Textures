@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "garnet",
+  "name": "Garnet",
+  "family": "gem",
+  "description": "A faceted almandine garnet (index 1.79): a round brilliant in a deep wine red, nearly black where the path through it is long, bright red where light comes back out of the pavilion, glassy facets.",
+  "technique": "Round brilliant",
+  "specimen": "gem",
+  "surface": {
+    "color": "#3a0810",
+    "roughness": 0.02,
+    "transmission": 1,
+    "ior": 1.79,
+    "attenuationColor": "#c41a2c",
+    "attenuationDistance": 0.8,
+    "dispersion": 0.68
+  },
+  "structure": {
+    "type": "crystal",
+    "scale": 2,
+    "veils": 0.1,
+    "inclusions": 0.06,
+    "feathers": 0.2
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

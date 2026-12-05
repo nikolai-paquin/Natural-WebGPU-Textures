@@ -1,0 +1,30 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>natural-texture delivery test</title>
+<!-- The page delivery.browser.mjs drives: one element, as the studio's "With fallback" embed writes it (a poster image
+     and a loop video inside it), loading the standalone build. ?delay=ms holds the script back so the poster can be
+     seen before the element exists; ?noposter, ?noloop leave those out; ?tier= and ?still set those attributes;
+     ?surface makes it fit="surface" in a box #box (?w, ?h); ?poster=, ?loop= the fallback files' addresses. Uses the built element (npm run build -w packages/element). -->
+<style>body{margin:0;background:#111;font:14px system-ui,sans-serif;color:#ddd} #box{position:relative;isolation:isolate} #box natural-texture{position:absolute;inset:0;z-index:-1}</style>
+<div id="box"></div>
+<script>
+  const q = new URLSearchParams(location.search), box = document.getElementById('box');
+  const t = document.createElement('natural-texture');
+  t.id = 't';
+  if (q.has('surface')) { t.setAttribute('fit', 'surface'); box.style.width = `${q.get('w') ?? 400}px`; box.style.height = `${q.get('h') ?? 240}px`; }
+  else t.setAttribute('style', 'display:block;width:320px;aspect-ratio:1');
+  t.setAttribute('src', `/materials/${q.get('m') ?? 'stone/granite'}/preset.json`);
+  t.setAttribute('shape', 'slab');
+  if (q.get('tier')) t.setAttribute('tier', q.get('tier'));
+  if (q.has('still')) t.setAttribute('still', '');
+  // (the poster and the loop, as the embed writes them: the page's own elements, which load their own files)
+  if (!q.has('noposter')) t.insertAdjacentHTML('beforeend', `<img slot="poster" src="${q.get('poster') ?? '/materials/stone/granite/poster.webp'}" alt="Granite" style="width:100%;height:100%;object-fit:cover;display:block">`);
+  if (!q.has('noloop')) t.insertAdjacentHTML('beforeend', `<video slot="loop" src="${q.get('loop') ?? '/packages/element/test/no-such-loop.mp4'}" muted loop playsinline preload="none" hidden></video>`);
+  (q.has('surface') ? box : document.body).append(t);
+  window.__ready = false; window.__error = null;
+  t.addEventListener('ready', () => { window.__ready = true; });
+  t.addEventListener('error', (e) => { window.__error = e.detail.message; });
+  const load = () => { const s = document.createElement('script'); s.type = 'module'; s.src = '/packages/element/dist/standalone/natural-texture.js'; document.head.append(s); };
+  if (q.get('delay')) setTimeout(load, +q.get('delay')); else load();
+</script>

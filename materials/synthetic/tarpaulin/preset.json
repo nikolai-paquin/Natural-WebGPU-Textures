@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "tarpaulin",
+  "name": "Tarpaulin",
+  "family": "synthetic",
+  "description": "Blue PVC-coated tarpaulin: the polyester scrim's grid printing through the coating, sharp creases from folding with the coating whitened along them, soft wrinkles and dirt gathered in the folds.",
+  "technique": "Coated scrim, creased",
+  "specimen": "slab",
+  "surface": {
+    "color": "#2c5aa8",
+    "roughness": 0.5
+  },
+  "structure": {
+    "type": "technical",
+    "kind": "tarpaulin",
+    "scale": 30,
+    "scrim": 0.5,
+    "creases": 0.7
+  },
+  "depth": {
+    "amount": 0.6,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "wear": {
+    "dust": 0.2,
+    "stains": 0.15
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

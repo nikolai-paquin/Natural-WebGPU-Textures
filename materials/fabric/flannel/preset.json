@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "flannel",
+  "name": "Flannel",
+  "family": "fabric",
+  "description": "Red and black plaid flannel: a cotton twill of yarn-dyed checks brushed on the face into a soft nap that blurs the weave and greys the colours.",
+  "technique": "Woven threads",
+  "specimen": "drape",
+  "surface": {
+    "color": "#5e2124",
+    "roughness": 0.95,
+    "sheen": 0.7,
+    "sheenColor": "#9a6a66",
+    "sheenRoughness": 0.6
+  },
+  "structure": {
+    "type": "loom",
+    "pattern": "twill",
+    "over": 2,
+    "under": 2,
+    "threadsPerUnit": 110,
+    "warpSett": "#8c1e23 18 #1b1919 14 #8c1e23 4 #1b1919 14 #77736b 3",
+    "weftSett": "#8c1e23 18 #1b1919 14 #8c1e23 4 #1b1919 14 #77736b 3",
+    "relief": 0.35,
+    "twist": 0.3,
+    "irregularity": 0.2,
+    "variation": 0.45,
+    "fuzz": 0.9,
+    "fuzzLength": 0.2,
+    "pile": 0.15,
+    "lustre": 0.02,
+    "crumple": 0.3,
+    "sag": 0.6
+  },
+  "wear": {
+    "pilling": 0.12,
+    "fading": 0.1
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

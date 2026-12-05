@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "clear-ice",
+  "name": "Clear Ice",
+  "family": "glass",
+  "description": "A block of ice, clear at the rind and cloudy at the heart, with bubble streaks and a bright crack.",
+  "technique": "Refracted room",
+  "specimen": "slab",
+  "surface": {
+    "color": "#e6f2ff",
+    "roughness": 0.05,
+    "transmission": 1,
+    "ior": 1.31,
+    "thickness": 0.9,
+    "attenuationColor": "#bfe0ff",
+    "attenuationDistance": 2.5,
+    "dispersion": 0.1
+  },
+  "structure": {
+    "type": "ice",
+    "scale": 2,
+    "cloud": 0.55,
+    "bubbles": 0.5,
+    "cracks": 0.45,
+    "frost": 0.15
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

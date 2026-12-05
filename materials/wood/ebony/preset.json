@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "ebony",
+  "name": "Ebony",
+  "family": "wood",
+  "description": "Near-black ebony, dense and tight-grained, polished: the rings only just show as faint brown streaks.",
+  "technique": "Solid growth rings",
+  "specimen": "slab",
+  "surface": {
+    "color": "#1c1714",
+    "roughness": 0.3
+  },
+  "structure": {
+    "type": "wood",
+    "ringsPerUnit": 34,
+    "earlyColor": "#231a15",
+    "lateColor": "#0e0b0a",
+    "warp": 0.4,
+    "pores": 0.1,
+    "anisotropy": 0.3,
+    "finish": "lacquered"
+  },
+  "depth": {
+    "amount": 0.25,
+    "macro": 0.1,
+    "micro": 0.5
+  },
+  "wear": {
+    "finishVariation": 0.2,
+    "scratches": 0.15,
+    "scratchAngle": 80
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

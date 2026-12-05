@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "bracket-fungus",
+  "name": "Bracket Fungus",
+  "family": "plant",
+  "description": "Turkey-tail bracket fungus: thin velvety fans in overlapping tiers, zoned in brown, tan and blue-grey bands, each with a pale wavy margin.",
+  "technique": "Zoned fans",
+  "specimen": "slab",
+  "surface": {
+    "color": "#7a5a3a",
+    "roughness": 0.85
+  },
+  "structure": {
+    "type": "fungus",
+    "kind": "bracket",
+    "scale": 2.2,
+    "variation": 0.5,
+    "zones": 0.5
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.7
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "owl-feather",
+  "name": "Owl feather",
+  "family": "animal",
+  "description": "An owl's soft plumage: tawny overlapping feathers barred dark across and finely vermiculated, their edges frayed and velvety.",
+  "technique": "Overlapping vanes, bars and vermiculation",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#b0864f",
+    "roughness": 0.78
+  },
+  "structure": {
+    "type": "nature",
+    "kind": "feather",
+    "scale": 2.6,
+    "iridescence": 0,
+    "ragged": 0.6,
+    "bars": 0.75,
+    "colors": [
+      "#e6dac0",
+      "#3a2614"
+    ]
+  },
+  "depth": {
+    "amount": 0.6,
+    "macro": 1,
+    "micro": 0.8,
+    "mode": "displace"
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

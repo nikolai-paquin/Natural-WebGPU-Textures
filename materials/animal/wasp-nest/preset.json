@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "wasp-nest",
+  "name": "Wasp Nest",
+  "family": "animal",
+  "description": "The papery envelope of a hornets' nest: overlapping scalloped shells built up arc by arc from chewed wood, each arc the grey, buff or brown of the wood it came from, wood fibres showing, torn in places to the dark cells within.",
+  "technique": "Scalloped paper arcs",
+  "specimen": "slab",
+  "surface": {
+    "color": "#8a8070",
+    "roughness": 0.92
+  },
+  "structure": {
+    "type": "insect",
+    "kind": "nest",
+    "scale": 3,
+    "variation": 0.6,
+    "bands": 0.75,
+    "scallops": 0.6,
+    "fibres": 0.55,
+    "holes": 0.25
+  },
+  "depth": {
+    "amount": 0.9,
+    "macro": 1,
+    "micro": 1
+  },
+  "wear": {
+    "dust": 0.15
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

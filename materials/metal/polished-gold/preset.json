@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "polished-gold",
+  "name": "Polished Gold",
+  "family": "metal",
+  "description": "Yellow gold polished to a mirror: the room deep and warm in it, faint hairline scratches from wear, and fingerprints hazing the polish.",
+  "technique": "Mirror polish",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#f1c860",
+    "roughness": 0.04,
+    "metalness": 1
+  },
+  "structure": {
+    "type": "metal",
+    "smudges": 0.4,
+    "brush": 0.05,
+    "brushStyle": "circular",
+    "brushScale": 1200
+  },
+  "depth": {
+    "amount": 0.12,
+    "macro": 0.05,
+    "micro": 0.4
+  },
+  "wear": {
+    "scratches": 0.15,
+    "scratchSpread": 1,
+    "finishVariation": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

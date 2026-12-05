@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "id": "mesh",
+  "name": "Mesh",
+  "family": "fabric",
+  "description": "Royal-blue athletic mesh: a knitted polyester with round eyelets in a staggered grid, the yarn pulled firm round each hole; you see through it.",
+  "technique": "Machine knitted",
+  "specimen": "drape",
+  "surface": {
+    "color": "#1f4fa6",
+    "roughness": 0.6
+  },
+  "structure": {
+    "type": "loom",
+    "pattern": "stockinette",
+    "threadsPerUnit": 60,
+    "warpColor": "#2153ad",
+    "weftColor": "#1a4596",
+    "relief": 0.7,
+    "twist": 0.3,
+    "variation": 0.1,
+    "fuzz": 0.05,
+    "lustre": 0.3,
+    "openness": 0.6,
+    "translucency": 0.3,
+    "sag": 0.6
+  },
+  "behaviour": {
+    "type": "cloth"
+  },
+  "response": {
+    "type": "pull"
+  }
+}

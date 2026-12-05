@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "grass-mat",
+  "name": "Rush Mat",
+  "family": "plant",
+  "description": "A plaited rush mat: flat strips woven on the diagonal two over, two under, each strip its own green to straw tone, fine fibres along them.",
+  "technique": "Diagonal twill plait",
+  "specimen": "slab",
+  "surface": {
+    "color": "#b8a468",
+    "roughness": 0.7
+  },
+  "structure": {
+    "type": "cordage",
+    "kind": "mat",
+    "scale": 9,
+    "variation": 0.5,
+    "breaks": 0.3
+  },
+  "depth": {
+    "amount": 0.7,
+    "macro": 1,
+    "micro": 0.8
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

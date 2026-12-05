@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "jelly",
+  "name": "Jelly",
+  "family": "food",
+  "description": "A ruby jelly in a fluted mould: clear and glossy, bright at its rim, glowing from inside where the light passes through it, wobbling when pressed.",
+  "technique": "Clear gel, light carried through",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#5a0410",
+    "roughness": 0.04
+  },
+  "structure": {
+    "type": "confection",
+    "kind": "jelly",
+    "scale": 2,
+    "flutes": 0.6,
+    "bubbles": 0.3,
+    "glow": 0.8
+  },
+  "depth": {
+    "amount": 0.6,
+    "macro": 1,
+    "micro": 0.3
+  },
+  "behaviour": {
+    "type": "soft"
+  },
+  "response": {
+    "type": "press"
+  }
+}

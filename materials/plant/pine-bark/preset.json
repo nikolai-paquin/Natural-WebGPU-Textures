@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "pine-bark",
+  "name": "Pine Bark",
+  "family": "plant",
+  "description": "Scots pine bark: thick grey-brown plates like puzzle pieces, flaking in thin layers, split by deep furrows glowing orange-red in their depths.",
+  "technique": "Plates and terraces",
+  "specimen": "slab",
+  "surface": {
+    "color": "#7a6250",
+    "roughness": 0.92
+  },
+  "structure": {
+    "type": "grove",
+    "kind": "plates",
+    "scale": 3,
+    "variation": 0.5,
+    "furrows": 0.65,
+    "lichen": 0.2
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 1
+  },
+  "wear": {
+    "dust": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

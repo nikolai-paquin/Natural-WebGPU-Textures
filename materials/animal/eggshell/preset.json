@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "eggshell",
+  "name": "Eggshell",
+  "family": "animal",
+  "description": "A speckled eggshell: chalky matt cuticle over calcite pitted with fine pores, brown blotches and dots, some sharp, some blurred under the surface, a little light through it.",
+  "technique": "Pores and speckles",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#e8dcc4",
+    "roughness": 0.8
+  },
+  "structure": {
+    "type": "nature",
+    "kind": "eggshell",
+    "scale": 30,
+    "pores": 0.5,
+    "speckles": 0.65,
+    "colors": [
+      "#5a2e18",
+      "#8a8078"
+    ]
+  },
+  "depth": {
+    "amount": 0.35,
+    "macro": 0.6,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

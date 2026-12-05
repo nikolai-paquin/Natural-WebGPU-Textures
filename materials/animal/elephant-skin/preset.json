@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "elephant-skin",
+  "name": "Elephant skin",
+  "family": "animal",
+  "description": "Grey elephant skin: a net of deep wrinkles crossing at an angle into rounded rhombic islands, finer wrinkles across them and a fine cross-hatch inside each, dried mud in the channels, a few dark bristles.",
+  "technique": "Bending-crack crease network",
+  "specimen": "slab",
+  "surface": {
+    "color": "#67625c",
+    "roughness": 0.88
+  },
+  "structure": {
+    "type": "hide",
+    "kind": "wrinkle",
+    "scale": 5.5,
+    "creases": 0.8,
+    "folds": 0.7,
+    "mud": 0.25,
+    "colors": [
+      "#36322e",
+      "#a08868"
+    ]
+  },
+  "depth": {
+    "amount": 0.6,
+    "macro": 1,
+    "micro": 1
+  },
+  "wear": {
+    "dust": 0.2,
+    "scratches": 0.06
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

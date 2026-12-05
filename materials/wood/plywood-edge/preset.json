@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "plywood-edge",
+  "name": "Plywood Edge",
+  "family": "wood",
+  "description": "A block of birch plywood cut across: thin plies stacked with the grain crossed, long grain between end grain, dark glue lines and a few voids.",
+  "technique": "Glued veneers",
+  "specimen": "slab",
+  "surface": {
+    "color": "#d8bf94",
+    "roughness": 0.75
+  },
+  "structure": {
+    "type": "timber",
+    "kind": "plywood",
+    "scale": 12,
+    "cracks": 0.5,
+    "variation": 0.45,
+    "ringsPerUnit": 18,
+    "earlyColor": "#e0c9a0",
+    "lateColor": "#c2a274",
+    "warp": 0.4,
+    "pores": 0.1,
+    "deepColor": "#6a4a2a"
+  },
+  "depth": {
+    "amount": 0.5
+  },
+  "wear": {
+    "edgeWear": 0.2,
+    "dents": 0.1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

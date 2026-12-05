@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "ivory-substitute",
+  "name": "Ivory substitute",
+  "family": "animal",
+  "description": "A dense, bone-like material of the kind used instead of ivory: warm cream, fine grain laid one way with tiny pores along it, polished, yellowed with handling, its old polish crazed.",
+  "technique": "Lamellae, pores and crazing",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#ece0c4",
+    "roughness": 0.22
+  },
+  "structure": {
+    "type": "shell",
+    "kind": "dense",
+    "scale": 4,
+    "grain": 0.5,
+    "pores": 0.4,
+    "crazing": 0.15,
+    "yellowing": 0.45
+  },
+  "depth": {
+    "amount": 0.3,
+    "macro": 0.6,
+    "micro": 1
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "horse-coat",
+  "name": "Horse Coat",
+  "family": "animal",
+  "description": "A dapple-grey horse's summer coat: short, sleek, glossy hairs lying flat, pale rounds in a soft darker net, darker at the roots. Drag across it to brush it.",
+  "technique": "Shell fur",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#b8b4ae",
+    "roughness": 0.35
+  },
+  "structure": {
+    "type": "fur",
+    "length": 0.02,
+    "density": 150,
+    "thickness": 0.9,
+    "clumping": 0.05,
+    "stiffness": 0.9,
+    "rootColor": "#5a5856",
+    "tipColor": "#d2cec8",
+    "guard": 0,
+    "pattern": "dapple",
+    "patternColor": "#8a8682",
+    "patternScale": 3
+  },
+  "behaviour": {
+    "type": "soft"
+  },
+  "response": {
+    "type": "brush"
+  }
+}

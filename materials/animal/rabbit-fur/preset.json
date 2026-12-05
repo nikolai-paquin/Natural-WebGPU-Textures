@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "rabbit-fur",
+  "name": "Rabbit fur",
+  "family": "animal",
+  "description": "Short, very dense, soft grey-white rabbit fur, darker grey at the roots. Drag across it to brush it.",
+  "technique": "Shell fur",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#e8e6e2",
+    "roughness": 0.7
+  },
+  "structure": {
+    "type": "fur",
+    "length": 0.11,
+    "density": 60,
+    "thickness": 0.85,
+    "clumping": 0.1,
+    "stiffness": 0.6,
+    "rootColor": "#8c8884",
+    "tipColor": "#f0eeea",
+    "guard": 0.05,
+    "guardColor": "#ffffff"
+  },
+  "behaviour": {
+    "type": "soft"
+  },
+  "response": {
+    "type": "brush"
+  }
+}

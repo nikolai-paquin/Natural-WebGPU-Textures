@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "nickel",
+  "name": "Polished Nickel",
+  "family": "metal",
+  "description": "Nickel plate polished bright: a cooler, faintly warm grey than chrome, softly tarnished in patches, fingerprinted where it is touched.",
+  "technique": "Polished plate",
+  "specimen": "sphere",
+  "surface": {
+    "color": "#d3cbbd",
+    "roughness": 0.09,
+    "metalness": 1
+  },
+  "structure": {
+    "type": "metal",
+    "tarnish": 0.1,
+    "smudges": 0.55
+  },
+  "depth": {
+    "amount": 0.15,
+    "macro": 0.05,
+    "micro": 0.4
+  },
+  "wear": {
+    "scratches": 0.2,
+    "scratchSpread": 1,
+    "pitting": 0.04,
+    "pitSize": 220,
+    "finishVariation": 0.15
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

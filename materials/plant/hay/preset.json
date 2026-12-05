@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "hay",
+  "name": "Hay",
+  "family": "plant",
+  "description": "Dried hay: fine grass stalks tangled every which way, part still green, part gold and brown, a few seed heads among them.",
+  "technique": "Tangled stalks",
+  "specimen": "slab",
+  "surface": {
+    "color": "#b8a060",
+    "roughness": 0.6
+  },
+  "structure": {
+    "type": "litter",
+    "kind": "hay",
+    "scale": 7,
+    "tangle": 0.75,
+    "green": 0.45,
+    "nodes": 0.3,
+    "colors": [
+      "#8a9a50",
+      "#9a7a4a"
+    ]
+  },
+  "depth": {
+    "amount": 0.9,
+    "macro": 1,
+    "micro": 0.4
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

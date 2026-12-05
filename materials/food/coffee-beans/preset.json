@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "coffee-beans",
+  "name": "Coffee Beans",
+  "family": "food",
+  "description": "Roasted coffee beans heaped: oily dark ellipsoids, each its own roast, some flat side up with the S-shaped crease and a thread of silverskin in it.",
+  "technique": "Packed beans with real relief",
+  "specimen": "slab",
+  "surface": {
+    "color": "#4a2a16",
+    "roughness": 0.4
+  },
+  "structure": {
+    "type": "pantry",
+    "kind": "beans",
+    "scale": 7,
+    "crease": 0.55,
+    "oil": 0.45
+  },
+  "depth": {
+    "amount": 1,
+    "macro": 1,
+    "micro": 0.6
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

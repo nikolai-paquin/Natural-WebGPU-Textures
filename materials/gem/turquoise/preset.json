@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "turquoise",
+  "name": "Turquoise",
+  "family": "gem",
+  "description": "Spiderweb turquoise: a sky-blue to green-blue stone broken into nuggets by a dark brown matrix network, waxy polished, the matrix a hair lower than the stone.",
+  "technique": "Stone in a matrix web",
+  "specimen": "slab",
+  "surface": {
+    "color": "#45b3a8",
+    "roughness": 0.3
+  },
+  "structure": {
+    "type": "stone",
+    "scale": 1.5,
+    "cracks": 1,
+    "crackSize": 4,
+    "veins": 0,
+    "veinColor": "#2e8c86",
+    "warp": 0.7,
+    "polish": 0.5,
+    "fillColor": "#4a3626",
+    "clods": 0.4,
+    "clodSize": 6
+  },
+  "depth": {
+    "amount": 0.35,
+    "macro": 0.3,
+    "micro": 0.6
+  },
+  "wear": {
+    "pitting": 0.2,
+    "pitSize": 120,
+    "scratches": 0.05
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}

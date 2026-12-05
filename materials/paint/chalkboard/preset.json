@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "chalkboard",
+  "name": "Chalkboard",
+  "family": "paint",
+  "description": "A green-black chalkboard: a matte painted face with ghosts of old writing, broad grey arcs where the eraser dragged the dust, a few fresh rows in chalk broken by the board's tooth, the most rubbed parts polished.",
+  "technique": "Painted board, chalk and eraser",
+  "specimen": "slab",
+  "surface": {
+    "color": "#1f2c26",
+    "roughness": 0.8
+  },
+  "structure": {
+    "type": "interior",
+    "kind": "chalk",
+    "scale": 4,
+    "wiping": 0.7,
+    "ghosts": 0.5,
+    "writing": 0.3,
+    "colors": [
+      "#ecece4",
+      "#ffffff",
+      "#ffffff"
+    ]
+  },
+  "depth": {
+    "amount": 0.2,
+    "macro": 0.3,
+    "micro": 0.7
+  },
+  "wear": {
+    "dust": 0.3,
+    "dustColor": "#d8d8d0",
+    "finishVariation": 0.3
+  },
+  "behaviour": {
+    "type": "rigid"
+  },
+  "response": {
+    "type": "light"
+  }
+}
