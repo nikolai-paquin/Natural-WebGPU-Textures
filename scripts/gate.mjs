@@ -53,7 +53,8 @@ const walk = (dir) => readdirSync(dir, { withFileTypes: true }).flatMap((d) => (
 const built = sh('build', 'npm run -s build');
 sh('types', 'npm run -s typecheck');
 sh('unit tests', 'npx vitest run');
-sh('parity', 'node scripts/parity.mjs');
+// (the parity harness draws in a browser, and --no-shots is for machines without one: GitHub's has none installed)
+if (!args.has('--no-shots')) sh('parity', 'node scripts/parity.mjs');
 
 // Weight: what a site downloads, from the built engine. Each entry's files are found by following its static imports
 // (not dynamic ones) through dist/; the base is index.js and what it pulls in; a family adds its entry and every shared
