@@ -48,10 +48,12 @@ async function pool(n, jobs, view, fn) {
 }
 const walk = (dir) => readdirSync(dir, { withFileTypes: true }).flatMap((d) => (d.isDirectory() ? walk(join(dir, d.name)) : [join(dir, d.name)]));
 
+// (built first: the other packages, the studio and their tests read `@natural-textures/core` through its `dist`, which a
+// fresh checkout does not have; on GitHub the tests failed for want of it)
+const built = sh('build', 'npm run -s build');
 sh('types', 'npm run -s typecheck');
 sh('unit tests', 'npx vitest run');
 sh('parity', 'node scripts/parity.mjs');
-const built = sh('build', 'npm run -s build');
 
 // Weight: what a site downloads, from the built engine. Each entry's files are found by following its static imports
 // (not dynamic ones) through dist/; the base is index.js and what it pulls in; a family adds its entry and every shared
